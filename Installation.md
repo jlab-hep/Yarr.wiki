@@ -1,8 +1,9 @@
 `sudo yum install centos-release-scl`
 
-Library
 
-`sudo yum install rh-mongodb36-mongo-cxx-driver.x86_64`
+Library Need boost, mongocxx v3
+
+`sudo yum install rh-mongodb36-mongo-cxx-driver.x86_64 rh-mongodb36-boost-devel.x86_64`
 
 Server
 
