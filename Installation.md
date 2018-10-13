@@ -1,3 +1,6 @@
+Testd on CentOS 7
+
+
 `sudo yum install centos-release-scl`
 
 
