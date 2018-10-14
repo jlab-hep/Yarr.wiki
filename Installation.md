@@ -6,7 +6,7 @@ Testd on CentOS 7
 
 Library Need boost, mongocxx v3
 
-`sudo yum install rh-mongodb36-mongo-cxx-driver rh-mongodb36-boost-devel`
+`sudo yum install rh-mongodb36-mongo-cxx-driver-devel rh-mongodb36-boost-devel`
 
 
 If need Server
