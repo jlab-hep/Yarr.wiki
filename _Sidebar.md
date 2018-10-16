@@ -1,6 +1,10 @@
 * [HOME](https://github.com/jlabhep/Yarr/wiki)
+
 * [About](https://github.com/jlabhep/Yarr/wiki/About)
+
 * [Getting started](https://github.com/jlabhep/Yarr/wiki/Getting-started)
   * [Installation](https://github.com/jlabhep/Yarr/wiki/Installation)
   * [Configuration](https://github.com/jlabhep/Yarr/wiki/Configuration)
   * [Start a server](https://github.com/jlabhep/Yarr/wiki/Start-a-server)
+
+* [Tutorial](https://github.com/jlabhep/Yarr/wiki/Tutorial)
