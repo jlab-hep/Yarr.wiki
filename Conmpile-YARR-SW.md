@@ -1,11 +1,11 @@
-First git clone and checkout database YARR SW
+### First git clone and checkout database YARR SW
 ```
 git clone https://github.com/jlab-hep/Yarr.git
 cd Yarr
 git checkout database
 ```
 
-Use Makefile to compile
+### Use Makefile to compile
 ```
 ch src
 make -j4
