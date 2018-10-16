@@ -4,16 +4,14 @@
 `source /opt/rh/rh-mongodb36/enable`
 
 ### Create a config file for `mongod`
-`# mongod.conf
-
-# for documentation of all options, see:
-#   http://docs.mongodb.org/manual/reference/configuration-options/
-
-# Where and how to store data.
-storage:
+Create and open a config file named "mongod.conf", then copy below into config
+`# for documentation of all options, see:`
+`#   http://docs.mongodb.org/manual/reference/configuration-options/`
+`# Where and how to store data.`
+`storage:
   dbPath: db
   journal:
-    enabled: true
+    enabled: true`
 #  engine:
 #  mmapv1:
 #  wiredTiger:
