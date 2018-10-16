@@ -37,4 +37,5 @@ The binaries will be at
 `/opt/rh/rh-mongodb36/root/usr/bin`
 
 2. Another one is installing from mongoDB repository
+
 Please look at [Install MongoDB Community Edition on Linux](https://docs.mongodb.com/v3.6/administration/install-on-linux/) to install mongoDB server and client. Note, install **version 3.6 server** because the library is suitable for version 3.6 server.
