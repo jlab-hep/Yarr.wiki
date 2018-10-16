@@ -8,7 +8,7 @@
   * [Install server-client](https://github.com/jlab-hep/Yarr/wiki/Install-server-client)
   * [Start a local server](https://github.com/jlabhep/Yarr/wiki/Start-a-local-server)
 
-* [Usage](https://github.com/jlabhep/Yarr/wiki/Usage)
+* [Short tutorial](https://github.com/jlabhep/Yarr/wiki/Short-tutorial)
 
 * [How it works?](https://github.com/jlabhep/Yarr/wiki/How-it-works)
   * [tools](https://github.com/jlabhep/Yarr/wiki/tools)
