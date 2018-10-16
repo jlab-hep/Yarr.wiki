@@ -13,7 +13,7 @@ Create and open a config file named "mongod.conf", then copy below into config
 storage:
   dbPath: db
   journal:
-    enabled: true`
+    enabled: true
 #  engine:
 #  mmapv1:
 #  wiredTiger:
