@@ -5,7 +5,7 @@
 
 ### Create a config file for `mongod`
 Create and open a config file named "mongod.conf", then copy below into config
-`# for documentation of all options, see:`
+```# for documentation of all options, see:`
 `#   http://docs.mongodb.org/manual/reference/configuration-options/`
 `# Where and how to store data.`
 `storage:
@@ -30,7 +30,7 @@ net:
 
 # how the process runs
 processManagement:
-  timeZoneInfo: /usr/share/zoneinfo`
+  timeZoneInfo: /usr/share/zoneinfo```
 
 ### Start a server
 `mongod --dbpath <databse path> > mongod.log &`
