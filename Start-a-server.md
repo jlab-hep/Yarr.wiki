@@ -43,11 +43,16 @@ Caution
 `mongod --config mongod.conf &`
 
 ## Stop a server
-Find jobs number by typing
+Find job number by typing
 `ps aux | grep mongod`
 
-Then kill mongod
-`kill <jobs number>`
+It will show as below
+
+_hoge      359  5.7  0.6 976256 50072 ?        Sl   16:55   0:01 mongod --config mongod.conf_
+
+In this case, the mongod job number is '359'.
+
+Then kill mongod, `kill <job number>`
 
 
 
