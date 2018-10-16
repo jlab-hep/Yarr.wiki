@@ -1,4 +1,5 @@
-## Start a server
+## Local server?
+A local server is an unique server for one user.
 
 ### Load mongo DB source
 `source /opt/rh/rh-mongodb36/enable`
