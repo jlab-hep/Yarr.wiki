@@ -28,6 +28,7 @@ _-I/opt/rh/rh-mongodb36/root/usr/include/mongocxx/v_noabi -I/opt/rh/rh-mongodb36
 ### Install mongoDB server and client If need
 There are 2 choices.
 1.  One is installing from centos-release-scl repository
+
 `sudo yum install rh-mongodb36-mongodb-server rh-mongodb36-mongodb`
 
 The binaries will be at
