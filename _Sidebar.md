@@ -4,9 +4,18 @@
 
 * [Getting started](https://github.com/jlabhep/Yarr/wiki/Getting-started)
   * [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
-  * [Install server-client](https://github.com/jlab-hep/Yarr/wiki/Install-server-client)
   * [Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW)
-  * [Configuration](https://github.com/jlabhep/Yarr/wiki/Configuration)
-  * [Start a server](https://github.com/jlabhep/Yarr/wiki/Start-a-server)
+  * [Install server-client](https://github.com/jlab-hep/Yarr/wiki/Install-server-client)
+  * [Start a local server](https://github.com/jlabhep/Yarr/wiki/Start-a-local-server)
 
-* [Tutorial](https://github.com/jlabhep/Yarr/wiki/Tutorial)
+* [Usage](https://github.com/jlabhep/Yarr/wiki/Usage)
+
+* [How it works?](https://github.com/jlabhep/Yarr/wiki/How-it-works)
+  * [tools](https://github.com/jlabhep/Yarr/wiki/tools)
+  * [scripts](https://github.com/jlabhep/Yarr/wiki/scripts)
+
+* [Advance](https://github.com/jlabhep/Yarr/wiki/Advance)
+  * [Start a open server](https://github.com/jlabhep/Yarr/wiki/Start-a-open-server)
+  * [Use open server](https://github.com/jlabhep/Yarr/wiki/Use-open-server)
+  * [Useful commands](https://github.com/jlabhep/Yarr/wiki/Useful-commands)
+
