@@ -1,9 +1,40 @@
-Local server
+## Start a Local server
 
-Load mongo DB 3.6
+### Load mongo DB source
 `source /opt/rh/rh-mongodb36/enable`
 
-Start server
+### Create a config file for `mongod`
+`# mongod.conf
+
+# for documentation of all options, see:
+#   http://docs.mongodb.org/manual/reference/configuration-options/
+
+# Where and how to store data.
+storage:
+  dbPath: db
+  journal:
+    enabled: true
+#  engine:
+#  mmapv1:
+#  wiredTiger:
+
+# where to write logging data.
+systemLog:
+  destination: file
+  logAppend: true
+  path: mongod.log
+
+# network interfaces
+net:
+  port: 27017
+  bindIp: 127.0.0.1
+
+
+# how the process runs
+processManagement:
+  timeZoneInfo: /usr/share/zoneinfo`
+
+### Start a server
 `mongod --dbpath <databse path> > mongod.log &`
 
 * `dbpath` is to set where data stored.
