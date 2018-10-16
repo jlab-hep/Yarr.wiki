@@ -1,4 +1,4 @@
-## Start a Local server
+## Start a server
 
 ### Load mongo DB source
 `source /opt/rh/rh-mongodb36/enable`
@@ -40,4 +40,22 @@ Caution
 
 
 ### Start a server
-`mongod --config mongod.conf`
+`mongod --config mongod.conf &`
+
+## Stop a server
+Find jobs number by typing
+`ps aux | grep mongod`
+
+Then kill mongod
+`kill <jobs number>`
+
+
+
+## Advance
+Be careful and think again what you are doing before go on.
+
+### Open port
+```
+firewall-cmd --zone=public --add-port=27017/tcp --permanent
+firewall-cmd --reload
+``` 
