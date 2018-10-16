@@ -1,5 +1,6 @@
 This installation is for CentOS 7
 
+
 ### Add centos-release-scl repository
 `sudo yum install centos-release-scl`
 
@@ -20,7 +21,9 @@ Check the libraries,
 `echo $(pkg-config --cflags --libs libmongocxx)`
 
 This will show as below
+
 _-I/opt/rh/rh-mongodb36/root/usr/include/mongocxx/v_noabi -I/opt/rh/rh-mongodb36/root/usr/include/bsoncxx/v_noabi -L/opt/rh/rh-mongodb36/root/usr/lib64 -lmongocxx -lbsoncxx_
+
 
 ### Install mongoDB server and client If need
 `sudo yum install rh-mongodb36-mongodb-server rh-mongodb36-mongodb`
