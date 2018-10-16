@@ -6,10 +6,11 @@
 ### Create a config file for `mongod`
 Create and open a config file named "mongod.conf", then copy below into config
 ```
-# for documentation of all options, see:`
-`#   http://docs.mongodb.org/manual/reference/configuration-options/`
-`# Where and how to store data.`
-`storage:
+# for documentation of all options, see:
+#   http://docs.mongodb.org/manual/reference/configuration-options/
+
+# Where and how to store data.
+storage:
   dbPath: db
   journal:
     enabled: true`
@@ -28,18 +29,15 @@ net:
   port: 27017
   bindIp: 127.0.0.1
 
-
 # how the process runs
 processManagement:
   timeZoneInfo: /usr/share/zoneinfo
 ```
 
+Caution
+* "dbPath: db" in "storage:" means the data directory is 'db'. You need to make directory before start server
+* "path: mongod.log" in "systemLog:" means the log will be stored into 'mongod.log'. 
+
+
 ### Start a server
-`mongod --dbpath <databse path> > mongod.log &`
-
-* `dbpath` is to set where data stored.
-* `> mongod.log` is to write log into log file 
-* `&` is to run at background
-
-For example
-`mongod --dbpath $HOME/work/YARR/src/data/db`
+`mongod --config mongod.conf`
