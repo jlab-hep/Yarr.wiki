@@ -15,9 +15,11 @@ This installation is for CentOS 7
 `/opt/rh/rh-mongodb36/root/usr/lib64`
 
 To load path, type
+
 `source /opt/rh/rh-mongodb36/enable`
 
 Check the libraries, 
+
 `echo $(pkg-config --cflags --libs libmongocxx)`
 
 This will show as below
