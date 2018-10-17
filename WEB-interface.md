@@ -16,6 +16,7 @@ then, download mongoui
 ```
 git clone https://github.com/azat-co/mongoui.git
 cd mongoui
+git checkout v4.2.1
 npm i
 npm i opn
 ```
