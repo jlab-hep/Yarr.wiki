@@ -54,14 +54,3 @@ _hoge      359  5.7  0.6 976256 50072 ?        Sl   16:55   0:01 mongod --config
 In this case, the mongod job number is '359'.
 
 Then kill mongod, `kill <job number>`
-
-
-
-## Advance
-Be careful and think again what you are doing before go on.
-
-### Open port
-```
-firewall-cmd --zone=public --add-port=27017/tcp --permanent
-firewall-cmd --reload
-``` 
