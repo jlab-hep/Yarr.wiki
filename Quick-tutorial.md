@@ -112,7 +112,7 @@ componentTestRun look like,
                 "cts" : ISODate("2018-10-17T17:01:32.837Z"),
                 "mts" : ISODate("2018-10-17T17:01:32.837Z")
         },
-        "component" : "ERROR",
+        "component" : "MA-00",
         "state" : "...",
         "stage" : "...",
         "testType" : "digitalscan",
