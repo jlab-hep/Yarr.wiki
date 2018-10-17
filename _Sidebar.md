@@ -19,3 +19,11 @@
   * [Use open server](https://github.com/jlabhep/Yarr/wiki/Use-open-server)
   * [Useful commands](https://github.com/jlabhep/Yarr/wiki/Useful-commands)
 
+* [Data schema](https://github.com/jlabhep/Yarr/wiki/Data-schema)
+  * [component](https://github.com/jlabhep/Yarr/wiki/component)
+  * [componentModule](https://github.com/jlabhep/Yarr/wiki/componentModule)
+  * [testRun](https://github.com/jlabhep/Yarr/wiki/testRun)
+  * [componentTestRun](https://github.com/jlabhep/Yarr/wiki/componentTestRun)
+  * [testRunResult](https://github.com/jlabhep/Yarr/wiki/testResult)
+  * [Result](https://github.com/jlabhep/Yarr/wiki/testResult)
+  * [GridFS by default](https://github.com/jlabhep/Yarr/wiki/GridFS)
