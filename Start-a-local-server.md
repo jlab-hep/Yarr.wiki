@@ -2,7 +2,10 @@
 A local server is an unique server for one user.
 
 ### Load mongo DB source
+If you installed mongo DB server from centos-release-scl repository, type below to load.
+
 `source /opt/rh/rh-mongodb36/enable`
+
 
 ### Create a config file for `mongod`
 Create and open a config file named "mongod.conf", then copy below into config
