@@ -9,7 +9,7 @@
   * [Start a local server](https://github.com/jlabhep/Yarr/wiki/Start-a-local-server)
   * [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface)
 
-* [Short tutorial](https://github.com/jlabhep/Yarr/wiki/Short-tutorial)
+* [Quick tutorial](https://github.com/jlabhep/Yarr/wiki/Quick-tutorial)
 
 * [How it works?](https://github.com/jlabhep/Yarr/wiki/How-it-works)
   * [tools](https://github.com/jlabhep/Yarr/wiki/tools)
