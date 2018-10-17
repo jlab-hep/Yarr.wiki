@@ -8,7 +8,11 @@ hoge
 A kind of mongo gui
 
 Requires Node.js
-
+```
+sudo yum install epel-release
+sudo yum install nodejs
+```
+then, download mongoui
 ```
 git clone https://github.com/azat-co/mongoui.git
 cd mongoui
