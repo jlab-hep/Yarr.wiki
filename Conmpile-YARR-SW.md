@@ -5,6 +5,9 @@ cd Yarr
 git checkout database
 ```
 
+### Load mongocxx and boost libraries
+`source /opt/rh/rh-mongodb36/enable`
+
 ### Use Makefile to compile
 ```
 ch src
