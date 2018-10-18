@@ -13,7 +13,14 @@ Then, use 'Yarr/src/tools/dbWriteComponent.cpp' to write into DB.
 `./bin/dbWriteComponent component-MA-00.json`
 
 The data will be at "component" collection in "yarrdb" database
-
+```
+> db.component.find().pretty()
+{
+        "_id" : ObjectId("5bc76aa885912960524c2f32"),
+        "componentType" : "Front-end Chip",
+        "serialNumber" : "MA-00"
+}
+```
 
 ### 2. Use 'scanConsole'
 
@@ -25,6 +32,7 @@ It will create "testRun" and "componentTestRun" document, at "testRun", "compone
 
 testRun looks like
 ```
+> db.testRun.find().pretty()
 {
         "_id" : ObjectId("5bc76aec859129609a53ea22"),
         "sys" : {
@@ -105,6 +113,7 @@ testRun looks like
 
 componentTestRun look like,
 ```
+> db.componentTestRun.find().pretty()
 {
         "_id" : ObjectId("5bc76aec859129609a53ea23"),
         "sys" : {
@@ -112,7 +121,7 @@ componentTestRun look like,
                 "cts" : ISODate("2018-10-17T17:01:32.837Z"),
                 "mts" : ISODate("2018-10-17T17:01:32.837Z")
         },
-        "component" : "MA-00",
+        "component" : "5bc76aa885912960524c2f32",
         "state" : "...",
         "stage" : "...",
         "testType" : "digitalscan",
