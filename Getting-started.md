@@ -1,3 +1,5 @@
-* [Installation](https://github.com/jlab-hep/Yarr/wiki/Installation)
-* [Configuration](https://github.com/jlab-hep/Yarr/wiki/Configuration)
-* [Start a server](https://github.com/jlab-hep/Yarr/wiki/Start-a-server)
+  * [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
+  * [Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW)
+  * [Install server-client](https://github.com/jlab-hep/Yarr/wiki/Install-server-client)
+  * [Start a local server](https://github.com/jlabhep/Yarr/wiki/Start-a-local-server)
+  * [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface)
