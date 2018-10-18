@@ -1,6 +1,6 @@
 * [HOME](https://github.com/jlabhep/Yarr/wiki)
 
-* [About](https://github.com/jlabhep/Yarr/wiki/About)
+* [About DB for YARR](https://github.com/jlabhep/Yarr/wiki/About)
 
 * [Getting started](https://github.com/jlabhep/Yarr/wiki/Getting-started)
   * [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
