@@ -12,8 +12,8 @@
 * [Quick tutorial](https://github.com/jlabhep/Yarr/wiki/Quick-tutorial)
 
 * [How it works?](https://github.com/jlabhep/Yarr/wiki/How-it-works)
-  * [tools](https://github.com/jlabhep/Yarr/wiki/tools)
-  * [scripts](https://github.com/jlabhep/Yarr/wiki/scripts)
+  * [Yarr/src/tools](https://github.com/jlabhep/Yarr/wiki/tools)
+  * [Yarr/src/scripts](https://github.com/jlabhep/Yarr/wiki/scripts)
 
 * [Advance](https://github.com/jlabhep/Yarr/wiki/Advance)
   * [Start a open server](https://github.com/jlabhep/Yarr/wiki/Start-a-open-server)
