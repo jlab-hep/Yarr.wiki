@@ -1,7 +1,7 @@
-### 1. Register some component
+### 1. Register chip component
 component types: Front-end Chip, Module
 
-In case of using 1 FE-I4B chip, create a component json (e.g. component-MA-00.json)
+In case of using one RD53A chip, create a component json (e.g. component-MA-00.json)
 ```
 {
   "serialNumber": "MA-00",
@@ -21,6 +21,7 @@ The data will be at "component" collection in "yarrdb" database
         "serialNumber" : "MA-00"
 }
 ```
+### 1.5 Register module
 
 ### 2. Use 'scanConsole'
 
