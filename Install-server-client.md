@@ -19,11 +19,11 @@ enabled=1
 gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
 ```
 `$ yum install mongodb-org`<br>
-If you are using SELinux, you must configure SELinux to allow MongoDB to start on Red Hat Linux-based systems (Red Hat Enterprise Linux or CentOS Linux).<br>
-If SELinux is in enforcing mode, enable access to the relevant ports that the MongoDB deployment will use (e.g. 27017). 
+
+If SELinux is in enforcing mode, enable access to the relevant ports that the MongoDB deployment will use (e.g. 27017). <br>
 See Default MongoDB Port for more information on MongoDB’s default ports. 
-For default settings, this can be accomplished by running:<br>
-`$ semanage port -a -t mongod_port_t -p tcp 27017`
+For default settings, this can be accomplished by running: <br>
+`$ semanage port -a -t mongod_port_t -p tcp <MongoDB port (e.g.27017)>`
 
 
 Please look at [Install MongoDB Community Edition on Linux](https://docs.mongodb.com/v3.6/administration/install-on-linux/) to install mongoDB server and client. Note, install **version 3.6 server** because the library is suitable for version 3.6 server.
