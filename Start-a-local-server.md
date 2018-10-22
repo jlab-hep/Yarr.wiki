@@ -64,5 +64,8 @@ Then kill mongod, `kill <job number>`
 ### Start a server
 `systemctl start mongod.service`
 
+### Ensure that MongoDB will start following a system reboot
+`systemctl enable mongod.service`
+
 ### Stop a server
 `systemctl stop mongod.service`
