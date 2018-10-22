@@ -23,4 +23,4 @@ npm i opn
 
 To start, type `node .` or `npm start`
 
-It will open http://localhost:3000 automatically
+It will open http://localhost:3001 automatically
