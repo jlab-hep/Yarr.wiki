@@ -1,6 +1,7 @@
 ## Local server?
 A local server is an unique server for one user.
 
+1.  Installed from centos-release-scl repository
 ### Load mongo DB source
 If you installed mongo DB server from centos-release-scl repository, type below to load.
 
@@ -57,3 +58,11 @@ _hoge      359  5.7  0.6 976256 50072 ?        Sl   16:55   0:01 mongod --config
 In this case, the mongod job number is '359'.
 
 Then kill mongod, `kill <job number>`
+
+
+2. Installed from mongoDB repository
+### Start a server
+`systemctl start mongod.service`
+
+## Stop a server
+`systemctl stop mongod.service`
