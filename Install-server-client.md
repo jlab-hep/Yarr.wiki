@@ -24,5 +24,5 @@ If SELinux is in enforcing mode, enable access to the relevant ports that the Mo
 For default settings, this can be accomplished by running: <br>
 `$ semanage port -a -t mongod_port_t -p tcp <MongoDB port (e.g.27017)>`
 
-~for more information~<br>
+-for more information-<br>
 Please look at [Install MongoDB Community Edition on Linux](https://docs.mongodb.com/v3.6/administration/install-on-linux/) to install mongoDB server and client. Note, install **version 3.6 server** because the library is suitable for version 3.6 server.
