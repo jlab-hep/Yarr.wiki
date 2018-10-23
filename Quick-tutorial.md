@@ -1,33 +1,30 @@
-### 1. Register chip component
+### 1. Ready
 component types: Front-end Chip, Module
 
-In case of using one RD53A chip, create a component json (e.g. component-MA-00.json)
+In case of using one RD53A single chip card, create and edit connectivity config json (e.g. Yarr/src/config/connectivity/rd53a_setup.json)
 ```
 {
-  "serialNumber": "MA-00",
-  "componentType": "Front-end Chip"
+    "chipType" : "RD53A",
+    "chips" : [
+        {
+            "serialNumber": "0x0707",
+            "config" : "configs/rd53a_test.json",
+            "tx" : 0,
+            "rx" : 0
+        }
+    ]
 }
 ```
-Then, use 'Yarr/src/tools/dbWriteComponent.cpp' to write into DB.
 
-`./bin/dbWriteComponent component-MA-00.json`
-
-The data will be at "component" collection in "yarrdb" database
-```
-> db.component.find().pretty()
-{
-        "_id" : ObjectId("5bc76aa885912960524c2f32"),
-        "componentType" : "Front-end Chip",
-        "serialNumber" : "MA-00"
-}
-```
-### 1.5 Register module
 
 ### 2. Use 'scanConsole'
 
 Execute 'Yarr/src/tools/scanConsole.cpp' with option "-W \<Serial Number\>"
 
-e.g.) `./bin/scanConsole -r configs/specCfg.json -c configs/test-fei4b.json -p -s digitalscan -W MA-00`
+e.g.) `/bin/scanConsole -r configs/controller/specCfg.json -c configs/connectivity/rd53a_setup.json -p -s configs/scans/rd53a/std_analogscan.json -W 0x0707`
+
+
+***
 
 It will create "testRun" and "componentTestRun" document, at "testRun", "componentTestRun" collection in "yarrdb" database.
 
