@@ -6,7 +6,9 @@ This installation is for CentOS 7
 
 
 ### Install libraries, mongocxx-v3 and boost
-`sudo yum install rh-mongodb36-mongo-cxx-driver-devel rh-mongodb36-boost-devel`
+`sudo yum install devtoolset-7 rh-mongodb36-mongo-cxx-driver-devel rh-mongodb36-boost-devel`
+
+***
 
 * The header files will be at
 `/opt/rh/rh-mongodb36/root/usr/include`
