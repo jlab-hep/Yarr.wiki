@@ -53,4 +53,4 @@ This allows apache connect to mongo server
 
 ## Restart apache service
 
-sudo systemctl restart httpd
+`sudo systemctl restart httpd`
