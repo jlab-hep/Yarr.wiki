@@ -1,3 +1,4 @@
+Base on python2.7, to use python3, view below.
 ## Install python-pip and modules
 
 ```
@@ -54,3 +55,21 @@ This allows apache connect to mongo server
 ## Restart apache service
 
 `sudo systemctl restart httpd`
+
+
+
+
+# Incase of using python3
+## Install apache2
+
+`sudo yum install httpd httpd-devel`
+
+
+## Install python-pip and modules (wsgi)
+
+```
+sudo yum install epel-release
+sudo yum install python36 python36-setuptools
+sudo easy_install-3.6 pip
+sudo pip3 install flask-pymongo pdf2image mod_wsgi
+```
