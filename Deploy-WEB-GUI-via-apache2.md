@@ -13,7 +13,6 @@ sudo pip install flask-pymongo pdf2image
 
 ```
 cd /var/www
-sudo mkdir web-app-db-yarr
 sudo git clone https://gitlab.cern.ch/akubota/web-app-db-yarr.git
 sudo chown -R $USER web-app-db-yarr
 sudo chgrp -R $USER web-app-db-yarr
