@@ -21,7 +21,7 @@ sudo chgrp -R $USER web-app-db-yarr
 
 ## Configure apache2 and wsgi
 
-Create and edit apache config file /etc/httpd/conf.d/web-app-db-yarr.conf
+Create and edit apache config file `/etc/httpd/conf.d/web-app-db-yarr.conf`
 ```
 <VirtualHost *:80>
     WSGIDaemonProcess app user=apache group=apache threads=5
@@ -37,7 +37,7 @@ Create and edit apache config file /etc/httpd/conf.d/web-app-db-yarr.conf
 </VirtualHost>
 ```
 
-Then, create and edit /var/www/web-app-db-yarr/.wsgi
+Then, create and edit `/var/www/web-app-db-yarr/.wsgi`
 ```
 # coding: utf-8
 import sys
