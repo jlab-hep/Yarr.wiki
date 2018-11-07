@@ -73,3 +73,10 @@ sudo yum install python36 python36-setuptools
 sudo easy_install-3.6 pip
 sudo pip3 install flask-pymongo pdf2image mod_wsgi
 ```
+
+## Additional config setting
+add a line on `/etc/httpd/conf.d/web-app-db-yarr.conf`, to tell apache to use python3 wsgi_module.
+
+```
+LoadModule wsgi_module /usr/local/lib64/python3.6/site-packages/mod_wsgi/server/mod_wsgi-py36.cpython-36m-x86_64-linux-gnu.so
+```
