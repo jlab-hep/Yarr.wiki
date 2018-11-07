@@ -60,12 +60,15 @@ This allows apache connect to mongo server
 
 
 # Incase of using python3
-## Install apache2
+## Remove python2 mod_wsgi
+`sudo yum remove mod_wsgi`
+
+## Install apache2 devel
 
 `sudo yum install httpd httpd-devel`
 
 
-## Install python-pip and modules (wsgi)
+## Install python3, pip3 and modules (include wsgi)
 
 ```
 sudo yum install epel-release
