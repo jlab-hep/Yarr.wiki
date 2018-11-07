@@ -43,16 +43,10 @@ Create and edit apache config file /etc/httpd/conf.d/web-app-db-yarr.conf
 Create and edit /var/www/web-app-db-yarr/.wsgi
 ```
 # coding: utf-8
-from flask import Flask
+import sys
+sys.path.insert(0, '/var/www/web-app-db-yarr')
 
-app = Flask(__name__)
-
-@app.route("/")
-def hello():
-    return "Hello, Flask!"
-
-if __name__ == "__main__":
-    app.run()
+from app import app as application
 ```
 
 sudo systemctl restart httpd
