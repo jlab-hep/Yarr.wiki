@@ -37,7 +37,7 @@ Create and edit apache config file `/etc/httpd/conf.d/web-app-db-yarr.conf`
 </VirtualHost>
 ```
 
-Then, create and edit `/var/www/web-app-db-yarr/.wsgi`
+Then, create and edit WSGI adapter `/var/www/web-app-db-yarr/.wsgi`
 ```
 # coding: utf-8
 import sys
