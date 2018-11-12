@@ -3,6 +3,20 @@ This web interface is to view, edit, delete data that token by database for yarr
 
 ## Installation
 
+### Install on user directory
+In case of none-sudo user, 
+
+* Install pip
+```
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+python get-pip.py --user
+```
+
+* Install python modules
+```
+pip install --user flask-pymongo pdf2image
+```
+
 ## Start a web server
 
 
