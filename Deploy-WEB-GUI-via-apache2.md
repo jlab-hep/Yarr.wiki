@@ -57,6 +57,12 @@ This allows apache connect to mongo server
 `sudo systemctl restart httpd`
 
 
+## Open 80 port if need
+```
+sudo firewall-cmd --add-service=http --permanent
+sudo firewall-cmd --reload
+```
+
 
 
 # Incase of using python3
