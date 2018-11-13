@@ -1,4 +1,4 @@
-Base on python2.7, to use python3, view below.
+Tested this web app on CentOS 7. The app is powered by python2.7, to use python3, view below.
 ## Install python-pip and modules
 
 ```
