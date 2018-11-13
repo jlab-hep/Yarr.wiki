@@ -40,6 +40,7 @@ Create and edit apache config file `/etc/httpd/conf.d/web-app-db-yarr.conf`
 
 Then, create and edit WSGI adapter `/var/www/web-app-db-yarr/.wsgi`
 ```
+#!/bin/python
 # coding: utf-8
 import sys
 sys.path.insert(0, '/var/www/web-app-db-yarr')
