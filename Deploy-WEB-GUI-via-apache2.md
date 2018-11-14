@@ -2,6 +2,7 @@ Tested this web app on CentOS 7. The app is powered by python2.7, to use python3
 ## Install python-pip and modules
 
 ```
+sudo yum install epel-release
 sudo yum install python python-pip
 sudo pip install flask-pymongo pdf2image
 ```
