@@ -80,9 +80,9 @@ sudo firewall-cmd --reload
 
 ```
 sudo yum install epel-release
-sudo yum install python36 python36-setuptools
+sudo yum install python36 python36-devel python36-setuptools
 sudo easy_install-3.6 pip
-sudo pip3 install flask-pymongo pdf2image mod_wsgi
+sudo /usr/local/bin/pip3 install flask-pymongo pdf2image mod_wsgi
 ```
 
 ## Additional config setting
