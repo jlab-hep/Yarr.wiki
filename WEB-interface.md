@@ -16,8 +16,12 @@ python get-pip.py --user
 ```
 pip install --user flask-pymongo pdf2image python-dateutil
 ```
-
 ## Start a web server
+
+* requirements
+ - mongodb is running
+ - added the path to ROOT library where ROOT.py is
+ - python 2.X or 3.X which can use PyROOT
 
 * Download web-app-db-yarr
 ```
@@ -41,16 +45,13 @@ app.run(host='<IP address>')
 ```
 
 * Run the application
-** requirements
- - mongodb is running
- - added the path to ROOT library where ROOT.py is
 ```
 python app.py
 
-~~~
+* Serving Flask app "app" (lazy loading)
 * Running on http://localhost:5000/
 ```
-type "<IP address>:5000" in browser to check the viewer
+type "localhost:5000" in browser to check the viewer
 
 # mongoui
 It is a kind of mongo gui to view data in JSON document. It allows to add, edit, delete documents.
