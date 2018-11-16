@@ -14,13 +14,43 @@ python get-pip.py --user
 
 * Install python modules
 ```
-pip install --user flask-pymongo pdf2image
+pip install --user flask-pymongo pdf2image python-dateutil
 ```
 
 ## Start a web server
 
+* Download web-app-db-yarr
+```
+git clone https://gitlab.cern.ch/akubota/web-app-db-yarr.git
+```
 
+* Modify some codes in app.py
+in the beginning part 
+```
+app.config["MONGO_URI"] = "mongodb://<IP address>:<port>/<dbName>"
+client = MongoClient(host=<IP address>, port=<port>)
+userdb = client[<User dbName>]
+# IP address : "localhost" or IP address of server with mongodb
+# port : TCP port used by mongodb (default:27017)
+# dbName : select database to show (default:yarrdb)
+```
+in the last part
+```
+app.run(host='<IP address>')
+# IP address : "127.0.0.1" or IP address of the machine that flask app is running
+```
 
+* Run the application
+** requirements
+ - mongodb is running
+ - added the path to ROOT library where ROOT.py is
+```
+python app.py
+
+~~~
+* Running on http://localhost:5000/
+```
+type "<IP address>:5000" in browser to check the viewer
 
 # mongoui
 It is a kind of mongo gui to view data in JSON document. It allows to add, edit, delete documents.
