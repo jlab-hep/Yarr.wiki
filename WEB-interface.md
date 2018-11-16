@@ -3,19 +3,6 @@ This web interface is to view, edit, delete data that token by database for yarr
 
 ## Installation
 
-### Install on user directory
-In case of none-sudo user, 
-
-* Install pip
-```
-curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
-python get-pip.py --user
-```
-
-* Install python modules
-```
-pip install --user flask-pymongo pdf2image python-dateutil
-```
 ## Start a web server
 
 * requirements
@@ -52,6 +39,21 @@ python app.py
 * Running on http://localhost:5000/
 ```
 type "localhost:5000" in browser to check the viewer
+
+
+### \* Install on user directory
+In case of none-sudo user, 
+
+* Install pip
+```
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+python get-pip.py --user
+```
+
+* Install python modules
+```
+pip install --user flask-pymongo pdf2image python-dateutil
+```
 
 # mongoui
 It is a kind of mongo gui to view data in JSON document. It allows to add, edit, delete documents.
