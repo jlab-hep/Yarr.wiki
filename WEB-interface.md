@@ -7,6 +7,7 @@ This web interface is to view, edit, delete data that token by database for yarr
 ### Install pip and modules
 
 * Install pip
+
 `sudo yum install python-pip`
 
 In case of none-sudo user, do below to install on local.
@@ -16,6 +17,7 @@ python get-pip.py --user
 ```
 
 * Install python modules
+
 `sudo pip install flask-pymongo pdf2image python-dateutil`
 In case of non-sudo user, add `--user` option to install on local.
 
