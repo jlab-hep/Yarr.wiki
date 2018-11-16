@@ -19,9 +19,9 @@ pip install --user flask-pymongo pdf2image python-dateutil
 ## Start a web server
 
 * requirements
- + mongodb is running
- + added the path to ROOT library where ROOT.py is
- + python 2.X or 3.X which can use PyROOT
+* * mongodb is running
+* * added the path to ROOT library where ROOT.py is
+* * python 2.X or 3.X which can use PyROOT
 
 * Download web-app-db-yarr
 ```
