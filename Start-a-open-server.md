@@ -28,8 +28,10 @@ sudo mv var/lib/mongo /var/lib/.
 ```
 
 4. Change permission, context
-
-`sudo chcon -R -u system_u -t mongod_var_lib_t /var/lib/mongo/ sudo chown -R mongod:mongod /var/lib/mongo`
+```
+sudo chcon -R -u system_u -t mongod_var_lib_t /var/lib/mongo/ 
+sudo chown -R mongod:mongod /var/lib/mongo
+```
 
 5. Restart mongo
 
