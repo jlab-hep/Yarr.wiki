@@ -11,7 +11,7 @@ systemctl enable mongod
 systemctl start mongod
 ```
 
-* Use mongo data directory from other site
+## Use mongo data directory from other site
 
 1. stop mongod
 
