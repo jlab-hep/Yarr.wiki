@@ -11,6 +11,27 @@ systemctl enable mongod
 systemctl start mongod
 ```
 
+* Use mongo data directory from other site
+
+1. stop mongod
+
+`sudo systemctl stop mongod.service`
+
+2. Backup (or delete) original mongo directory
+`sudo tar zcvf /var/lib/mongo_backup.tar.gz /var/lib/mongo`
+
+3. Download and copy data directory
+```
+tar zxvf mongo-181109-fixed.tar.gz
+sudo mv var/lib/mongo /var/lib/.
+```
+
+4. Change permission, context
+`sudo chcon -R -u system_u -t mongod_var_lib_t /var/lib/mongo/ sudo chown -R mongod:mongod /var/lib/mongo`
+
+5. Restart mongo
+`sudo systemctl start mongod.service`
+
 
 * Open port
 ```
