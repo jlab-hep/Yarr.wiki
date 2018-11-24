@@ -39,7 +39,7 @@ sudo chown -R mongod:mongod /var/lib/mongo
 
 ## Backup mongoDB database
 ```
-date=`date +"%y-%m-%d"`
+date=`date +"%y%m%d"`
 sudo tar zcvf mongo-${date}.tar.gz /var/lib/mongo
 ```
 
