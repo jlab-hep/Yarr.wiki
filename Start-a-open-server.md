@@ -37,6 +37,13 @@ sudo chown -R mongod:mongod /var/lib/mongo
 
 `sudo systemctl start mongod.service`
 
+## Backup mongoDB database
+```
+date=`date +"%y-%m-%d"`
+sudo tar zcvf mongo-${date}.tar.gz /var/lib/mongo
+```
+
+
 
 ## Open port
 Do not open port to network unless you are network expert!
