@@ -29,7 +29,6 @@ sudo mv var/lib/mongo /var/lib/.
 
 4. Change permission, context
 ```
-sudo systemctl stop mongod.service
 sudo chcon -R -u system_u -t mongod_var_lib_t /var/lib/mongo/ 
 sudo chown -R mongod:mongod /var/lib/mongo
 ```
@@ -40,6 +39,7 @@ sudo chown -R mongod:mongod /var/lib/mongo
 
 ## Backup mongoDB database
 ```
+sudo systemctl stop mongod.service
 date=`date +"%y%m%d"`
 sudo tar zcvf mongo-${date}.tar.gz /var/lib/mongo
 ```
