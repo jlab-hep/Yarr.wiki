@@ -42,6 +42,7 @@ sudo chown -R mongod:mongod /var/lib/mongo
 sudo systemctl stop mongod.service
 date=`date +"%y%m%d"`
 sudo tar zcvf mongo-${date}.tar.gz /var/lib/mongo
+sudo systemctl restart mongod.service
 ```
 
 
