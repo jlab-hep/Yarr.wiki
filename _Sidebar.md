@@ -16,8 +16,7 @@
   * [Yarr/src/scripts](https://github.com/jlabhep/Yarr/wiki/scripts)
 
 * [Advance](https://github.com/jlabhep/Yarr/wiki/Advance)
-  * [Start a open server](https://github.com/jlabhep/Yarr/wiki/Start-a-open-server)
-  * [Use open server](https://github.com/jlabhep/Yarr/wiki/Use-open-server)
+  * [Control mongo DB server](https://github.com/jlabhep/Yarr/wiki/Start-a-open-server)
   * [Deploy WEB GUI via apache2](https://github.com/jlabhep/Yarr/wiki/Deploy-WEB-GUI-via-apache2)
   * [Useful commands](https://github.com/jlabhep/Yarr/wiki/Useful-commands)
 
