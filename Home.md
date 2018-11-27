@@ -8,7 +8,9 @@ On this wiki includes,
 * Advance
 * Data schema
 
-# Contact
+
+# Contact to
+
 Developer:
-* Eunchong Kim, E-mail: eunchong.kim(a)cern.ch
-* Alisa Kubota, E-mail: arisa.kubota(a)cern.ch
+* [Eunchong Kim](https://github.com/newini), Institution: [Tokyo Tech](http://www-hep.phys.titech.ac.jp/jlab/index_e.html), E-mail: eunchong.kim(a)cern.ch
+* [Alisa Kubota](https://github.com/arisakubota), Institution: [Tokyo Tech](http://www-hep.phys.titech.ac.jp/jlab/index_e.html), E-mail: arisa.kubota(a)cern.ch
