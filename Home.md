@@ -11,10 +11,6 @@ On this wiki includes,
 
 # Contact to
 
-Developer:
-* [Eunchong Kim](https://github.com/newini), Institution: [Tokyo Tech](http://www-hep.phys.titech.ac.jp/jlab/index_e.html), E-mail: eunchong.kim(a)cern.ch
-* [Alisa Kubota](https://github.com/arisakubota), Institution: [Tokyo Tech](http://www-hep.phys.titech.ac.jp/jlab/index_e.html), E-mail: arisa.kubota(a)cern.ch
-
-|Title|Type|Description|
-|:-|:-|:-|
-|table|string|テーブルを表示したい|
+|Role|Name|Description|Institution|E-mail|
+|Developer|[Eunchong Kim](https://github.com/newini)|[Tokyo Tech](http://www-hep.phys.titech.ac.jp/jlab/index_e.html)|eunchong.kim(a)cern.ch|
+|Developer|[Alisa Kubota](https://github.com/arisakubota)|[Tokyo Tech](http://www-hep.phys.titech.ac.jp/jlab/index_e.html)|arisa.kubota(a)cern.ch|
