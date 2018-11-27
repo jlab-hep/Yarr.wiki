@@ -7,3 +7,8 @@ On this wiki includes,
 * How it works?
 * Advance
 * Data schema
+
+# Contact
+Developer:
+* Eunchong Kim, E-mail: eunchong.kim(a)cern.ch
+* Alisa Kubota, E-mail: arisa.kubota(a)cern.ch
