@@ -36,20 +36,7 @@ git clone https://gitlab.cern.ch/akubota/web-app-db-yarr.git
 
 * Modify some codes in app.py
 
-in the beginning part 
-```
-app.config["MONGO_URI"] = "mongodb://<IP address>:<port>/<dbName>"
-client = MongoClient(host=<IP address>, port=<port>)
-userdb = client[<User dbName>]
-# IP address : "localhost" or IP address of server with mongodb
-# port : TCP port used by mongodb (default:27017)
-# dbName : select database to show (default:yarrdb)
-```
-in the last part
-```
-app.run(host='<IP address>')
-# IP address : "127.0.0.1" or IP address of the machine that flask app is running
-```
+Check README.md in gitlab to modify codes.
 
 * Run the application
 ```
