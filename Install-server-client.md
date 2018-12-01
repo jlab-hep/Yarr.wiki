@@ -15,7 +15,7 @@ then,
 Please look at [Install MongoDB Community Edition on Linux](https://docs.mongodb.com/v3.6/administration/install-on-linux/) to install mongoDB server and client.
 
 * Add repository
-`$ sudo vim /etc/yum.repos.d/mongodb-org-3.6.repo`
+Create and open `/etc/yum.repos.d/mongodb-org-3.6.repo`, then insert below and save.
 ```
 [mongodb-org-3.6]
 name=MongoDB Repository
