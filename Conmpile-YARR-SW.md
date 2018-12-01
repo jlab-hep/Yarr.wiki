@@ -1,18 +1,33 @@
-### First git clone and checkout database YARR SW
+# Version of DB on YARR SW
+There is 2 version of DB on YARR SW by ASIC types. One is for RD53A, another is for FEI4B.
+
+
+### 1) Git clone 
 ```
 git clone https://github.com/jlab-hep/Yarr.git
 cd Yarr
-git checkout database
 ```
+### 2) Choose DB on YARR SW version
+* For RD53A,
 
-### Load mongocxx and boost libraries
+`git checkout database`
+
+* For FEI4B
+
+`git checkout old-yarr-db`
+
+
+### 3) Load mongocxx and boost libraries
 `source /opt/rh/rh-mongodb36/enable`
 
-### Use Makefile to compile
+### 4) Use Makefile to compile
 ```
 ch src
 make -j4
 ```
+
+Wait a couple of minutes. If there is no error occurred, It succeed!
+
 
 In [database branch](https://github.com/jlab-hep/Yarr), we added boost and mongocxx-v3's header files path and libraries path.
 
