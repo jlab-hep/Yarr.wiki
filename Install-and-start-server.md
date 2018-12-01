@@ -55,7 +55,7 @@ Install **version 3.6 server** because the library is suitable for version 3.6 s
 
 
 
-## A. Use SCL
+## B. Use SCL (not recommend)
 ### 1) Install from centos-release-scl repository
 `sudo yum install rh-mongodb36-mongodb-server rh-mongodb36-mongodb`
 
