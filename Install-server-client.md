@@ -1,4 +1,3 @@
-## Install mongoDB server and client
 There are 2 choices.
 
 ### 1.  Installing from centos-release-scl repository
