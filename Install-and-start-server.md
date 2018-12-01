@@ -23,6 +23,7 @@ gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
 
 
 * Check
+
 type `mogno --version`
 
 The result will be like below:
