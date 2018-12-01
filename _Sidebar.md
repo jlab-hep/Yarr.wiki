@@ -4,8 +4,8 @@
 
 * [Getting started](https://github.com/jlabhep/Yarr/wiki/Getting-started)
   * [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
-  * [Install and start server](https://github.com/jlab-hep/Yarr/wiki/Install-and-start-server)
   * [Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW)
+  * [Install and start server](https://github.com/jlab-hep/Yarr/wiki/Install-and-start-server)
   * [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface)
 
 * [Quick tutorial](https://github.com/jlabhep/Yarr/wiki/Quick-tutorial)
