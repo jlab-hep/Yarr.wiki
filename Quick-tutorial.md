@@ -23,7 +23,12 @@ For example, in case of using one RD53A single chip card, create and edit connec
 
 Execute 'Yarr/src/tools/scanConsole.cpp' with option "-W "
 
-e.g.) `/bin/scanConsole -r configs/controller/specCfg.json -c configs/connectivity/rd53a_setup.json -p -s configs/scans/rd53a/std_analogscan.json -W`
+e.g.) 
+```
+/bin/scanConsole -r configs/controller/specCfg.json -p \
+-c configs/connectivity/rd53a_setup.json \
+-s configs/scans/rd53a/std_analogscan.json -W
+```
 
 * It will create component document of module/chips if there is no their.
 * It will write all output files on scanConsole output directory to DB.
