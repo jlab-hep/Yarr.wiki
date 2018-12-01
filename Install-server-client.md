@@ -13,7 +13,9 @@ then,
 `source /opt/rh/rh-mongodb36/enable`
 
 ### 2. Installing from mongoDB repository
+Please look at [Install MongoDB Community Edition on Linux](https://docs.mongodb.com/v3.6/administration/install-on-linux/) to install mongoDB server and client.
 
+* Add repository
 `$ sudo vim /etc/yum.repos.d/mongodb-org-3.6.repo`
 ```
 [mongodb-org-3.6]
@@ -23,6 +25,8 @@ gpgcheck=1
 enabled=1
 gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
 ```
+* Install
+
 `$ yum install mongodb-org`<br>
 
 ## Check
@@ -47,5 +51,5 @@ If SELinux is in enforcing mode, enable access to the relevant ports that the Mo
 For default settings, this can be accomplished by running: <br>
 `$ semanage port -a -t mongod_port_t -p tcp 27017`
 
--for more information-<br>
-Please look at [Install MongoDB Community Edition on Linux](https://docs.mongodb.com/v3.6/administration/install-on-linux/) to install mongoDB server and client. Note, install **version 3.6 server** because the library is suitable for version 3.6 server.
+* About mongo DB version
+Install **version 3.6 server** because the library is suitable for version 3.6 server.
