@@ -1,17 +1,10 @@
-There are 2 choices. Choose one of them.
 
-### A.  Installing from centos-release-scl repository
 
-`$ sudo yum install rh-mongodb36-mongodb-server rh-mongodb36-mongodb`
+There are 2 choices. We recommend first one. 
 
-The binaries will be at
-`/opt/rh/rh-mongodb36/root/usr/bin`
 
-then,
-
-`source /opt/rh/rh-mongodb36/enable`
-
-### B. Installing from mongoDB repository
+## A. Common way
+### 1) Install from common mongoDB repository
 Please look at [Install MongoDB Community Edition on Linux](https://docs.mongodb.com/v3.6/administration/install-on-linux/) to install mongoDB server and client.
 
 * Add repository
@@ -26,11 +19,11 @@ gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
 ```
 * Install
 
-`$ yum install mongodb-org`<br>
+`sudo yum install mongodb-org`
 
-## Check
 
-`mogno --version`
+* Check
+type `mogno --version`
 
 The result will be like below:
 ```
@@ -48,6 +41,87 @@ build environment:
 * About mongo DB version
 
 Install **version 3.6 server** because the library is suitable for version 3.6 server.
+
+
+### 2) Start a server
+`sudo systemctl start mongod.service`
+
+### Others
+
+* Ensure that MongoDB will start following a system reboot by `sudo systemctl enable mongod.service`
+
+* Stop a server by `sudo systemctl stop mongod.service`
+
+
+
+## A. Use SCL
+### 1) Install from centos-release-scl repository
+`sudo yum install rh-mongodb36-mongodb-server rh-mongodb36-mongodb`
+
+The binaries will be at
+`/opt/rh/rh-mongodb36/root/usr/bin`
+
+### 2) Load path
+`source /opt/rh/rh-mongodb36/enable`
+
+### 3) Start a local server
+* (1) Create a database directory
+```
+cd
+mkdir mongodb
+cd mongodb
+```
+
+* (2) Create a config file for `mongod`
+
+Create and open a config file named "mongod.conf", then copy below into config
+```
+# for documentation of all options, see:
+#   http://docs.mongodb.org/manual/reference/configuration-options/
+
+# Where and how to store data.
+storage:
+  dbPath: db
+  journal:
+    enabled: true
+
+# where to write logging data.
+systemLog:
+  destination: file
+  logAppend: true
+  path: mongod.log
+
+# network interfaces
+net:
+  port: 27017
+  bindIp: 127.0.0.1
+
+# how the process runs
+processManagement:
+  timeZoneInfo: /usr/share/zoneinfo
+```
+
+Note:
+"dbPath: db" in "storage:" means the data directory is 'db'.
+"path: mongod.log" in "systemLog:" means the log will be stored into 'mongod.log'. 
+
+* (3) Create a storage directory
+
+`mkdir db`
+
+* (4) Start a server
+
+`mongod --config mongod.conf &`
+
+
+* Stop a server
+First type `mongo` to use mongo shell, then 
+```
+use admin
+db.shutdownServer()
+```
+
+(To kill local user server, Find job number by typing `ps aux | grep mongod`. Then `kill 5711`)
 
 
 ## If there is problem
