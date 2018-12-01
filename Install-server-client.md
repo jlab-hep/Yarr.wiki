@@ -1,6 +1,6 @@
-There are 2 choices.
+There are 2 choices. Choose one of them.
 
-### 1.  Installing from centos-release-scl repository
+### A.  Installing from centos-release-scl repository
 
 `$ sudo yum install rh-mongodb36-mongodb-server rh-mongodb36-mongodb`
 
@@ -11,7 +11,7 @@ then,
 
 `source /opt/rh/rh-mongodb36/enable`
 
-### 2. Installing from mongoDB repository
+### B. Installing from mongoDB repository
 Please look at [Install MongoDB Community Edition on Linux](https://docs.mongodb.com/v3.6/administration/install-on-linux/) to install mongoDB server and client.
 
 * Add repository
