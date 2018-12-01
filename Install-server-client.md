@@ -46,10 +46,14 @@ build environment:
     target_arch: x86_64
 ```
 
+* About mongo DB version
+Install **version 3.6 server** because the library is suitable for version 3.6 server.
+
+
 ## If there is problem
-If SELinux is in enforcing mode, enable access to the relevant ports that the MongoDB deployment will use (e.g. 27017). <br>
+* If SELinux is in enforcing mode, 
+
+enable access to the relevant ports that the MongoDB deployment will use (e.g. 27017). <br>
 For default settings, this can be accomplished by running: <br>
 `$ semanage port -a -t mongod_port_t -p tcp 27017`
 
-* About mongo DB version
-Install **version 3.6 server** because the library is suitable for version 3.6 server.
