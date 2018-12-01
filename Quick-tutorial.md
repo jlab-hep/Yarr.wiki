@@ -3,7 +3,7 @@
 ### Add module/chip info to connectivity
 It will read module and chip serial # from connectivity. So, it is necessary to add these to connectivity you will use.
 
-For example, in case of using one RD53A single chip card, create and edit connectivity config json like below (e.g. Yarr/src/config/connectivity/rd53a_setup.json)
+For example, in case of using one RD53A single chip card, create a connectivity config json and add `"serialNumber": "0x7777"`. It looks like below (e.g. Yarr/src/config/connectivity/rd53a_setup.json)
 ```
 {
     "chipType" : "RD53A",
