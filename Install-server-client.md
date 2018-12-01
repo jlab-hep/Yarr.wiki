@@ -8,6 +8,10 @@ There are 2 choices.
 The binaries will be at
 `/opt/rh/rh-mongodb36/root/usr/bin`
 
+then,
+
+``
+
 ### 2. Installing from mongoDB repository
 
 `$ sudo vim /etc/yum.repos.d/mongodb-org-3.6.repo`
@@ -20,6 +24,10 @@ enabled=1
 gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
 ```
 `$ yum install mongodb-org`<br>
+
+## Check
+
+
 
 If SELinux is in enforcing mode, enable access to the relevant ports that the MongoDB deployment will use (e.g. 27017). <br>
 For default settings, this can be accomplished by running: <br>
