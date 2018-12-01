@@ -12,24 +12,20 @@ Install mongocxx, bsoncxx, boost libraries by using Software Collections reposit
 `sudo yum install devtoolset-7 rh-mongodb36-mongo-cxx-driver-devel rh-mongodb36-boost-devel`
 
 ### Check
-
+Load path, type 
 `source /opt/rh/rh-mongodb36/enable`
-* The header files will be at
-`ls /opt/rh/rh-mongodb36/root/usr/include`
-
-* The libraries will be at
-`ls /opt/rh/rh-mongodb36/root/usr/lib64`
-
-To load path, type
-
-
 
 Check the libraries, 
-
 `echo $(pkg-config --cflags --libs libmongocxx)`
 
 This will show as below
 
-_-I/opt/rh/rh-mongodb36/root/usr/include/mongocxx/v_noabi -I/opt/rh/rh-mongodb36/root/usr/include/bsoncxx/v_noabi -L/opt/rh/rh-mongodb36/root/usr/lib64 -lmongocxx -lbsoncxx_
+```
+-I/opt/rh/rh-mongodb36/root/usr/include/mongocxx/v_noabi -I/opt/rh/rh-mongodb36/root/usr/include/bsoncxx/v_noabi -L/opt/rh/rh-mongodb36/root/usr/lib64 -lmongocxx -lbsoncxx
+```
 
+* The header files will be at
+`/opt/rh/rh-mongodb36/root/usr/include`
 
+* The libraries will be at
+`/opt/rh/rh-mongodb36/root/usr/lib64`
