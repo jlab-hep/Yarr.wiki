@@ -10,7 +10,7 @@ The binaries will be at
 
 then,
 
-``
+`source /opt/rh/rh-mongodb36/enable`
 
 ### 2. Installing from mongoDB repository
 
@@ -27,7 +27,18 @@ gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
 
 ## Check
 
+`mogno --version`
 
+The result will be like below:
+> MongoDB shell version v3.6.9
+> git version: 167861a164723168adfaaa866f310cb94010428f
+> OpenSSL version: OpenSSL 1.0.1e-fips 11 Feb 2013
+> allocator: tcmalloc
+> modules: none
+> build environment:
+>     distmod: rhel70
+>     distarch: x86_64
+>     target_arch: x86_64
 
 If SELinux is in enforcing mode, enable access to the relevant ports that the MongoDB deployment will use (e.g. 27017). <br>
 For default settings, this can be accomplished by running: <br>
