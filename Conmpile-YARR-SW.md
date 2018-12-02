@@ -22,7 +22,7 @@ cd Yarr
 
 ### 4) Use Makefile to compile
 ```
-ch src
+cd src
 make -j4
 ```
 
