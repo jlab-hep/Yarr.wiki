@@ -9,7 +9,7 @@
   * [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface)
 
 * [Quick tutorial](https://github.com/jlabhep/Yarr/wiki/Quick-tutorial)
-  * [For Fei4b quad](https://github.com/jlabhep/Yarr/wiki/fei4b-quad)
+  * [For FEI4B quad module QA](https://github.com/jlabhep/Yarr/wiki/fei4b-quad)
 
 * [How it works?](https://github.com/jlabhep/Yarr/wiki/How-it-works)
 
