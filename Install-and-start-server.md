@@ -1,13 +1,11 @@
-
-
-There are 2 choices. We recommend first one. 
+There are 2 choices. We recommend the first one. 
 
 
 ## A. Common way
 ### 1) Install from common mongoDB repository
 Please look at [Install MongoDB Community Edition on Linux](https://docs.mongodb.com/v3.6/administration/install-on-linux/) to install mongoDB server and client.
 
-* Add repository
+* Add yum repository<br>
 Create and open `/etc/yum.repos.d/mongodb-org-3.6.repo`, then insert below and save.
 ```
 [mongodb-org-3.6]
@@ -17,13 +15,11 @@ gpgcheck=1
 enabled=1
 gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
 ```
-* Install
-
+* Install<br>
 `sudo yum install mongodb-org`
 
 
-* Check
-
+* Check<br>
 type `mogno --version`
 
 The result will be like below:
@@ -39,20 +35,25 @@ build environment:
     target_arch: x86_64
 ```
 
-* About mongo DB version
-
+* About mongo DB version<br>
 Install **version 3.6 server** because the library is suitable for version 3.6 server.
 
 
-### 2) Start a server
+### 2) Start a system server
 `sudo systemctl start mongod.service`
+
+* Check<br>
+Type `mongo` or `mongo --host localhost --port 27017`. If success, holey!
+
 
 ### Others
 
 * Ensure that MongoDB will start following a system reboot by `sudo systemctl enable mongod.service`
 
-* Stop a server by `sudo systemctl stop mongod.service`
+* You can stop a server by typing`sudo systemctl stop mongod.service`
 
+* mongo db server config file is at `/etc/mongod.conf`<br>
+The default host is '127.0.0.1' (localhost), and port is '27017'. You can change it by editing the config file then `sudo systemctl restart mongod.service`
 
 
 ## B. Use SCL (not recommend)
