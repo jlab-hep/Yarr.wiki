@@ -10,9 +10,8 @@
 
 * [Quick tutorial](https://github.com/jlabhep/Yarr/wiki/Quick-tutorial)
   * [For Fei4b quad](https://github.com/jlabhep/Yarr/wiki/fei4b-quad)
+
 * [How it works?](https://github.com/jlabhep/Yarr/wiki/How-it-works)
-  * [Yarr/src/tools](https://github.com/jlabhep/Yarr/wiki/tools)
-  * [Yarr/src/scripts](https://github.com/jlabhep/Yarr/wiki/scripts)
 
 * [Advance](https://github.com/jlabhep/Yarr/wiki/Advance)
   * [Control mongo DB server](https://github.com/jlabhep/Yarr/wiki/Start-a-open-server)
