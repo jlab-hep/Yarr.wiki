@@ -34,9 +34,29 @@ In case of non-sudo user, add `--user` option to install on local.
 git clone https://gitlab.cern.ch/akubota/web-app-db-yarr.git
 ```
 
-* Modify some codes in app.py
+* Modify setting.sh
+```
+# set apache ( set true if you use apache, or false if not )
+APACHE=false
+# set python version ( set true if you use python3 , or false if you use python2 )
+PYTHON3=false
+# set IP address ( set IP address of the server or "127.0.0.1" if use local server )
+CHANGEIP="'127.0.0.1'"
+# set port of mongoDB ( set port of mongoDB, default number is 27017 )
+CHANGEPORT="27017"
+```
 
-Check README.md in gitlab to modify codes.
+* Execute setting.sh
+```
+./setting.sh
+```
+
+* first time to use this application, execute pip install
+```
+$ cd web-app-db-yarr/scripts/install
+$ ./make_pipinstall.sh
+$ python pipinstall.py
+```
 
 * Run the application
 ```
@@ -46,5 +66,7 @@ python app.py
 * Running on http://localhost:5000/
 ```
 type "localhost:5000" in browser to check the viewer
+
+You can find more detail in https://gitlab.cern.ch/akubota/web-app-db-yarr/blob/master/README.md
 
 
