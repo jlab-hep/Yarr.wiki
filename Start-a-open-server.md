@@ -87,7 +87,7 @@ security:
 Then, restart the server `systemctl restart mongod`
 
 
-### Authorize
+### Authenticate
 For example to use admin:
 ```
 use admin
