@@ -1,4 +1,4 @@
-# Advance
+# Advance for mongoDB server
 Be careful and think again what you are doing before go on.
 
 To open a server, we recommend to install mongo DB server from official rpm repository.
@@ -45,6 +45,60 @@ sudo tar zcvf mongo-${date}.tar.gz /var/lib/mongo
 sudo systemctl restart mongod.service
 ```
 
+## Control users for mongoDB server
+### Create admin user
+Connect to mongoDB server and create admin server.
+```
+user
+db.createUser({
+  user:"admin",
+  pwd:"password",
+  roles:[{ role:"userAdminAnyDatabase", db:"admin" }]
+})
+```
+
+### Create user
+Create user for YARR software.
+```
+use yarrdb
+db.createUser({
+    user: "yarr",
+    pwd:"yarrpass",
+    roles:[{role:"readWrite",  db:"yarrdb"}]
+})
+```
+
+Also, create user for web viewer.
+```
+use yarrdb
+db.createUser({
+      user: "viewer",
+      pwd: "viewerpass",
+      roles: [{role: "read", db: "yarrdb"}]
+})
+```
+
+### Apply the changes and restart the server
+Edit config file(/etc/mongod.conf) and add below:
+```
+security:
+  authorization: enabled
+```
+Then, restart the server `systemctl restart mongod`
+
+
+### Authorize
+For example to use admin:
+```
+use admin
+db.auth("admin","password")
+```
+
+For example to use yarrdb:
+```
+use yarrdb
+db.auth("yarr","yarrpass")
+```
 
 
 ## Open port
