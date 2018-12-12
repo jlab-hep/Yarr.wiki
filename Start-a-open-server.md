@@ -56,6 +56,7 @@ db.createUser({
   roles:[{ role:"userAdminAnyDatabase", db:"admin" }]
 })
 ```
+(or set roles as roles:["root"] for super user)
 
 ### Create user
 Create user for YARR software.
