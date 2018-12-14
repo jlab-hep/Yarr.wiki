@@ -20,3 +20,4 @@ e.g.)
         "data" : BinData(0,"iVBORw0KGgoAAAANSUhEUgAABQAAAAQACAMAAACJTQRxAAADAFB...)
 }
 ```
+About mongoDB GridFS https://docs.mongodb.com/manual/core/gridfs/
