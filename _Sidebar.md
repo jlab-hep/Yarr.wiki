@@ -20,7 +20,7 @@
 
 * [Data schema](https://github.com/jlabhep/Yarr/wiki/Data-schema)
   * [component](https://github.com/jlabhep/Yarr/wiki/component)
-  * [childParentRelation](https://github.com/jlabhep/Yarr/wiki/componentTestRun)
+  * [childParentRelation](https://github.com/jlabhep/Yarr/wiki/childParentRelation)
   * [testRun](https://github.com/jlabhep/Yarr/wiki/testRun)
   * [componentTestRun](https://github.com/jlabhep/Yarr/wiki/componentTestRun)
   * [GridFS](https://github.com/jlabhep/Yarr/wiki/GridFS)
