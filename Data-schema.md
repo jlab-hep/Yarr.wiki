@@ -18,8 +18,8 @@ Relationship between component and testRun
 * **testRun**<br>
 Test (scan) information for each component with attachments information
 
-* **fs.files**<br>
+* **fs.files** (GridFS) <br>
 Binary (text) File information
 
-* **fs.chunks**<br>
+* **fs.chunks** (GridFS) <br>
 Binary (text) File chunks
