@@ -1,9 +1,18 @@
+## Collections (= tables in SQL) list
 * component<br>
-chips and modules component information
+Component information of chips and modules 
 
 * childParentRelation<br>
+Relationship between chips and modules 
 
-* componentTestRun
+* componentTestRun<br>
+Relationship between component and testRun
+
 * testRun
-* fs.files
-* fs.chunks
+Test (scan) information for each component with attachments information
+
+* fs.files<br>
+Binary (text) File information
+
+* fs.chunks<br>
+Binary (text) File chunks
