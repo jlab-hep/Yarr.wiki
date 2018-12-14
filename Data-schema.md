@@ -1,4 +1,11 @@
-## Collections (= tables in SQL) list
+# Database name list
+* **yarrdb**
+* **yarrdbsync**
+* **user**
+
+
+# Collections (= tables in SQL) name list
+## in **yarrdb**
 * **component**<br>
 Component information of chips and modules 
 
