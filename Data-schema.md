@@ -1,5 +1,5 @@
 ## Collections (= tables in SQL) list
-* component<br>
+* **component**<br>
 Component information of chips and modules 
 
 * childParentRelation<br>
