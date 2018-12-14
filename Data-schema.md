@@ -2,17 +2,17 @@
 * **component**<br>
 Component information of chips and modules 
 
-* childParentRelation<br>
+* **childParentRelation**<br>
 Relationship between chips and modules 
 
-* componentTestRun<br>
+* **componentTestRun**<br>
 Relationship between component and testRun
 
-* testRun<br>
+* **testRun**<br>
 Test (scan) information for each component with attachments information
 
-* fs.files<br>
+* **fs.files**<br>
 Binary (text) File information
 
-* fs.chunks<br>
+* **fs.chunks**<br>
 Binary (text) File chunks
