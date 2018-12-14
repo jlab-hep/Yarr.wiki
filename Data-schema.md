@@ -8,7 +8,7 @@ Relationship between chips and modules
 * componentTestRun<br>
 Relationship between component and testRun
 
-* testRun
+* testRun<br>
 Test (scan) information for each component with attachments information
 
 * fs.files<br>
