@@ -1,13 +1,27 @@
 e.g.) 
 ```
 {
-        "_id" : ObjectId("5c134b5385912906a81ebf9a"),
+        "_id" : ObjectId("5c1352ea85912959572dbd77"),
         "sys" : {
                 "rev" : 0,
-                "cts" : ISODate("2018-12-14T06:18:59.042Z"),
-                "mts" : ISODate("2018-12-14T06:18:59.042Z")
+                "cts" : ISODate("2018-12-14T06:51:22.056Z"),
+                "mts" : ISODate("2018-12-14T06:51:22.056Z")
         },
-        "parent" : "5c134b5385912906a81ebf96",
-        "child" : "5c134b5385912906a81ebf95"
+        "component" : "5c134b5385912906a81ebf95",
+        "state" : "...",
+        "stage" : "encapsulation",
+        "testType" : "digitalscan",
+        "testRun" : "5c1352ea85912959572dbd76",
+        "qaTest" : false,
+        "runNumber" : 791,
+        "passed" : true,
+        "problems" : true,
+        "environments" : [
+                {
+                        "key" : "hv",
+                        "value" : "-80",
+                        "description" : "High voltage [V]"
+                }
+        ]
 }
 ```
