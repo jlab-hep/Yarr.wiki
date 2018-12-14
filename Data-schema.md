@@ -1,7 +1,8 @@
-* component
-** a
+* component<br>
+chips and modules component information
 
-* childParentRelation
+* childParentRelation<br>
+
 * componentTestRun
 * testRun
 * fs.files
