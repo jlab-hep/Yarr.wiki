@@ -1,10 +1,10 @@
 You can check data in database via web interface with [viewer application](https://gitlab.cern.ch/akubota/web-app-db-yarr/blob/master/README.md
 ) powered by Python and Flask with PyMongo python module.
 > requirements
->> centOS7
->> local database is running
->> ROOT software
->> python 2.X or 3.X which can use PyROOT
+>* centOS7
+>* local database is running
+>* ROOT software
+>* python 2.X or 3.X which can use PyROOT
 
 # Ready
 
