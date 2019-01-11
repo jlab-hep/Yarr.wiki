@@ -1,4 +1,8 @@
-## 1. Ready
+This page describes how to upload data into database after scan in YARR.
+
+## 0) aaa
+
+## 1) Ready
 
 ### Add module/chip info to connectivity
 It will read module and chip serial # from connectivity. So, it is necessary to add these to connectivity you will use.
