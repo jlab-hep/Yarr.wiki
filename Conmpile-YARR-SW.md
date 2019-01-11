@@ -42,10 +42,14 @@ In [database branch](https://github.com/jlab-hep/Yarr), we added boost and mongo
 
 * Header files path
 
-[Makefile l.38](https://github.com/jlab-hep/Yarr/blob/6dcbb3b362369a42cd13a47ea06c8b0ccff792d3/src/Makefile#L38)
-`CPPFLAGS += -I/opt/rh/rh-mongodb36/root/usr/include/mongocxx/v_noabi -I/opt/rh/rh-mongodb36/root/usr/include/bsoncxx/v_noabi`
+  [Makefile l.38](https://github.com/jlab-hep/Yarr/blob/6dcbb3b362369a42cd13a47ea06c8b0ccff792d3/src/Makefile#L38)
+  ```
+  CPPFLAGS += -I/opt/rh/rh-mongodb36/root/usr/include/mongocxx/v_noabi -I/opt/rh/rh-mongodb36/root/usr/include/bsoncxx/v_noabi
+  ```
 
 * Libraries path
 
-[Makefile l.39](https://github.com/jlab-hep/Yarr/blob/6dcbb3b362369a42cd13a47ea06c8b0ccff792d3/src/Makefile#L39)
-`LDFLAGS += -L/opt/rh/rh-mongodb36/root/usr/lib64 -lmongocxx -lbsoncxx`
+  [Makefile l.39](https://github.com/jlab-hep/Yarr/blob/6dcbb3b362369a42cd13a47ea06c8b0ccff792d3/src/Makefile#L39)
+  ```
+  LDFLAGS += -L/opt/rh/rh-mongodb36/root/usr/lib64 -lmongocxx -lbsoncxx
+  ```
