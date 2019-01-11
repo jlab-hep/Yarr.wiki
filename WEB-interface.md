@@ -80,4 +80,4 @@ $ python app.py --config conf.yml
 * Serving Flask app "app" (lazy loading)
 * Running on http://127.0.0.1:5000/
 ```
-> type "localhost:5000" in browser to check the viewer
+> type "127.0.0.1:5000/yarrdb/" in browser to check the viewer
