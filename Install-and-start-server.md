@@ -6,6 +6,7 @@ There are 2 choices. We recommend the first one.
 Please look at [Install MongoDB Community Edition on Linux](https://docs.mongodb.com/v3.6/administration/install-on-linux/) to install mongoDB server and client.
 
 1) Add yum repository
+
    Create and open `/etc/yum.repos.d/mongodb-org-3.6.repo`, then insert below and save.
    ```
    [mongodb-org-3.6]
