@@ -116,10 +116,8 @@ $ source /opt/rh/rh-mongodb36/enable
    ```
 
    > Note
-
-   >> "dbPath: db" in "storage:" means the data directory is 'db'.
-
-   >> "path: mongod.log" in "systemLog:" means the log will be stored into 'mongod.log'. 
+   > > "dbPath: db" in "storage:" means the data directory is 'db'.
+   > > "path: mongod.log" in "systemLog:" means the log will be stored into 'mongod.log'. 
 
 3) Create a storage directory
    ```
