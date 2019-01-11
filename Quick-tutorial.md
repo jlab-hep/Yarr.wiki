@@ -1,8 +1,45 @@
 This page describes how to upload data into database after scan in YARR.
 
-## 0) aaa
+## 0) Select which FE-I4B or RD53A
+
+   * For FE-I4B
+   ```
+   $ git checkout old-yarr-db
+   $ make -j4
+   ```
+
+   * For RD53A
+   ```
+   $ git checkout database
+   $ make -j4
+   ```
 
 ## 1) Ready
+
+### Add environment info
+Change `Yarr/src/configs/testRunInfo.json` as test environment.
+It looks like below :
+```
+{
+   "assembly": {
+        "stage": "encapsulation",              # assembly stage of this module
+        "userIdentity": "FirstName_LastName",  # shifter's name
+        "institution": "Abc_University"        # shifter's institution
+   },
+   "environments": [
+        {
+           "key": "lv",                        # key word of the environment item
+           "value": "1.8",                     # value
+           "description": "Low voltage [V]"    # description + unit
+        },
+        {
+           "key": "lv_current",
+           "value": "1.0",
+           "description": "Low voltage current [A]"
+        }
+   ]
+}
+```
 
 ### Add module/chip info to connectivity
 It will read module and chip serial # from connectivity. So, it is necessary to add these to connectivity you will use.
