@@ -5,7 +5,7 @@ Main database for YARR DB
 * **yarrdbsync** <br>
 Database for using _synchronization DB_ function
 
-* **web-user** <br>
+* **userdb** <br>
 Database for web viewer to store user information
 
 
