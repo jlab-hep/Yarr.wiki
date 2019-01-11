@@ -40,8 +40,8 @@ Please look at [Install MongoDB Community Edition on Linux](https://docs.mongodb
       target_arch: x86_64
    ```
 
-> About mongo DB version
->> Install **version 3.6 server** because the library is suitable for version 3.6 server.
+   > About mongo DB version
+   >> Install **version 3.6 server** because the library is suitable for version 3.6 server.
 
 
 ### 2) Start a system server
