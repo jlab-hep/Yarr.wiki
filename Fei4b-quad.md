@@ -36,11 +36,11 @@ Default setup is 'tx_fix = 4' and 'rx_start = 4'.
      $ ./doScan.sh 'module-serial-number' 'scan-type' 
      ```
 
-   For example,
-   ```
-   $ cd Yarr/src
-   $ ./doScan.sh KEK-777 digitalscan
-   ```
+     For example,
+     ```
+     $ cd Yarr/src
+     $ ./doScan.sh KEK-777 digitalscan
+     ```
 
    * `Yarr/src/doEverything.sh` : To run all scans. (QA)
 
@@ -48,8 +48,8 @@ Default setup is 'tx_fix = 4' and 'rx_start = 4'.
      $ ./doEverything.sh 'module-serial-number'
      ```
 
-   For example,
-   ```
-   $ cd Yarr/src
-   $ ./create_fei4b_4chip_config.sh KEK-777
-   ```
+     For example,
+     ```
+     $ cd Yarr/src
+     $ ./create_fei4b_4chip_config.sh KEK-777
+     ```
