@@ -7,17 +7,17 @@ Default setup is 'tx_fix = 4' and 'rx_start = 4'.
 ## 3) Scan 
 There are some useful scripts for FEI4B quad module QA.
 
-* `Yarr/src/configs/create_fei4b_4chip_config.sh`: To create connectivity and 4 chip configs.
+* `Yarr/src/configs/create_fei4b_4chip_config.sh` : To create connectivity and 4 chip configs.
   ```
   $ ./create_fei4b_4chip_config.sh 'module-serial-number' 
   ```
 
-* `Yarr/src/doScan.sh`: To run a single scan.
+* `Yarr/src/doScan.sh` : To run a single scan.
   ```
   $ ./doScan.sh 'module-serial-number' 'scan-type' 
   ```
 
-* `Yarr/src/doEverything.sh`: To run all scans.
+* `Yarr/src/doEverything.sh` : To run all scans.
   ```
   $ ./doEverything.sh 'module-serial-number'
   ```
@@ -33,10 +33,11 @@ There are some useful scripts for FEI4B quad module QA.
    It will create connectivity `Yarr/src/configs/connectivity/KEK-777_fei4module.json`, 
    and chip configs `Yarr/src/configs/KEK-777_fei4b_chipId1.json`, `KEK-777_fei4b_chipId2.json`, `KEK-777_fei4b_chipId3.json`, `KEK-777_fei4b_chipId4.json`. 
 
-   For chipId 1, the default 'txChannel' = 4, 'rxChannel' = 4 and 'name' = "module-serialNumber"_chipId1.json.<br> 
-   For chipId 2, the default 'txChannel' = 4, 'rxChannel' = 5 and 'name' = "module-serialNumber"_chipId2.json.<br> 
-   For chipId 3, the default 'txChannel' = 4, 'rxChannel' = 6 and 'name' = "module-serialNumber"_chipId3.json.<br> 
-   For chipId 4, the default 'txChannel' = 4, 'rxChannel' = 7 and 'name' = "module-serialNumber"_chipId4.json.<br> 
+   * For chipId 1, the default `"name": "<module-serialNumber>_chipId1.json", "rxChannel': 4, 'txChannel': 4`
+   * For chipId 2, the default `"name": "<module-serialNumber>_chipId2.json", "rxChannel': 5, 'txChannel': 4`
+   * For chipId 3, the default `"name": "<module-serialNumber>_chipId3.json", "rxChannel': 6, 'txChannel': 4`
+   * For chipId 4, the default `"name": "<module-serialNumber>_chipId4.json", "rxChannel': 7, 'txChannel': 4`
+
 2) Do a scan
 For example,
 ```
