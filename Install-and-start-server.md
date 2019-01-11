@@ -65,79 +65,84 @@ The default host is '127.0.0.1' (localhost), and port is '27017'. You can change
 
 
 ## B. Use SCL (not recommend)
-### 1) Install from centos-release-scl repository
-`sudo yum install rh-mongodb36-mongodb-server rh-mongodb36-mongodb`
 
-The binaries will be at
-`/opt/rh/rh-mongodb36/root/usr/bin`
+### 1) Install from centos-release-scl repository
+```
+ $ sudo yum install rh-mongodb36-mongodb-server rh-mongodb36-mongodb 
+```
+
+The binaries will be at `/opt/rh/rh-mongodb36/root/usr/bin`
 
 ### 2) Load path
-`source /opt/rh/rh-mongodb36/enable`
+```
+ $ source /opt/rh/rh-mongodb36/enable 
+```
 
 ### 3) Start a local server
-* (1) Create a database directory
-```
-cd
-mkdir mongodb
-cd mongodb
-```
+1) Create a database directory
+   ```
+    $ cd
+    $ mkdir mongodb
+    $ cd mongodb
+   ```
 
-* (2) Create a config file for `mongod`
+2) Create a config file for `mongod`
 
-Create and open a config file named "mongod.conf", then copy below into config
-```
-# for documentation of all options, see:
-#   http://docs.mongodb.org/manual/reference/configuration-options/
+   Create and open a config file named "mongod.conf", then copy below into config
+   ```
+    # for documentation of all options, see:
+    #   http://docs.mongodb.org/manual/reference/configuration-options/
+    
+    # Where and how to store data.
+    storage:
+      dbPath: db
+      journal:
+        enabled: true
+ 
+    # where to write logging data.
+    systemLog:
+      destination: file
+      logAppend: true
+      path: mongod.log 
+ 
+    # network interfaces
+    net:
+      port: 27017
+      bindIp: 127.0.0.1
+    
+    # how the process runs
+    processManagement:
+      timeZoneInfo: /usr/share/zoneinfo
+   ```
 
-# Where and how to store data.
-storage:
-  dbPath: db
-  journal:
-    enabled: true
+   > Note
+   >> "dbPath: db" in "storage:" means the data directory is 'db'.
+   >> "path: mongod.log" in "systemLog:" means the log will be stored into 'mongod.log'. 
 
-# where to write logging data.
-systemLog:
-  destination: file
-  logAppend: true
-  path: mongod.log
+3) Create a storage directory
+   ```
+    $ mkdir db 
+   ```
 
-# network interfaces
-net:
-  port: 27017
-  bindIp: 127.0.0.1
-
-# how the process runs
-processManagement:
-  timeZoneInfo: /usr/share/zoneinfo
-```
-
-Note:
-"dbPath: db" in "storage:" means the data directory is 'db'.
-"path: mongod.log" in "systemLog:" means the log will be stored into 'mongod.log'. 
-
-* (3) Create a storage directory
-
-`mkdir db`
-
-* (4) Start a server
-
-`mongod --config mongod.conf &`
-
+4) Start a server
+   ```
+    $ mongod --config mongod.conf & 
+   ```
 
 * Stop a server
-First type `mongo` to use mongo shell, then 
-```
-use admin
-db.shutdownServer()
-```
+  First type `mongo` to use mongo shell, then 
+  ```
+   use admin
+   db.shutdownServer()
+  ```
 
-(To kill local user server, Find job number by typing `ps aux | grep mongod`. Then `kill 5711`)
-
+  (To kill local user server, Find job number by typing `ps aux | grep mongod`. Then `kill 5711`)
 
 ## If there is problem
 * If SELinux is in enforcing mode, 
 
-enable access to the relevant ports that the MongoDB deployment will use (e.g. 27017). <br>
-For default settings, this can be accomplished by running: <br>
-`$ semanage port -a -t mongod_port_t -p tcp 27017`
-
+  enable access to the relevant ports that the MongoDB deployment will use (e.g. 27017). <br>
+  For default settings, this can be accomplished by running: <br>
+  ```
+   $  semanage port -a -t mongod_port_t -p tcp 27017 
+  ```
