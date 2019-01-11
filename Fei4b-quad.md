@@ -31,6 +31,7 @@ Default setup is 'tx_fix = 4' and 'rx_start = 4'.
 
 2) Do a scan
    * `Yarr/src/doScan.sh` : To run a single scan.
+
      ```
      $ ./doScan.sh 'module-serial-number' 'scan-type' 
      ```
@@ -42,6 +43,7 @@ Default setup is 'tx_fix = 4' and 'rx_start = 4'.
    ```
 
    * `Yarr/src/doEverything.sh` : To run all scans. (QA)
+
      ```
      $ ./doEverything.sh 'module-serial-number'
      ```
