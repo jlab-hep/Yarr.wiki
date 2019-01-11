@@ -1,3 +1,4 @@
+After step 0 and 1 in previous page
 Here, you should use the git branch `old-yarr-db`. You can check it by typing `git branch`. 'old-yarr-db' is developed based on old YARR SW, to use scan for FEI4B CHIP.
 
 ## Before scan
