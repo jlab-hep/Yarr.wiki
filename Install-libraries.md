@@ -3,8 +3,8 @@ This installation is for CentOS 7
 ### Installation
 Install mongocxx, bsoncxx, boost libraries by using Software Collections repository.
 
-> 1) Add centos-release-scl repository
->> vv
+1) Add centos-release-scl repository
+
 `sudo yum install centos-release-scl`
 
 2) Install
