@@ -16,6 +16,7 @@ cd Yarr
 
   `git checkout old-yarr-db`
 
+    git checkout old-yarr-db
 
 ### 3) Load mongocxx and boost libraries
 `source /opt/rh/rh-mongodb36/enable`
