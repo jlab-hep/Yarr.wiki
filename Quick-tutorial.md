@@ -35,5 +35,5 @@ e.g.)
 * For multi chips module, it will find and pick each chip's file by chip's name. So, do not change the chips' name during scan.
 
 ## Contents
-  * [For FE-I4B](https://github.com/jlab-hep/Yarr/wiki/fei4b)
+  * [For FE-I4B](https://github.com/jlab-hep/Yarr/wiki/fei4b-quad)
   * [For RD53A](https://github.com/jlabhep/Yarr/wiki/rd53a)
