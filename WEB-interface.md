@@ -78,6 +78,6 @@ You can check data in database via web interface with [viewer application](https
 $ python app.py --config conf.yml
 
 * Serving Flask app "app" (lazy loading)
-* Running on http://localhost:5000/
+* Running on http://127.0.0.1:5000/
 ```
 > type "localhost:5000" in browser to check the viewer
