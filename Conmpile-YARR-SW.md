@@ -11,7 +11,9 @@ cd Yarr
 
 * For RD53A
 
-  `git checkout database`
+  ```
+  git checkout database
+  ```
 
 * For FEI4B
 
