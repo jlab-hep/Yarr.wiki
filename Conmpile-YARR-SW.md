@@ -12,6 +12,10 @@ cd Yarr
 
 `git checkout database`
 
+`git checkout database`
+
+> For RD53A
+
 * For FEI4B
 
 `git checkout old-yarr-db`
