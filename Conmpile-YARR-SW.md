@@ -9,12 +9,10 @@ cd Yarr
 ```
 ### 2) Choose DB on YARR SW version
 * For RD53A
-
-`git checkout database`
+  `git checkout database`
 
 * For FEI4B
-
-`git checkout old-yarr-db`
+  `git checkout old-yarr-db`
 
 
 ### 3) Load mongocxx and boost libraries
