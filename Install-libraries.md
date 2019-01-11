@@ -3,11 +3,11 @@ This installation is for CentOS 7
 # Installation
 Install mongocxx, bsoncxx, boost libraries by using Software Collections repository.
 
-## 1) Add centos-release-scl repository
+### 1) Add centos-release-scl repository
 
 `sudo yum install centos-release-scl`
 
-## 2) Install
+### 2) Install
 
 `sudo yum install devtoolset-7 rh-mongodb36-mongo-cxx-driver-devel rh-mongodb36-boost-devel`
 
