@@ -1,0 +1,35 @@
+## 1. Ready
+
+### Add module/chip info to connectivity
+It will read module and chip serial # from connectivity. So, it is necessary to add these to connectivity you will use.
+
+For example, in case of using one RD53A single chip card, create a connectivity config json and add `"serialNumber": "0x7777"`. It looks like below (e.g. Yarr/src/config/connectivity/rd53a_setup.json)
+```
+{
+    "chipType" : "RD53A",
+    "chips" : [
+        {
+            "serialNumber": "0x7777",
+            "config" : "configs/rd53a_test.json",
+            "tx" : 0,
+            "rx" : 0
+        }
+    ]
+}
+```
+
+
+## 2. Use 'scanConsole'
+
+Execute 'Yarr/src/tools/scanConsole.cpp' with option "-W "
+
+e.g.) 
+```
+/bin/scanConsole -r configs/controller/specCfg.json -p \
+-c configs/connectivity/rd53a_setup.json \
+-s configs/scans/rd53a/std_analogscan.json -W
+```
+
+* It will create component document of module/chips if there is no their.
+* It will write all output files on scanConsole output directory to DB.
+* For multi chips module, it will find and pick each chip's file by chip's name. So, do not change the chips' name during scan.
