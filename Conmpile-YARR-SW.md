@@ -8,7 +8,6 @@ git clone https://github.com/jlab-hep/Yarr.git
 cd Yarr
 ```
 ### 2) Choose DB on YARR SW version
-    git checkout old-yarr-db
 
 * For RD53A
 
