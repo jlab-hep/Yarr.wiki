@@ -8,6 +8,8 @@ git clone https://github.com/jlab-hep/Yarr.git
 cd Yarr
 ```
 ### 2) Choose DB on YARR SW version
+    git checkout old-yarr-db
+
 * For RD53A
 
   `git checkout database`
@@ -15,8 +17,6 @@ cd Yarr
 * For FEI4B
 
   `git checkout old-yarr-db`
-
-    git checkout old-yarr-db
 
 ### 3) Load mongocxx and boost libraries
 `source /opt/rh/rh-mongodb36/enable`
