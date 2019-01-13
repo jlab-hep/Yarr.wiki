@@ -17,7 +17,8 @@ You can check data in database via web interface with [viewer application](https
 
 2) Install pip
    ```
-   $ sudo yum install python-pip 
+   $ sudo yum install epel-release
+   $ sudo yum install python python-pip poppler-utils
    ```
 
    In case of none-sudo user, do below to install on local.
