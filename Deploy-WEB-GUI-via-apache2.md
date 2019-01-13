@@ -1,4 +1,4 @@
-Tested this web app on CentOS 7. The app is powered by python2.7, to use with python3, view below.
+The viewer can be accessed via apache after 
 ## Install python-pip and modules
 
 ```
