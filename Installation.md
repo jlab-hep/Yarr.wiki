@@ -18,8 +18,8 @@
    ```
 
   After installation, you can upload data into database with Yarr SW and check them with Viewer application following tutorials:
-  * [usage for Yarr SW](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial)
-  * [usage for Viewer app](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial)
+  * [usage for Yarr SW](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Yarr)
+  * [usage for Viewer app](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Viewer)
 ## For Manual Installation
   * [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
   * [Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW)
