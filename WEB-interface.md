@@ -16,16 +16,24 @@ You can check data in database via web interface with [viewer application](https
    ```
 
 2) Install pip
-   ```
-   $ sudo yum install epel-release
-   $ sudo yum install python python-pip poppler-utils
-   ```
+   * python2
+     ```
+     $ sudo yum install epel-release
+     $ sudo yum install python python-pip poppler-utils
+     ```
 
-   In case of none-sudo user, do below to install on local.
-   ```
-   $ curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
-   $ python get-pip.py --user
-   ```
+   * python3
+     ```
+     sudo yum install epel-release
+     sudo yum install python36 python36-devel python36-setuptools
+     sudo easy_install-3.6 pip
+     ```
+
+   * In case of none-sudo user, do below to install on local.
+     ```
+     $ curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+     $ python get-pip.py --user
+     ```
 
 3) Install python modules
    ```
