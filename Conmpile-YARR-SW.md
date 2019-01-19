@@ -1,13 +1,14 @@
 # Version of DB on YARR SW
 There is 2 version of DB on YARR SW by ASIC types. One is for RD53A, another is for FEI4B.
 
+# Ready
 
-### 1) Git clone 
+## 1) Git clone 
 ```
 $ git clone https://github.com/jlab-hep/Yarr.git
 $ cd Yarr
 ```
-### 2) Choose DB on YARR SW version
+## 2) Choose DB on YARR SW version
 
 * For RD53A
 
@@ -21,12 +22,12 @@ $ cd Yarr
   $ git checkout old-yarr-db
   ```
 
-### 3) Load mongocxx and boost libraries
+## 3) Load mongocxx and boost libraries
 ```
 $ source /opt/rh/rh-mongodb36/enable
 ```
 
-### 4) Use Makefile to compile
+## 4) Use Makefile to compile
 ```
 $ cd src
 $ scl enable devtoolset-7 bash 
@@ -54,3 +55,6 @@ In [database branch](https://github.com/jlab-hep/Yarr), we added boost and mongo
   ```
   LDFLAGS += -L/opt/rh/rh-mongodb36/root/usr/lib64 -lmongocxx -lbsoncxx
   ```
+
+# Usage
+   Check [Quick tutorial for Yarr](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Yarr)
