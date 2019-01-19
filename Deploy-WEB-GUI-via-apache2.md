@@ -19,7 +19,7 @@ $ chgrp -R $USER web-app-db-yarr
 Copy apache config file `/etc/httpd/conf.d/web-app-db-yarr.conf` from `./web-app-db-yarr/scripts/apache/config.conf`
 ```
 $ cd web-app-db-yarr
-$ sudo cp scripts/apache/config.conf etc/httpd/conf.d/web-app-db-yarr.conf
+$ sudo cp scripts/apache/config.conf /etc/httpd/conf.d/web-app-db-yarr.conf
 ```
 
 If you want to limit where to access the viewer, remove comment out and add `Allow from XXX`.
