@@ -13,7 +13,7 @@
    $ git clone https://gitlab.cern.ch/hirose/mongodb_install.git
    $ cd mongodb_install
    $ ./db_install_fei4.sh <dir_name>
-   ---> Yarr SW will be installed in ./<dir_name> or ./Yarr without argument
+   ---> Yarr SW will be installed in ./<dir_name> with argument or ./Yarr without argument
    ---> Viewer application SW will be installed in /var/www/web-app-db-yarr
    ```
 
