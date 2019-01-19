@@ -8,9 +8,11 @@
   * [Install and start server](https://github.com/jlab-hep/Yarr/wiki/Install-and-start-server)
   * [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface)
 
-* [Quick tutorial to upload](https://github.com/jlabhep/Yarr/wiki/Quick-tutorial)
+* [Quick tutorial for Yarr](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Yarr)
   * [For FEI4B quad module](https://github.com/jlabhep/Yarr/wiki/fei4b-quad)
   * [For RD53A module](https://github.com/jlabhep/Yarr/wiki/rd53a)
+
+* [Quick tutorial for Viewer](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Viewer)
 
 * [How it works?](https://github.com/jlabhep/Yarr/wiki/How-it-works)
 
