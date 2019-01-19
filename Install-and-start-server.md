@@ -16,33 +16,13 @@ Please look at [Install MongoDB Community Edition on Linux](https://docs.mongodb
    enabled=1
    gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
    ```
-
-2) Install
-
-   ```
-   $ sudo yum install mongodb-org
-   ```
-
-3) Check
-
-   type `mogno`
-
-   The result will be like below:
-   ```
-   MongoDB shell version v3.6.9
-   git version: 167861a164723168adfaaa866f310cb94010428f
-   OpenSSL version: OpenSSL 1.0.1e-fips 11 Feb 2013
-   allocator: tcmalloc
-   modules: none
-   build environment:
-      distmod: rhel70
-      distarch: x86_64
-      target_arch: x86_64
-   ```
-
    > About mongo DB version
    >> Install **version 3.6 server** because the library is suitable for version 3.6 server.
 
+2) Install
+   ```
+   $ sudo yum install mongodb-org
+   ```
 
 ### 2) Start a system server
 1) Start
@@ -52,7 +32,14 @@ Please look at [Install MongoDB Community Edition on Linux](https://docs.mongodb
 
 2) Check
    
-   Type `mongo` or `mongo --host localhost --port 27017`. If success, holey!
+   Type `mongo` or `mongo --host localhost --port 27017`. 
+   The result will be like below:
+   ```
+   MongoDB shell version v3.6.8
+   connecting to: mongodb://localhost:27017
+   MongoDB server version: 3.6.8
+   Server has startup warnings:  
+   ```
 
 ### Others
 
