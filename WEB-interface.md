@@ -31,7 +31,7 @@ You can check data in database via web interface with [viewer application](https
    ```
    $ cd web-app-db-yarr/scripts/install
    $ ./make_pipinstall.sh    # change PIPPATH in this script if you use python3
-   $ python pipinstall.py
+   $ sudo python pipinstall.py
    ```
 
 ## 2) Create configuration file
