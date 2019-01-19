@@ -1,4 +1,3 @@
-a
 * [HOME](https://github.com/jlabhep/Yarr/wiki)
 
 * [About DB for YARR](https://github.com/jlabhep/Yarr/wiki/About)
