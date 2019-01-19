@@ -4,9 +4,9 @@
 ## Installer for FE-I4B
    You can install and compile following software and startby installer : 
 `https://gitlab.cern.ch/hirose/mongodb_install/blob/master/db_install_fei4.sh`
-   * libraries (python27, mongodb36, ... [ref](https://github.com/jlab-hep/Yarr/wiki/Install-libraries))
-   * Yarr software for database ([ref](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW))
-   * Viewer application software ([ref](https://github.com/jlabhep/Yarr/wiki/Web-interface))
+   * libraries (python27, mongodb36, ... [[ref:Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)])
+   * Yarr software for database ([[ref:Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW)])
+   * Viewer application software ([[ref:Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface)])
 
    usage)
    ```
