@@ -64,17 +64,4 @@ sudo firewall-cmd --add-service=http --permanent
 sudo firewall-cmd --reload
 ```
 
-# Incase of using python3
 
-## Install apache2 devel
-```
-sudo yum install httpd httpd-devel
-```
-
-## Install python3, pip3 and modules (include wsgi)
-```
-sudo yum install epel-release
-sudo yum install python36 python36-devel python36-setuptools
-sudo easy_install-3.6 pip
-sudo /usr/local/bin/pip3 install flask-pymongo pdf2image mod_wsgi
-```
