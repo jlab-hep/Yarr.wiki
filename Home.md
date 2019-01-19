@@ -9,7 +9,7 @@
 
 ## On this wiki includes,
 * About DB for YARR
-* Getting started
+* Installation
 * Quick tutorial
 * How it works?
 * Advance
