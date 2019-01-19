@@ -6,9 +6,11 @@ Default setup is 'tx_fix = 4' and 'rx_start = 4'.
 
 ## 3) Scan 
 1) Create connectivity for DB
-   * `Yarr/src/configs/create_fei4b_4chip_config.sh` : To create connectivity and 4 chip configs.
+   * `Yarr/src/configs/create_fei4b_4chip_config.sh` : To create connectivity and 4 chip configs and write component data into database.
      ```
-     $ ./create_fei4b_4chip_config.sh 'module-serial-number' 
+     $ ./create_fei4b_4chip_config.sh 'module-serial-number' testRunInfo.json
+     Write Database ... [ serial number: 'module-serial-number', environmental configuration: testRunInfo.json ]
+     Continue ... [y/n] y ---> create config files and write database
      ```
 
    First, create a connectivity and configs. 
