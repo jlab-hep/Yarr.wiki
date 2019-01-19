@@ -32,6 +32,7 @@ After step 0 and 1 in [Quick tutorial](https://github.com/jlab-hep/Yarr/wiki/Qui
    Create KEK-777_fei4b_chipId4.json.
    Create KEK-777_fei4module.json.
    ./bin/dbRegisterComponent -c configs/connectivity/KEK-777_fei4module.json
+   $ 
    ```
 
    The connectivity config (serialNumber of module and 4 FEI4B chips) and the chip configs (chip name) will be created as follows:
