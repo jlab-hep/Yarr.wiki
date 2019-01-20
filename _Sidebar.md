@@ -8,7 +8,7 @@
   * [Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW)
   * [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface)
 
-* [How to check database in mongo shell](https://github.com/jlab-hep/Yarr/wiki/How-to-check-database-in-mongo-shell)
+* [How to check database (CUI)](https://github.com/jlab-hep/Yarr/wiki/How-to-check-database-in-mongo-shell)
 
 * [Quick tutorial for Yarr](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Yarr)
   * [For FEI4B quad module](https://github.com/jlabhep/Yarr/wiki/fei4b-quad)
