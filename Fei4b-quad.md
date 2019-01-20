@@ -43,6 +43,56 @@ After step 0 and 1 in [Quick tutorial](https://github.com/jlab-hep/Yarr/wiki/Qui
    * `Yarr/src/configs/KEK-777_fei4b_chipId3.json` contains `"name": "<module-serialNumber>_chipId1.json", "rxChannel': 6, 'txChannel': 4`
    * `Yarr/src/configs/KEK-777_fei4b_chipId4.json` contains `"name": "<module-serialNumber>_chipId1.json", "rxChannel': 7, 'txChannel': 4`
 
+   At the same time, component information are written into database.
+   ```
+   $ mongo
+   MongoDB shell version v3.6.8
+   connecting to: mongodb://127.0.0.1:28000/
+   MongoDB server version: 3.6.8
+   > use yarrdb
+   switched to db yarrdb
+   > db.component.find().pretty()
+   {
+	"_id" : ObjectId("001"),
+	"serialNumber" : "KEK-777_chipId1",
+	"componentType" : "FE-I4B",
+	"name" : "KEK-777_chipId1",
+	"institution" : "Abc_University",
+	"userIdentity" : "FirstName_LastName"
+   }
+   {
+	"_id" : ObjectId("002"),
+	"serialNumber" : "KEK-777_chipId2",
+	"componentType" : "FE-I4B",
+	"name" : "KEK-777_chipId2",
+	"institution" : "Abc_University",
+	"userIdentity" : "FirstName_LastName"
+   }
+   {
+	"_id" : ObjectId("003"),
+	"serialNumber" : "KEK-777_chipId3",
+	"componentType" : "FE-I4B",
+	"name" : "KEK-777_chipId3",
+	"institution" : "Abc_University",
+	"userIdentity" : "FirstName_LastName"
+   }
+   {
+	"_id" : ObjectId("004"),
+	"serialNumber" : "KEK-777_chipId4",
+	"componentType" : "FE-I4B",
+	"name" : "KEK-777_chipId4",
+	"institution" : "Abc_University",
+	"userIdentity" : "FirstName_LastName"
+   }
+   {
+	"_id" : ObjectId("005"),
+	"serialNumber" : "KEK-777",
+	"componentType" : "Module",
+	"institution" : "Abc_University",
+	"userIdentity" : "FirstName_LastName"
+   }
+   ```
+
 2) Do a scan
    * `Yarr/src/doScan.sh` : To run a single scan.
 
