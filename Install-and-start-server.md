@@ -35,6 +35,7 @@ Please look at [Install MongoDB Community Edition on Linux](https://docs.mongodb
    Type `mongo` or `mongo --host localhost --port 27017`. 
    The result will be like below:
    ```
+   $ mongo
    MongoDB shell version v3.6.8
    connecting to: mongodb://localhost:27017
    MongoDB server version: 3.6.8
