@@ -5,8 +5,8 @@ After step 0 and 1 in [Quick tutorial](https://github.com/jlab-hep/Yarr/wiki/Qui
 
      Change 'tx_fix', 'rx_start' in `Yarr/src/configs/create_fei4b_4chip_config.sh` as your YARR HW setup.
 
+     create_fei4b_4chip_config.sh )
      ```
-     ( in create_fei4b_4chip_config.sh )
      #!/bin/sh
      
      # Change fixed tx channel and rx start channel
