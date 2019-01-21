@@ -3,8 +3,10 @@ After step 0 and 1 in [Quick tutorial](https://github.com/jlab-hep/Yarr/wiki/Qui
 ## 2) Ready
    * `Yarr/src/configs/create_fei4b_4chip_config.sh` : To create connectivity and 4 chip configs and write component data into database.
 
-     Change 'tx_fix', 'rx_start' in `Yarr/src/configs/create_fei4b_4chip_config.sh` as your YARR HW setup as below. 
+     Change 'tx_fix', 'rx_start' in `Yarr/src/configs/create_fei4b_4chip_config.sh` as your YARR HW setup.
+
      ```
+     < create_fei4b_4chip_config.sh >
      #!/bin/sh
      
      # Change fixed tx channel and rx start channel
