@@ -76,6 +76,7 @@ e.g.)
                         "filename" : "pixelsensor-01_chipId2_OccupancyMap"
                 }
         ],
-        "defects" : [ ]
+        "defects" : [ ],
+        "display" : false
 }
 ```
