@@ -80,3 +80,29 @@ e.g.)
         "display" : false
 }
 ```
+
+---
+
+* `_id` : document id
+* `sys` : system information of this document
+  * `rev` : the number of revision
+  * `cts` : created date
+  * `mts` : modified date
+* `testType` : the name of this test
+* `runNumber` : the run number of this test
+* `date` : tested date
+* `institution` : shifter's institution
+* `userIdentity` : shifter's name
+* `passed`
+* `problems`
+* `state`
+* `comments` : comments about this test
+* `attachments` : the output data of Yarr in this test
+  * `code` : data id (document id in fs.files)
+  * `dateTime` : uploaded date
+  * `title`
+  * `description`
+  * `contentType` : the format of this data
+  * `filename` : the name of this data
+* `defects`
+* `display` : boolean about representing ( true : this test is represented )
