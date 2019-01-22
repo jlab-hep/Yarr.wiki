@@ -25,3 +25,24 @@ e.g.)
         ]
 }
 ```
+
+---
+
+* `_id` : document id
+* `sys` : system information of this document
+  * `rev` : the number of revision
+  * `cts` : created date
+  * `mts` : modified date
+* `component` : document id of the component tested
+* `state` : 
+* `stage` : the process stage
+* `testType` : the name of this test
+* `testRun` : document id of this test
+* `qaTest` : 
+* `runNumber` : the run number of this test
+* `passed` : 
+* `problems` : 
+* `environments` : environment information of this test
+  * `key` : key word of the environment item
+  * `description` : the environment item
+  * `value` : the value of the environment item
