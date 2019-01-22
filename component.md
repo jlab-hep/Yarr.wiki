@@ -30,3 +30,14 @@ e.g.) module component
         "userIdentity" : "eunchong"
 }
 ```
+
+* `_id` : document id
+* `sys` : system information of this document
+  * `rev` : the number of revision
+  * `cts` : created date
+  * `mts` : modified date
+* `serialNumber` : the serial number of this component
+* `componentType` : the asic type of the chip, or "Module"
+* `name`: 
+* `institution` : shifter's institution
+* `userIdentity` : shifter's name
