@@ -11,3 +11,13 @@ e.g.)
         "child" : "5c134b5385912906a81ebf95"
 }
 ```
+
+---
+
+* `_id` : document id
+* `sys` : system information of this document
+  * `rev` : the number of revision
+  * `cts` : created date
+  * `mts` : modified date
+* `parent` : document id of the parent module
+* `child` : document id of one of the children chips
