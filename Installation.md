@@ -1,6 +1,10 @@
 ## Requirements
   * centOS7
   * shifter's account who is authorized for sudo in computer
+  * git
+    ```
+    $ sudo yum install git
+    ```
 
 ## Installer for FE-I4B
    You can install and compile following software and start mongodb and httpd server by this installer : 
