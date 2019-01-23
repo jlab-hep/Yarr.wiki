@@ -1,6 +1,6 @@
 ## Requirements
   * centOS7
-  * superuser account in computer
+  * user who is authorized for sudo in computer
 
 ## Installer for FE-I4B
    You can install and compile following software and start mongodb and httpd server by this installer : 
