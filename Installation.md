@@ -16,6 +16,7 @@
    $ ./db_install_fei4.sh <dir_name>
    Start installing necessary packages...
    [sudo] password for user: XXXXXXXX        # Enter password
+
    ---> Yarr SW will be installed in ./<dir_name> with argument or ./Yarr without argument
    ---> Viewer application SW will be installed in /var/www/web-app-db-yarr
    ```
