@@ -9,7 +9,7 @@
 ## Installer
    You can install and compile following software and start mongodb and httpd server by this installer : 
 `db_install.sh`
-   * libraries (python27, mongodb36, ... ref: [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries))
+   * libraries and server system (python27, mongodb36, apache ... ref: [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries))
    * Yarr software for database (ref: [Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW))
    * Viewer application software (ref: [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface))
 
