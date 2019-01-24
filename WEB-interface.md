@@ -7,6 +7,12 @@ You can check data in database via web interface with [viewer application](https
 >* python 2.X or 3.X which can use PyROOT
 
 # Ready
+## 0) environmental setting
+   ```
+   $ source path/to/devtoolset-2/enable
+   $ source path/to/bin/thispython.sh
+   $ source path/to/bin/thisroot.sh
+   ```
 
 ## 1) Install pip and modules
 
