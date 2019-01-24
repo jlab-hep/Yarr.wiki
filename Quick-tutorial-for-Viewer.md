@@ -1,6 +1,6 @@
 This page describes how to check data in database via web interface.
 
-## 1) Configuration file
+## 0) Configuration file
 
 1) Change `web-app-db-yarr/conf.yml` as your setup. 
 
@@ -29,9 +29,9 @@ This page describes how to check data in database via web interface.
    ```
 
 
-## 2) Start a web server
+## 1) Start a web server
 ```
-$ cd path/to/web-app-db-yarr
+$ cd path/to/web-app-db-yarr 
 $ python app.py --config conf.yml
 
 * Serving Flask app "app" (lazy loading)
