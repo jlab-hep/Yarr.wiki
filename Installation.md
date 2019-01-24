@@ -6,9 +6,9 @@
     $ sudo yum install git
     ```
 
-## Installer for FE-I4B
+## Installer
    You can install and compile following software and start mongodb and httpd server by this installer : 
-`db_install_fei4.sh`
+`db_install.sh`
    * libraries (python27, mongodb36, ... ref: [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries))
    * Yarr software for database (ref: [Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW))
    * Viewer application software (ref: [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface))
@@ -17,11 +17,12 @@
    ```
    $ git clone https://gitlab.cern.ch/hirose/mongodb_install.git
    $ cd mongodb_install
-   $ ./db_install_fei4.sh <dir_name>
-   Start installing necessary packages...
+   $ ./db_install.sh <FEI4/RD53> [<dir_name>]
+   [2019-01-01 01:01:01]  Yarr-<FEI4/RD53> software will be installed in: ./Yarr_<FEI4/RD53>
+   [2019-01-01 01:01:01]  Start installing necessary packages...
    [sudo] password for user: XXXXXXXX        # Enter password
 
-   ---> Yarr SW will be installed in ./<dir_name> with argument or ./Yarr without argument
+   ---> Yarr SW for <asic_type> will be installed in ./<dir_name> with argument or ./Yarr_<FEI4/RD53> without argument
    ---> Viewer application SW will be installed in /var/www/web-app-db-yarr
    ```
 
