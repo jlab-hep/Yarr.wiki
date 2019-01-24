@@ -17,7 +17,7 @@
    ```
    $ git clone https://gitlab.cern.ch/hirose/mongodb_install.git
    $ cd mongodb_install
-   $ ./db_install.sh <FEI4/RD53> [<dir_name>]             # e.g. for RD53) $ ./db_install.sh RD53 
+   $ ./db_install.sh <FEI4/RD53> [<dir_name>]        # e.g. for RD53) $ ./db_install.sh RD53 
    [2019-01-01 01:01:01]  Yarr-<FEI4/RD53> software will be installed in: ./Yarr_<FEI4/RD53>
    [2019-01-01 01:01:01]  Start installing necessary packages...
    [sudo] password for user: XXXXXXXX        # Enter password
