@@ -1,20 +1,5 @@
 This page describes how to upload data into database after scan in YARR.
 
-## 0) Select which FE-I4B or RD53A
-
-   * For FE-I4B
-     ```
-     $ git checkout old-yarr-db
-     $ make -j4
-     ```
-     > 'old-yarr-db' : developed based on old YARR SW, to use scan for FEI4B CHIP.
-
-   * For RD53A
-     ```
-     $ git checkout database
-     $ make -j4
-     ```
-
 ## 1) Ready
 
 ### Add environment info
