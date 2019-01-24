@@ -1,4 +1,4 @@
-After step 0 and 1 in [Quick tutorial](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Yarr).
+After step in [Quick tutorial](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Yarr).
 
 ## 2) Ready
    * `Yarr/src/configs/create_fei4b_4chip_config.sh` : To create connectivity and 4 chip configs and write component data into database.
