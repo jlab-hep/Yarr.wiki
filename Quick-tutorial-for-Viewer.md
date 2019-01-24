@@ -27,13 +27,7 @@ This page describes how to check data in database via web interface.
  
    python: 2         # version of python you use
    ```
-   
-2) other setting
-   ```
-   $ source path/to/devtoolset-2/enable
-   $ source path/to/bin/thispython.sh
-   $ source path/to/bin/thisroot.sh
-   ```
+
 
 ## 2) Start a web server
 ```
