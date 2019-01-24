@@ -66,12 +66,7 @@ You can check data in database via web interface with [viewer application](https
 
 The viewer can be accessed via apache. 
 
-## 1) Install apache2 
-   ```
-   $ sudo yum install httpd.x86_64
-   ```
-
-## 2) Configure apache2
+## 1) Configure apache2
 
    ```
    $ cd /var/www/web-app-db-yarr
@@ -102,19 +97,19 @@ The viewer can be accessed via apache.
    </VirtualHost>
    ```
 
-## 3) Allow httpd make network request
+## 2) Allow httpd make network request
    This allows apache connect to mongo server
    ```
    $ sudo /usr/sbin/setsebool -P httpd_can_network_connect 1
    ```
 
-## 4) Restart apache service
+## 3) Restart apache service
    ```
    $ sudo systemctl start httpd
    $ sudo systemctl enable httpd
    ```
 
-## 5) Open 80 port if need
+## 4) Open 80 port if need
    ```
    sudo firewall-cmd --add-service=http --permanent
    sudo firewall-cmd --reload
