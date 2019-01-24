@@ -38,4 +38,4 @@ $ python app.py --config conf.yml
 * Running on http://127.0.0.1:5000/
 ```
 > type "127.0.0.1:5000/yarrdb/" in browser to check the viewer <br>
-> also type "127.0.0.1/yarrdb/" is avalable to check the viewer after starting apache system (ref : [installation](https://github.com/jlab-hep/Yarr/wiki/Web-interface)/Advance)
+> also type "127.0.0.1/yarrdb/" is avalable to check after starting apache system (ref : [installation](https://github.com/jlab-hep/Yarr/wiki/Web-interface)/Advance)
