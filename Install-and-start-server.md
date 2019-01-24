@@ -1,5 +1,4 @@
-There are 2 choices. We recommend the first one. 
-
+There are 2 choices for installation of mongoDB server. We recommend the first one. 
 
 ## A. Common way
 ### 1) Install from common mongoDB repository
