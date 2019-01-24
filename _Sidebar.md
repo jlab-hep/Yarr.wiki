@@ -20,7 +20,6 @@
 
 * [Advance](https://github.com/jlabhep/Yarr/wiki/Advance)
   * [Control mongo DB server](https://github.com/jlabhep/Yarr/wiki/Start-a-open-server)
-  * [Deploy WEB GUI via apache2](https://github.com/jlabhep/Yarr/wiki/Deploy-WEB-GUI-via-apache2)
   * [Useful commands](https://github.com/jlabhep/Yarr/wiki/Useful-commands)
 
 * [Data schema](https://github.com/jlabhep/Yarr/wiki/Data-schema)
