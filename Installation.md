@@ -1,6 +1,6 @@
 ## Requirements
   * centOS7
-  * shifter's account who is authorized for sudo in computer
+  * user account who is authorized for sudo in computer
   * git
     ```
     $ sudo yum install git
