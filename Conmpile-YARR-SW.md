@@ -1,5 +1,8 @@
 # Version of DB on YARR SW
-There is 2 version of DB on YARR SW by ASIC types. One is for RD53A, another is for FEI4B.
+There is 3 versions of DB on YARR SW by ASIC types.
+* "database_devel" branch for both of RD53A and FEI4B
+* "database" branch for RD53A
+* "old-yarr-db" branch for FEI4B
 
 # Ready
 
@@ -9,6 +12,12 @@ $ git clone https://github.com/jlab-hep/Yarr.git
 $ cd Yarr
 ```
 ## 2) Choose DB on YARR SW version
+
+* For latest version
+
+  ```
+  $ git checkout database_devel
+  ```
 
 * For RD53A
 
