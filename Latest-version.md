@@ -109,6 +109,17 @@ After step in [Quick tutorial](https://github.com/jlab-hep/Yarr/wiki/Quick-tutor
    ```
 
 2) Do a scan
+   * Basic command: scanConsole with uploading database
+
+     ```
+     $ ./bin/scanConsole -r <controller> -c <connectivity> -s <scan> -p -W -I <environment info> # for both of rd53a and fei4b
+     e.g.) 
+     # fei4b
+     $ ./bin/scanConsole -r configs/fei4b/KEK-777/controller.json -c configs/fei4b/KEK-777/connectivity.json -s digitalscan -p -W -I configs/fei4b/KEK-777/info.json 
+     # rd53a
+     $ ./bin/scanConsole -r configs/rd53a/KEK-777/controller.json -c configs/rd53a/KEK-777/connectivity.json -s configs/scans/rd53a/std_digitalscan.json -p -W -I configs/rd53a/KEK-777/info.json
+     ``` 
+
    * `Yarr/src/doScan.sh` : To run a single scan.
 
      ```
