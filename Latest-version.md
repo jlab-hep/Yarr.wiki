@@ -1,7 +1,8 @@
 After step in [Quick tutorial](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Yarr).
 
-## 2) Ready
-   * `Yarr/src/configs/create_config.sh` : To create config files and write component data into database.
+## 2) Create config files
+### 1) Ready
+   * `Yarr/src/configs/create_config.sh`: To create config files and write component data into database.
 
      Change 'tx_fix', 'rx_start' in `Yarr/src/configs/create_config.sh` as your YARR HW setup.
 
@@ -10,14 +11,31 @@ After step in [Quick tutorial](https://github.com/jlab-hep/Yarr/wiki/Quick-tutor
      #!/bin/bash
      
      # Change fixed tx channel and rx start channel
-     tx_fix=4      <--- change number as your setup
-     rx_start=4    <--- change number as your setup
+     tx_fix=0      <--- change number as your setup
+     rx_start=0    <--- change number as your setup
      ```
 
-     Default setup is 'tx_fix = 4' and 'rx_start = 4'.
+     Default setup is 'tx_fix = 0' and 'rx_start = 0'.
+
+### 2) Config creation
+
+     `Yarr/src/configs/create_config.sh` can make following config files:
+
+     ```
+     configs
+       |--- <rd53a or fei4b /dir>
+              |--- <serial number /dir>
+                       |--- <chipId#.json /file>
+                       |--- <connectivity.json /file>
+                       |--- <controller.json /file>
+                       |--- <info.json /file>
+                       |--- <backup /dir>
+     ```
+ 
 
 ## 3) Scan 
 1) Create connectivity for DB
+
 
    First, create config files. 
    
