@@ -51,6 +51,7 @@ It looks like below :
         }
    ]
 }
+```
 
 ## 2) Create config files
 ### 1) Ready
