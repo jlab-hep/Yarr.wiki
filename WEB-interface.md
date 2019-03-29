@@ -20,6 +20,9 @@ You can check data in database via web interface with [viewer application](https
    ```
    $ cd /var/www
    $ git clone https://gitlab.cern.ch/akubota/web-app-db-yarr.git
+   $ cd web-app-db-yarr
+   $ git checkout devel-latest
+   $ cd ../
    $ chown -R $USER web-app-db-yarr
    $ chgrp -R $USER web-app-db-yarr
    ```
