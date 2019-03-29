@@ -51,8 +51,223 @@ It looks like below :
         }
    ]
 }
-```
 
-## 2) Do scan
-  * [For FE-I4B](https://github.com/jlab-hep/Yarr/wiki/fei4b-quad)
-  * [For RD53A](https://github.com/jlabhep/Yarr/wiki/rd53a)
+## 2) Create config files
+### 1) Ready
+   * `Yarr/src/configs/create_config.sh`: To create config files and write component data into database.
+
+     Change 'tx_fix', 'rx_start' in `Yarr/src/configs/create_config.sh` as your YARR HW setup.
+
+     create_config.sh )
+     ```
+     #!/bin/bash
+     
+     # Change fixed tx channel and rx start channel
+     tx_fix=0      <--- change number as your setup 
+     rx_start=0    <--- change number as your setup  
+     ```
+
+     Default setup is 'tx_fix = 0' and 'rx_start = 0'. ( -> chip1: {tx=0, rx=0}, chip2: {tx=0, rx=1}, chip3: {tx=0, rx=2}, chip4: {tx=0, rx=3} )
+
+### 2) Config creation
+   * `Yarr/src/configs/create_config.sh` can make config file set (chip config, connectivity config, controller config, and user config)
+
+     usage)
+     ```
+     $ cd Yarr/src/configs
+     $ ./create_config.sh -a 'rd53a/fei4b' -m 'module-serial-number' -r 'path-to-controllerCfg' -i 'path-to-userCfg' -c 'number of chips’
+     e.g.) 
+     $ ./create_config.sh -a rd53a -m ABC-001 -r controller/specCfg.json -i testRunInfo.json -c 1
+     Create config directory rd53a/ABC-001
+     Create controller.json     <--- copied from controller/specCfg.json
+     Create info.json           <--- copied from user config in path-to-userCfg
+     Create connectivity.json
+     Create chip1.json
+     ---------------------
+     name: ABC-001_chip1
+     chipId: 1
+     ---------------------
+     Change name ... [<chipName>/n] 
+     n     # you can set the name of the output data
+     Change chipId ... [#(chipId)/n]
+     0     # you can set chip ID
+     Create chip1.json
+     ```
+
+     config files)
+     ```
+     <src/configs>
+       |--- <rd53a or fei4b>
+              |--- <serial number>
+                       |--- chipId#.json      : config file for chip
+                       |--- connectivity.json : connectivity config file
+                       |--- controller.json   : controller config file (default is copied from specCfg.json)
+                       |--- info.json         : user config file
+                       |--- <backup>          : backup directory
+     ```
+
+     connectivity.json)
+     ```
+     {
+         "module": {
+             "serialNumber": "'module-serial-number'",
+             "componentType": "Module"
+         },
+         "chipType": "RD53A",
+         "chips": [
+             {
+                 "serialNumber": "'module-serial-number'_chipId1",
+                 "componentType": "Front-end Chip",
+                 "config": "configs/rd53a/'module-serial-number'/chipId1.json",
+                 "tx": 'tx_fix',
+                 "rx": 'rx_start'
+             },
+             {
+                 "serialNumber": "'module-serial-number'_chipId2",
+                 "componentType": "Front-end Chip",
+                 "config": "configs/rd53a/'module-serial-number'/chipId2.json",
+                 "tx": 'tx_fix',
+                 "rx": 'rx_start'+1
+             },
+             {
+                 "serialNumber": "'module-serial-number'_chipId3",
+                 "componentType": "Front-end Chip",
+                 "config": "configs/rd53a/'module-serial-number'/chipId3.json",
+                 "tx": 'tx_fix',
+                 "rx": 'rx_start'+2
+             },
+             {
+                 "serialNumber": "'module-serial-number'_chipId4",
+                 "componentType": "Front-end Chip",
+                 "config": "configs/rd53a/'module-serial-number'/chipId4.json",
+                 "tx": 'tx_fix',
+                 "rx": 'rx_start'+3
+             }
+         ]
+     }
+     ```
+     chipId#.json is copied from default_<asic>.json and changed chipId and name:
+     ```
+     {
+         "ASIC": {
+             "Parameter": {
+                 "ChipId": #,
+                 "Name": "chip1",
+             },
+         }
+     }
+     ```
+
+   ** `./create_config.sh -d` can write component information into database after config creation
+
+     usage)
+     ```
+     $ cd Yarr/src/configs
+     $ ./create_config.sh -a 'rd53a/fei4b' -m 'module-serial-number' -i 'path-to-userCfg' -c 'number of chips’ -d
+     e.g.) 
+     $ ./create_config.sh -a rd53a -m ABC-001 -r controller/specCfg.json -i testRunInfo.json -c 1
+     Create config directory rd53a/ABC-001
+     Create controller.json     <--- copied from controller/specCfg.json
+     Create info.json           <--- copied from user config in path-to-userCfg
+     Create connectivity.json
+     Create chip1.json
+     ---------------------
+     name: ABC-001_chip1
+     chipId: 1
+     ---------------------
+     Change name ... [<chipName>/n] 
+     n     # you can set the name of the output data
+     Change chipId ... [#(chipId)/n]
+     0     # you can set chip ID
+     Create chip1.json
+
+     ./bin/dbRegister -C configs/rd53a/ABC-001/connectivity.json 
+     Database: Register Component:
+	     connecitivity config file : configs/rd53a/ABC-001/connectivity.json
+     Database: User Information 
+	     User name: <FirstName>_<LastName>
+	     Institution: <ABC_Laboratory>
+	     User identity: default
+     Database: MAC Address: XX:XX:XX:XX:XX:XX
+     ```
+
+   ** `./create_config.sh` can reset config files based on connectivity.json exist
+
+     usage)
+     ```
+     $ cd Yarr/src/configs
+     $ ./create_config.sh -a 'rd53a/fei4b' -m 'module-serial-number'
+     e.g.) ./create_config.sh -a rd53a -m ABC-001
+     Config files of ABC-001 are already exist, then move it to backup directory
+     ( Create info.json          <--- reset user config if you specify new one with '-i' )
+     ( Create controller.json    <--- reset controller config if you specify new one with '-r' )
+     Reset chip#.json         <--- chipId and name refers to original config
+     ```
+   ** `./create_config.sh -R` can recreate config files (reset all config files and settings)
+
+     usage)
+     ```
+     $ cd Yarr/src/configs
+     $ ./create_config.sh -a 'rd53a/fei4b' -m 'module-serial-number' -R
+     e.g.) ./create_config.sh -a rd53a -m ABC-001 -R
+     Reset config files of ABC-001
+     Move config files to backup directory before reset
+     Continue to remake config files ... [y/n]    <--- you can continue to create configs with "-i 'path-to-userCfg' -c 'number of chips’"
+     ```
+
+## 3) Do a scan
+   * Basic command: scanConsole with uploading database
+
+     ```
+     $ ./bin/scanConsole -r <controller> -c <connectivity> -s <scan> -p -W -I <environment info> # for both of rd53a and fei4b
+     e.g.) 
+     # fei4b
+     $ ./bin/scanConsole -r configs/fei4b/KEK-777/controller.json -c configs/fei4b/KEK-777/connectivity.json -s digitalscan -p -W -I configs/fei4b/KEK-777/info.json 
+     # rd53a
+     $ ./bin/scanConsole -r configs/rd53a/KEK-777/controller.json -c configs/rd53a/KEK-777/connectivity.json -s configs/scans/rd53a/std_digitalscan.json -p -W -I configs/rd53a/KEK-777/info.json
+     ``` 
+
+## 4) Useful scripts
+
+   * `Yarr/src/doScan_fei4b.sh` : To run a single scan for fei4b
+
+     ```
+     $ ./doScan_fei4b.sh -m 'module-serial-number' -s 'scan-type' [-r ControllerCfg] [-n ConnectivityCfg] [-i EnvironmentCfg] [-c TargetCharge] [-t TargetTot] [-p TargetPreamp] [-M mask] [-d #upload into DB] [-l #save log file]
+     ```
+
+     For example after creating config file with `create_config.sh`,
+     ```
+     $ cd Yarr/src
+     $ ./doScan_fei4b.sh -m KEK-777 -s digitalscan    # not upload into database
+     ---> this can run: ./bin/scanConsole -r configs/fei4b/KEK-777/controller.json -c configs/fei4b/KEK-777/connectivity.json -s digitalscan -p -m -1
+     $ ./doScan_fei4b.sh -m KEK-777 -s digitalscan -d # upload into database
+     ---> this can run: ./bin/scanConsole -r configs/fei4b/KEK-777/controller.json -c configs/fei4b/KEK-777/connectivity.json -s digitalscan -p -m -1 -W -I configs/fei4b/KEK-777/info.json
+     ```
+
+   * `Yarr/src/doScan_rd53a.sh` : To run a single scan for rd53a
+
+     ```
+     $ ./doScan_rd53a.sh -m 'module-serial-number' -s 'scan-type' [-r ControllerCfg] [-n ConnectivityCfg] [-i EnvironmentCfg] [-c TargetCharge] [-t TargetTot] [-p TargetPreamp] [-M mask] [-d #upload into DB] [-l #save log file]
+     ```
+
+     For example after creating config file with `create_config.sh`,
+     ```
+     $ cd Yarr/src
+     $ ./doScan_rd53a.sh -m ABC-001 -s digitalscan    # not upload into database
+     ---> this can run: ./bin/scanConsole -r configs/rd53a/ABC-001/controller.json -c configs/rd53a/ABC-001/connectivity.json -s digitalscan -p -m -1
+     $ ./doScan_rd53a.sh -m ABC-001 -s digitalscan -d # upload into database
+     ---> this can run: ./bin/scanConsole -r configs/rd53a/ABC-001/controller.json -c configs/rd53a/ABC-001/connectivity.json -s digitalscan -p -m -1 -W -I configs/rd53a/ABC-001/info.json
+     ```
+
+   * `Yarr/src/doEverything.sh` : To run all scans. (QA)
+
+     ```
+     $ ./doEverything.sh -a fei4b -m 'module-serial-number'    # not upload into database
+     $ ./doEverything.sh -a fei4b -m 'module-serial-number' -d # upload into database
+     ```
+
+     For example,
+     ```
+     $ cd Yarr/src
+     $ ./doEverything.sh -a fei4b -m KEK-777 -d
+     ```
