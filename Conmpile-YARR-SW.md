@@ -13,7 +13,13 @@ $ cd Yarr
 ```
 ## 2) Choose DB on YARR SW version
 
-* For latest version
+* For latest version of DB SW + YARR
+
+  ```
+  $ git checkout database_latest
+  ```
+
+* For latest version of YARR
 
   ```
   $ git checkout database_devel
