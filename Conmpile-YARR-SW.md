@@ -16,7 +16,7 @@ $ cd Yarr
 * For latest version of DB SW + YARR
 
   ```
-  $ git checkout database_latest
+  $ git checkout database-latest
   ```
 
 * For latest version of YARR
