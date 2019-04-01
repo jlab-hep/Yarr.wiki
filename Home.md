@@ -1,11 +1,17 @@
 # Welcome to wiki for Database for YARR!
 
-## Developing progress
-|Branch|Version|Describe|
+## Production tag
+|Tag|Version|Describe|
 |:--|:--|:--|
-|database|-|Implemented database into forked branch YARR/devel|
-|old-yarr-db|-|Implemented database for FEI4B into YARR/master 7c4a0727|
+|-|-|Current stable database version|
+|old-db-v|n|Old database version based on latest YARR software|
+|old-sw-old-db-v|n|Old database version based on old software version (YARR/master 7c4a0727)|
 
+## Developing branch
+|Branch|Describe|
+|:--|:--|
+|database|Latest stable database function|
+|database-devel|Developing branch|
 
 ## On this wiki includes,
 * About DB for YARR
