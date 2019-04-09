@@ -30,7 +30,7 @@ y     # you can login DB system as your account and register your information in
 Create User Config file: ${HOME}/.yarr/<account_name>_user.json                
 ```
 ### DCS information
-   check in [this page]()
+   Check for detail in [this page](https://github.com/jlab-hep/Yarr/wiki/DCS-information).
 
 ## 2) Create config files
 ### 1) Ready
