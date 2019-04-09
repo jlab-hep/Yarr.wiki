@@ -7,7 +7,7 @@
     ```
 
 ## Installer
-   You can install and compile following software and start mongodb and httpd server by this installer : IN PREPARATION
+   You can install and compile following software and start mongodb and httpd server by this installer : __IN PREPARATION__
 
   After installation, you can upload data into database with Yarr SW and check them with Viewer application following tutorials:
   * [usage for Yarr SW](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Yarr)
