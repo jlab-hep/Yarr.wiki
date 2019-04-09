@@ -3,7 +3,7 @@
 * [Installation](https://github.com/jlabhep/Yarr/wiki/Installation-for-old-DB)
   * [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
   * [Install and start server](https://github.com/jlab-hep/Yarr/wiki/Install-and-start-server)
-  * [Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW)
+  * [Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW-for-old-DB)
   * [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface)
 
 * [Check database (CUI)](https://github.com/jlab-hep/Yarr/wiki/How-to-check-database-in-mongo-shell)
