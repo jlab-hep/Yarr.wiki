@@ -51,7 +51,7 @@ Please look at [Install MongoDB Community Edition on Linux](https://docs.mongodb
 The default host is '127.0.0.1' (localhost), and port is '27017'. You can change it by editing the config file then `sudo systemctl restart mongod.service`
 
 
-## B. Use SCL (not recommend)
+## B. Use SCL (not recommended)
 
 ### 1) Install from centos-release-scl repository
 ```
