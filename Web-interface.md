@@ -20,7 +20,7 @@ You can check data in database via web interface with [viewer application](https
    $ cd /var/www
    $ git clone https://gitlab.cern.ch/akubota/web-app-db-yarr.git
    $ cd web-app-db-yarr
-   $ git checkout devel-latest
+   $ git checkout devel
    $ cd ../
    $ chown -R $USER web-app-db-yarr
    $ chgrp -R $USER web-app-db-yarr
@@ -49,7 +49,8 @@ You can check data in database via web interface with [viewer application](https
 3) Install python modules
    ```
    $ cd web-app-db-yarr/scripts/install
-   $ ./make_pipinstall.sh    # change PIPPATH in this script if you use python3
+   # change PIPPATH in 'make_pipinstall.sh' if you use python3
+   $ ./make_pipinstall.sh    
    $ sudo python pipinstall.py
    ```
 
