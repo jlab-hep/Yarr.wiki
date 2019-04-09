@@ -1,5 +1,7 @@
 * [HOME](https://github.com/jlabhep/Yarr/wiki)
 
+* [Page for old-DB-SW](https://github.com/jlab-hep/Yarr/wiki/Page-for-oldDB)
+
 * [About DB for YARR](https://github.com/jlabhep/Yarr/wiki/About)
 
 * [Installation](https://github.com/jlabhep/Yarr/wiki/Installation)
