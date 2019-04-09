@@ -40,7 +40,7 @@ You can check data in database via web interface with [viewer application](https
      sudo easy_install-3.6 pip
      ```
 
-   * In case of none-sudo user, do below to install on local.
+   * In case of none-sudo user, do below to install on local.(not recommended)
      ```
      $ curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
      $ python get-pip.py --user
