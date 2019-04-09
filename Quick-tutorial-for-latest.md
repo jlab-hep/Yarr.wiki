@@ -91,79 +91,79 @@ Create User Config file: ${HOME}/.yarr/<account_name>_user.json
                        |--- info.json         : user config file
                        |--- <backup>          : backup directory
      ```
-     connectivity.json)
-     ```
-     {
-         "module": {
-             "serialNumber": "'module-serial-number'",
-             "componentType": "Module"
-         },
-         "chipType": "RD53A",
-         "chips": [
-             {
-                 "serialNumber": "'module-serial-number'_chip1",
-                 "componentType": "Front-end Chip",
-                 "config": "configs/rd53a/'module-serial-number'/chip1.json",
-                 "tx": 'tx_fix',
-                 "rx": 'rx_start'
-             },
-             {
-                 "serialNumber": "'module-serial-number'_chip2",
-                 "componentType": "Front-end Chip",
-                 "config": "configs/rd53a/'module-serial-number'/chip2.json",
-                 "tx": 'tx_fix',
-                 "rx": 'rx_start'+1
-             },
-             {
-                 "serialNumber": "'module-serial-number'_chip3",
-                 "componentType": "Front-end Chip",
-                 "config": "configs/rd53a/'module-serial-number'/chip3.json",
-                 "tx": 'tx_fix',
-                 "rx": 'rx_start'+2
-             },
-             {
-                 "serialNumber": "'module-serial-number'_chip4",
-                 "componentType": "Front-end Chip",
-                 "config": "configs/rd53a/'module-serial-number'/chip4.json",
-                 "tx": 'tx_fix',
-                 "rx": 'rx_start'+3
-             }
-         ]
-     }
-     ```
-     chip#.json is copied from default_<asic>.json and changed chipId and name:
-     ```
-     {
-         "ASIC": {
-             "Parameter": {
-                 "ChipId": #,
-                 "Name": "chip1",
-             },
-         }
-     }
-     ```
-     info.json) Change as test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
-     ```
-     {
-        "assembly": {
-             "stage": "encapsulation",              # assembly stage of this module
-        },
-        "environments": [
-            {
-                "key": "lv",                        # key word of the environment item
-                "path": "/tmp/lv.dat",              # path to the environment dat file
-                "description": "Low voltage [V]"    # description + unit
-            },
-            {
-                "key": "lv_current",                      # key word of the environment item
-                "value": "1.0",                           # value of the environment item
-                "description": "Low voltage current [A]"  # description + unit
-            }
-        ]
-     }
-     ```
+     * connectivity.json)
+       ```
+       {
+           "module": {
+               "serialNumber": "'module-serial-number'",
+               "componentType": "Module"
+           },
+           "chipType": "RD53A",
+           "chips": [
+               {
+                   "serialNumber": "'module-serial-number'_chip1",
+                   "componentType": "Front-end Chip",
+                   "config": "configs/rd53a/'module-serial-number'/chip1.json",
+                   "tx": 'tx_fix',
+                   "rx": 'rx_start'
+               },
+               {
+                   "serialNumber": "'module-serial-number'_chip2",
+                   "componentType": "Front-end Chip",
+                   "config": "configs/rd53a/'module-serial-number'/chip2.json",
+                   "tx": 'tx_fix',
+                   "rx": 'rx_start'+1
+               },
+               {
+                   "serialNumber": "'module-serial-number'_chip3",
+                   "componentType": "Front-end Chip",
+                   "config": "configs/rd53a/'module-serial-number'/chip3.json",
+                   "tx": 'tx_fix',
+                   "rx": 'rx_start'+2
+               },
+               {
+                   "serialNumber": "'module-serial-number'_chip4",
+                   "componentType": "Front-end Chip",
+                   "config": "configs/rd53a/'module-serial-number'/chip4.json",
+                   "tx": 'tx_fix',
+                   "rx": 'rx_start'+3
+               }
+           ]
+       }
+       ```
+     * chip#.json is copied from default_<asic>.json and changed chipId and name:
+       ```
+       {
+           "ASIC": {
+               "Parameter": {
+                   "ChipId": #,
+                   "Name": "chip1",
+               },
+           }
+       }
+       ```
+     * info.json) Change as test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
+       ```
+       {
+          "assembly": {
+               "stage": "encapsulation",              # assembly stage of this module
+          },
+          "environments": [
+              {
+                  "key": "lv",                        # key word of the environment item
+                  "path": "/tmp/lv.dat",              # path to the environment dat file
+                  "description": "Low voltage [V]"    # description + unit
+              },
+              {
+                  "key": "lv_current",                      # key word of the environment item
+                  "value": "1.0",                           # value of the environment item
+                  "description": "Low voltage current [A]"  # description + unit
+              }
+          ]
+       }
+       ```
 
-   ** `./create_config.sh -d` can write component information into database after config creation
+   * `./create_config.sh -d` can write component information into database after config creation
 
      usage)
      ```
@@ -196,7 +196,7 @@ Create User Config file: ${HOME}/.yarr/<account_name>_user.json
      Database: MAC Address: XX:XX:XX:XX:XX:XX
      ```
 
-   ** `./create_config.sh` can reset config files based on connectivity.json exist
+   * `./create_config.sh` can reset config files based on connectivity.json exist
 
      usage)
      ```
@@ -208,7 +208,7 @@ Create User Config file: ${HOME}/.yarr/<account_name>_user.json
      ( Create controller.json    <--- reset controller config if you specify new one with '-r <new controller config>' )
      Reset chip#.json         <--- chipId and name refers to original config
      ```
-   ** `./create_config.sh -R` can recreate config files (reset all config files and settings)
+   * `./create_config.sh -R` can recreate config files (reset all config files and settings)
 
      usage)
      ```
