@@ -52,7 +52,7 @@ e.g.) info.json
 ```
 
 
-DCS data while scanning (from one minute before the start of the scan to the finish of the scan) will be uploaded into DB by scanConsole with option -i if the key of DCS has been registered in DB.
+DCS data while scanning (from one minute before the start of the scan to the finish of the scan) will be uploaded into DB by scanConsole with option `-I path/to/info.json` if the key of DCS has been registered in DB.
 
 The key of DCS can be registered using dbRegister:
 ```
@@ -75,7 +75,7 @@ e.g.) info.json
     ]
 }
 ```
-DCS data will be uploaded into DB by scanConsole with option -i if the key of DCS has been registered in DB.
+DCS data will be uploaded into DB by scanConsole with option `-I path/to/info.json` if the key of DCS has been registered in DB.
 
 Set description to distinguish between the data with the same key.
 
