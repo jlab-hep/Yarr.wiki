@@ -11,21 +11,3 @@
   * [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface)
 
 * [Quick tutorial for Latest Version](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
-
-* [Quick tutorial for Viewer](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Viewer)
-
-* [Check database (CUI)](https://github.com/jlab-hep/Yarr/wiki/How-to-check-database-in-mongo-shell)
-
-
-* [How it works?](https://github.com/jlabhep/Yarr/wiki/How-it-works)
-
-* [Advance](https://github.com/jlabhep/Yarr/wiki/Advance)
-  * [Control mongo DB server](https://github.com/jlabhep/Yarr/wiki/Start-a-open-server)
-  * [Useful commands](https://github.com/jlabhep/Yarr/wiki/Useful-commands)
-
-* [Data schema](https://github.com/jlabhep/Yarr/wiki/Data-schema)
-  * [component](https://github.com/jlabhep/Yarr/wiki/component)
-  * [childParentRelation](https://github.com/jlabhep/Yarr/wiki/childParentRelation)
-  * [testRun](https://github.com/jlabhep/Yarr/wiki/testRun)
-  * [componentTestRun](https://github.com/jlabhep/Yarr/wiki/componentTestRun)
-  * [GridFS](https://github.com/jlabhep/Yarr/wiki/GridFS)
