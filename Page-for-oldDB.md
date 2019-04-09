@@ -1,6 +1,6 @@
 * [About DB for YARR](https://github.com/jlabhep/Yarr/wiki/About)
 
-* [Installation](https://github.com/jlabhep/Yarr/wiki/Installation)
+* [Installation](https://github.com/jlabhep/Yarr/wiki/Installation-for-old-DB)
   * [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
   * [Install and start server](https://github.com/jlab-hep/Yarr/wiki/Install-and-start-server)
   * [Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW)
