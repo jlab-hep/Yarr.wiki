@@ -1,12 +1,12 @@
-This page describes how to upload data into database after scan in YARR.
+This page describes how to upload data into database by scanConsole in YARR.
 
 ## 1) Ready
 
 ### Login DB system
 Login DB system before the scan (You can do it once when you start the machine.)
 ```
-cd Yarr/src
-source db_login.sh <account_name>
+$ cd Yarr/src
+$ source db_login.sh <account_name>     # set your account name
 User Config file is not exist: /home/kubota/.yarr/ttt_user.json
  
 Enter your name (<first name>_<last name>) or 'exit' ... 
@@ -16,7 +16,7 @@ Enter your institution (ABC_Laboratory) or 'exit' ...
 <ABC_Laboratory>
 
 Do you want to set identification key? [y/n]
-n     # you can answer 'n' if you use the other YARR SW in the same machine
+n     # answer 'y' if you want to set identification keyword to distinguish between multiple users with same name in the same machine
 
 Logged in User Information
   Account: <account_name>
@@ -27,7 +27,7 @@ Logged in User Information
 Are you sure that's correct? [y/n]
 y     # you can login DB system as your account and register your information into local DB
 
-Create User Config file: <account_name>_user.json                
+Create User Config file: ${HOME}/.yarr/<account_name>_user.json                
 ```
 
 ### Add environment info
@@ -68,10 +68,18 @@ It looks like below :
      rx_start=0    <--- change number as your setup  
      ```
 
-     Default setup is 'tx_fix = 0' and 'rx_start = 0'. ( -> chip1: {tx=0, rx=0}, chip2: {tx=0, rx=1}, chip3: {tx=0, rx=2}, chip4: {tx=0, rx=3} )
+     Default setup is 'tx_fix = 0' and 'rx_start = 0'. 
+     > chip1: {tx=0, rx=0} <br>
+     > chip2: {tx=0, rx=1} <br>
+     > chip3: {tx=0, rx=2} <br>
+     > chip4: {tx=0, rx=3} <br>
 
 ### 2) Config creation
-   * `Yarr/src/configs/create_config.sh` can make config file set (chip config, connectivity config, controller config, and user config)
+   * `Yarr/src/configs/create_config.sh` can make config file set 
+      > chip config <br>
+      > connectivity config <br>
+      > controller config <br>
+      > user config <br>
 
      usage)
      ```
