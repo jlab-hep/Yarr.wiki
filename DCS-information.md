@@ -1,6 +1,6 @@
 Prepare the environmental dat file or json file to upload DCS data in scan into DB.
 
-### A. Environmental Dat File
+## A. Environmental Dat File
 Prepare the environmental dat file written in this format.
 ```
 %Y-%m-%dT%H:%M:%S DCS_value
@@ -29,6 +29,27 @@ e.g.) info.json
     ]
 }
 ```
+
+Set description to distinguish between the data with the same key.
+e.g.) info.json
+```
+{
+    "environments":[
+        {
+            "key": "temperature",
+            "path": "/tmp/temperature_Module.dat",
+            "description": "Module temperature [C]"
+        },
+        {
+            "key": "temperature",
+            "path": "/tmp/temperature_Room.dat",
+            "description": "Room temperature [C]"
+        }
+    ]
+}
+```
+
+
 DCS data while scanning (from one minute before the start of the scan to the finish of the scan) will be uploaded into DB by scanConsole with option -i if the key of DCS has been registered in DB.
 
 The key of DCS can be registered using dbRegister:
@@ -38,7 +59,7 @@ $ ./bin/dbRegister -K <key of DCS> -d <description (DON'T USE SPACE but UNDERBAR
 $ e.g.) ./bin/dbRegister -K lv -d Low_Voltage_[V]
 ```
 
-### B. Environmental Json File
+## B. Environmental Json File
 Prepare the environmental json file written in this format.
 e.g.) info.json
 ```
@@ -52,3 +73,22 @@ e.g.) info.json
 }
 ```
 DCS data will be uploaded into DB by scanConsole with option -i if the key of DCS has been registered in DB.
+
+Set description to distinguish between the data with the same key.
+e.g.) info.json
+```
+{
+    "environments":[
+        {
+            "key": "temperature",
+            "value": 25,
+            "description": "Module temperature [C]"
+        },
+        {
+            "key": "temperature",
+            "value": 25,
+            "description": "Room temperature [C]"
+        }
+    ]
+}
+```
