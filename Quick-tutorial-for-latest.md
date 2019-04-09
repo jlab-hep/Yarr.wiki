@@ -84,7 +84,7 @@ It looks like below :
      usage)
      ```
      $ cd Yarr/src/configs
-     $ ./create_config.sh -a 'rd53a/fei4b' -m 'module-serial-number' -r 'path-to-controllerCfg' -i 'path-to-userCfg' -c 'number of chips’
+     $ ./create_config.sh -a 'rd53a-or-fei4b' -m 'module-serial-number' -r 'path/to/controllerCfg' -i 'path/to/userCfg' -c 'number of chips'
      e.g.) 
      $ ./create_config.sh -a rd53a -m ABC-001 -r controller/specCfg.json -i testRunInfo.json -c 1
      Create config directory rd53a/ABC-001
