@@ -1,13 +1,13 @@
 # Welcome to wiki for Database for YARR!
 
-**We have Sent merge request to YARR/devel**
+**We have Sent merge request to YARR/devel!**
 
-## Production tag
+## Production tags
 |Tag|Version|Describe|
 |:--|:--|:--|
 |db-v0.8|v0.8|Current stable database version|
-|old-db-v|n|Old database version based on latest YARR software|
-|old-sw-old-db-v|n|Old database version based on old software version (YARR/master 7c4a0727)|
+|old-db-v|old|Old database version based on latest YARR software|
+|old-sw-old-db-v|old|Old database version based on old software version (YARR/master 7c4a0727)|
 
 ## Developing branch
 |Branch|Describe|
