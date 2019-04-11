@@ -15,12 +15,16 @@
 |database-devel|Developing branch|
 
 ## On this wiki includes,
+
+* HOME
 * About DB for YARR
 * Installation
-* Quick tutorial
-* How it works?
-* Advance
-* Data schema
+** Install libraries
+** Install and start server
+** Compile YARR SW
+** Web interface
+** Quick tutorial for Latest Version
+
 
 
 # Contact to
