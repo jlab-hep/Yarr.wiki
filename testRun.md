@@ -60,5 +60,5 @@ e.g.)
 * `finishTime` : finish time of the test
 * `plots` : names of output plots after scan
 
-* `environment` : document id of the environment
+* `environment` : document id of the environment data
 * `display` : boolean about representing ( true : this test is represented )
