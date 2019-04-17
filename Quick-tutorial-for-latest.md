@@ -10,7 +10,7 @@ Login DB system before the scan (You can do it once when you start the machine.)
 $ cd Yarr/src
 
 #######################
-## in the first time ##
+#  in the first time  #
 #######################
 $ source db_login.sh <account_name>     # set your account name
 User Config file is not exist: /home/kubota/.yarr/kubota_user.json
@@ -44,7 +44,7 @@ Database: Register user's information:
 Create User Config file: ${HOME}/.yarr/<account_name>_user.json 
 
 ###########################
-## after the second time ##
+#  after the second time  #
 ###########################
 $ source db_login.sh <account_name>     # set your account name
 User Config file is exist: ${HOME}/.yarr/<account_name>_user.json
@@ -76,11 +76,11 @@ Create User Config file: ${HOME}/.yarr/<account_name>_user.json
 
 ## 2) Create config files
 ### 1) Ready
-   * `Yarr/src/configs/create_config.sh`: To create config files and write component data into database.
+   * `Yarr/src/configs/createConfig.sh`: To create config files and write component data into database.
 
-     Change 'tx_fix', 'rx_start' in `Yarr/src/configs/create_config.sh` as your YARR HW setup.
+     Change 'tx_fix', 'rx_start' in `Yarr/src/configs/createConfig.sh` as your YARR HW setup.
 
-     create_config.sh )
+     createConfig.sh )
      ```
      #!/bin/bash
      
@@ -96,32 +96,32 @@ Create User Config file: ${HOME}/.yarr/<account_name>_user.json
      > chip4: {tx=0, rx=3} <br>
 
 ### 2) Config creation
-   * `Yarr/src/configs/create_config.sh` can make config file set 
+   * `Yarr/src/configs/createConfig.sh` can make config file set 
       > chip config <br>
       > connectivity config <br>
       > controller config <br>
-      > user config <br>
+      > test information config <br>
 
      usage)
      ```
      $ cd Yarr/src/configs
-     $ ./create_config.sh -a 'rd53a-or-fei4b' -m 'module-serial-number' -r 'path/to/controllerCfg' -i '~/.yarr/<account_name>_user.json' -c 'number of chips'
+     $ ./createConfig.sh -a 'rd53a-or-fei4b' -m 'module-serial-number' -r 'path/to/controllerCfg' -i 'path/to/testInfoCfg' -c 'number of chips'
      e.g.) 
-     $ ./create_config.sh -a rd53a -m ABC-001 -r controller/specCfg.json -i testRunInfo.json -c 1
+     $ ./createConfig.sh -a rd53a -m ABC-001 -r controller/specCfg.json -i testRunInfo.json -c 1
      Created config directory rd53a/ABC-001
      Created rd53a/ABC-001/controller.json     <--- copied from controller/specCfg.json
-     Created rd53a/ABC-001/info.json           <--- copied from user config in path-to-userCfg
+     Created rd53a/ABC-001/info.json           <--- copied from testRunInfo.json
      Created rd53a/ABC-001/connectivity.json
-     Create rd53a/ABC-001/chip1.json
+     Create rd53a/ABC-001/ABC-001_chip1.json
      ---------------------
      name: ABC-001_chip1
      chipId: 1
      ---------------------
      Change name ... [<chipName>/n] 
-     n     # you can set the name of the output data
-     Change chipId ... [#(chipId)/n]
-     0     # you can set chip ID
-     Created rd53a/ABC-001/chip1.json
+     n
+     Change chipId ... [#(chipId)/n] 
+     0
+     Created ABC-001_chip1.json
      ```
 
      config files)
@@ -129,11 +129,11 @@ Create User Config file: ${HOME}/.yarr/<account_name>_user.json
      <src/configs>
        |--- <rd53a or fei4b>
               |--- <serial number>
-                       |--- chip#.json      : config file for chip
-                       |--- connectivity.json : connectivity config file
-                       |--- controller.json   : controller config file (default is copied from specCfg.json)
-                       |--- info.json         : user config file
-                       |--- <backup>          : backup directory
+                       |--- <serial number>_chip#.json : config file for chip
+                       |--- connectivity.json          : connectivity config file
+                       |--- controller.json            : controller config file (default is copied from specCfg.json)
+                       |--- info.json                  : test information config file
+                       |--- <backup>                   : backup directory
      ```
      * connectivity.json)
        ```
@@ -147,6 +147,7 @@ Create User Config file: ${HOME}/.yarr/<account_name>_user.json
                {
                    "serialNumber": "'module-serial-number'_chip1",
                    "componentType": "Front-end Chip",
+                   "chipId": 1,
                    "config": "configs/rd53a/'module-serial-number'/chip1.json",
                    "tx": 'tx_fix',
                    "rx": 'rx_start'
@@ -154,6 +155,7 @@ Create User Config file: ${HOME}/.yarr/<account_name>_user.json
                {
                    "serialNumber": "'module-serial-number'_chip2",
                    "componentType": "Front-end Chip",
+                   "chipId": 2,
                    "config": "configs/rd53a/'module-serial-number'/chip2.json",
                    "tx": 'tx_fix',
                    "rx": 'rx_start'+1
@@ -161,6 +163,7 @@ Create User Config file: ${HOME}/.yarr/<account_name>_user.json
                {
                    "serialNumber": "'module-serial-number'_chip3",
                    "componentType": "Front-end Chip",
+                   "chipId": 3,
                    "config": "configs/rd53a/'module-serial-number'/chip3.json",
                    "tx": 'tx_fix',
                    "rx": 'rx_start'+2
@@ -168,6 +171,7 @@ Create User Config file: ${HOME}/.yarr/<account_name>_user.json
                {
                    "serialNumber": "'module-serial-number'_chip4",
                    "componentType": "Front-end Chip",
+                   "chipId": 4,
                    "config": "configs/rd53a/'module-serial-number'/chip4.json",
                    "tx": 'tx_fix',
                    "rx": 'rx_start'+3
@@ -175,22 +179,24 @@ Create User Config file: ${HOME}/.yarr/<account_name>_user.json
            ]
        }
        ```
-     * chip#.json is copied from default_<asic>.json and changed chipId and name:
+
+     * <serial number>_chip#.json is copied from default_<asic>.json and changed chipId and name:
        ```
        {
            "ASIC": {
                "Parameter": {
                    "ChipId": #,
-                   "Name": "chip1",
+                   "Name": "<serial number>_chip1",
                },
            }
        }
        ```
+
      * info.json) Change as test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
        ```
        {
           "assembly": {
-               "stage": "encapsulation",              # assembly stage of this module
+               "stage": "Testing",                    # assembly stage of this module
           },
           "environments": [
               {
@@ -207,29 +213,28 @@ Create User Config file: ${HOME}/.yarr/<account_name>_user.json
        }
        ```
 
-   * `./create_config.sh -d` can write component information into database after config creation
+   * `./createConfig.sh -d` can write component information into database after config creation
 
      usage)
      ```
      $ cd Yarr/src/configs
-     $ ./create_config.sh -a 'rd53a/fei4b' -m 'module-serial-number' -i 'path-to-userCfg' -c 'number of chips’ -d
+     $ ./createConfig.sh -a 'rd53a/fei4b' -m 'module-serial-number' -i 'path-to-userCfg' -c 'number of chips’ -d
      e.g.) 
      $ ./create_config.sh -a rd53a -m ABC-001 -r controller/specCfg.json -i testRunInfo.json -c 1 -d
      Created config directory rd53a/ABC-001
      Created rd53a/ABC-001/controller.json     <--- copied from controller/specCfg.json
-     Created rd53a/ABC-001/info.json           <--- copied from user config in path-to-userCfg
+     Created rd53a/ABC-001/info.json           <--- copied from testRunInfo.json
      Created rd53a/ABC-001/connectivity.json
-     Create rd53a/ABC-001/chip1.json
+     Create rd53a/ABC-001/ABC-001_chip1.json
      ---------------------
      name: ABC-001_chip1
      chipId: 1
      ---------------------
      Change name ... [<chipName>/n] 
-     n     # you can set the name of the output data
-     Change chipId ... [#(chipId)/n]
-     0     # you can set chip ID
-     Created rd53a/ABC-001/chip1.json
-
+     n
+     Change chipId ... [#(chipId)/n] 
+     0
+     Created ABC-001_chip1.json
      ./bin/dbRegister -C configs/rd53a/ABC-001/connectivity.json 
      Database: Register Component:
 	     connecitivity config file : configs/rd53a/ABC-001/connectivity.json
@@ -240,19 +245,20 @@ Create User Config file: ${HOME}/.yarr/<account_name>_user.json
      Database: MAC Address: XX:XX:XX:XX:XX:XX
      ```
 
-   * `./create_config.sh` can reset config files based on connectivity.json exist
+   * `./createConfig.sh` can reset config files based on connectivity.json exist
 
      usage)
      ```
      $ cd Yarr/src/configs
-     $ ./create_config.sh -a 'rd53a/fei4b' -m 'module-serial-number'
+     $ ./createConfig.sh -a 'rd53a/fei4b' -m 'module-serial-number'
      e.g.) ./create_config.sh -a rd53a -m ABC-001
      Config files of ABC-001 are already exist, then move it to backup directory
-     ( Create info.json          <--- reset user config if you specify new one with '-i <new user config>' )
-     ( Create controller.json    <--- reset controller config if you specify new one with '-r <new controller config>' )
-     Reset chip#.json         <--- chipId and name refers to original config
+     ( Created rd53a/ABC-001/info.json         <--- reset user config if you specify new one with '-i <new user config>' )
+     ( Create rd53a/ABC-001/controller.json    <--- reset controller config if you specify new one with '-r <new controller config>' )
+     Reset ABC-001_chip1.json                  <--- chipId and name refers to original config
      ```
-   * `./create_config.sh -R` can recreate config files (reset all config files and settings)
+
+   * `./createConfig.sh -R` can recreate config files (reset all config files and settings)
 
      usage)
      ```
