@@ -71,7 +71,7 @@ Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
 
 * path or value
 
-  It is possible to upload the environmental data written in [the fixed format]() automatically by setting { "path": path/to/data }.
+  It is possible to upload the environmental data written in [the fixed format](https://github.com/jlab-hep/Yarr/wiki/DCS-information) automatically by setting { "path": path/to/data }.
   It is also possible to upload only the data immediately before the test start by setting { "value": ### }.
   
 * description
