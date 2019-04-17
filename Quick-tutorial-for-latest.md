@@ -6,9 +6,9 @@ This page describes how to upload data into database by scanConsole in YARR.
 
 ### 1. Login DB system
 Login DB system before the scan (You can do it once when you start the machine.)
-<details><summary>Login procedure</summary><div>
+<details><summary>Login procedure (click)</summary><div>
 
-```
+```shell-session
 $ cd Yarr/src
 
 #######################
@@ -83,14 +83,14 @@ Check detail in thie [page](https://github.com/jlab-hep/Yarr/wiki/DCS-informatio
 
      Change 'tx_fix', 'rx_start' in `Yarr/src/configs/createConfig.sh` as your YARR HW setup.
 
-     <details><summary>createConfig.sh )</summary><div>
+     <details><summary>createConfig.sh (click)</summary><div>
 
-     ```
+     ```bash
      #!/bin/bash
      
      # Change fixed tx channel and rx start channel
-     tx_fix=0      <--- change number as your setup 
-     rx_start=0    <--- change number as your setup  
+     tx_fix=0      ### change number as your setup 
+     rx_start=0    ### change number as your setup  
      ```
 
      Default setup is 'tx_fix = 0' and 'rx_start = 0'. 
@@ -108,8 +108,9 @@ Check detail in thie [page](https://github.com/jlab-hep/Yarr/wiki/DCS-informatio
       > controller config <br>
       > test information config <br>
 
-     usage)
-     ```
+     <details><summary>usage of createConfig.sh (click)</summary><div>
+
+     ```shell-session
      $ cd Yarr/src/configs
      $ ./createConfig.sh -a 'rd53a-or-fei4b' -m 'module-serial-number' -r 'path/to/controllerCfg' -i 'path/to/testInfoCfg' -c 'number of chips'
      e.g.) 
@@ -129,6 +130,8 @@ Check detail in thie [page](https://github.com/jlab-hep/Yarr/wiki/DCS-informatio
      0
      Created ABC-001_chip1.json
      ```
+
+     </div></details>
 
      config files)
      ```
