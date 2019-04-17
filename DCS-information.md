@@ -21,7 +21,8 @@ e.g.) /tmp/lv.dat
 
 And set path to dat file for the DCS key in json file.
 
-e.g.) info.json
+<details><summary>e.g.) info.json (click)</summary><div>
+
 ```
 {
     "environments":[
@@ -32,10 +33,12 @@ e.g.) info.json
     ]
 }
 ```
+</div></details>
 
 Set description to distinguish between the data with the same key.
 
-e.g.) info.json
+<details><summary>e.g.) info.json (click)</summary><div>
+
 ```
 {
     "environments":[
@@ -52,6 +55,7 @@ e.g.) info.json
     ]
 }
 ```
+</div></details>
 
 
 DCS data while scanning (from one minute before the start of the scan to the finish of the scan) will be uploaded into DB by scanConsole with option `-I path/to/info.json` if the key of DCS has been registered in DB.
@@ -66,7 +70,8 @@ $ e.g.) ./bin/dbRegister -K lv -d Low_Voltage_[V]
 ## B. Environmental Json File
 Prepare the environmental json file written in this format.
 
-e.g.) info.json
+<details><summary>e.g.) info.json (click)</summary><div>
+
 ```
 {
     "environments":[
@@ -77,11 +82,14 @@ e.g.) info.json
     ]
 }
 ```
+</div></details>
+
 DCS data will be uploaded into DB by scanConsole with option `-I path/to/info.json` if the key of DCS has been registered in DB.
 
 Set description to distinguish between the data with the same key.
 
-e.g.) info.json
+<details><summary>e.g.) info.json (click)</summary><div>
+
 ```
 {
     "environments":[
@@ -98,3 +106,4 @@ e.g.) info.json
     ]
 }
 ```
+</div></details>
