@@ -76,5 +76,5 @@ Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
   
 * description
 
-  The description including the unit.
+  The description including the unit. <br>
   If there are same key but different data, separate them with different description.
