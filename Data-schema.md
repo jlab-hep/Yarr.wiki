@@ -20,7 +20,7 @@ Test (scan) information for each component with attachments information
 Relationship between component and testRun
 
 * **config** <br>
-Information of config file
+Config file information
 
 * **user** <br>
 User information
