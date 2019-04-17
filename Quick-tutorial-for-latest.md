@@ -4,9 +4,9 @@ This page describes how to upload data into database by scanConsole in YARR.
 
 ## 1) Ready
 
-### [Login DB system](https://github.com/jlab-hep/Yarr/wiki/Login-DB)
+* [Login DB system](https://github.com/jlab-hep/Yarr/wiki/Login-DB)
 
-### [DCS information](https://github.com/jlab-hep/Yarr/wiki/DCS-information).
+* [DCS information](https://github.com/jlab-hep/Yarr/wiki/DCS-information).
 
 ## 2) Create config files
 ### 1) Ready
