@@ -63,6 +63,29 @@ Config files can be created by createConfg.sh.
 ```
 </div></details>
 
+<details><summary>controller.json (click)</summary><div>
+
+Make it by copying specCfg.json in default.
+
+```
+{
+    "ctrlCfg" : {
+        "type": "spec",
+        "cfg" : {
+            "specNum" : 0,
+            "spiConfig" : 541200,
+            "autoZero" : {
+                "word" : 1549575846,
+                "interval" : 500
+            },
+            "cmdPeriod" : 6.25e-9
+        }
+    }
+}
+```
+
+</div></details>
+
 <details><summary> [serial number]_chip#.json (click) </summary><div>
 
 Chip config is copied from default_<asic>.json and changed chipId and name:
