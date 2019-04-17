@@ -10,6 +10,8 @@
 
 * [Quick tutorial for Latest Version](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
 
+* [Data schema](https://github.com/jlab-hep/Yarr/wiki/Data-schema)
+
 --------
 
 * [Page for old-DB-SW](https://github.com/jlab-hep/Yarr/wiki/Page-for-oldDB)
