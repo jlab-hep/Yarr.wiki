@@ -1,29 +1,45 @@
 e.g.) 
 ```
 {
-        "_id" : ObjectId("5c1352ea85912959572dbd77"),
-        "sys" : {
-                "rev" : 0,
-                "cts" : ISODate("2018-12-14T06:51:22.056Z"),
-                "mts" : ISODate("2018-12-14T06:51:22.056Z")
-        },
-        "component" : "5c134b5385912906a81ebf95",
-        "state" : "...",
-        "stage" : "encapsulation",
-        "testType" : "digitalscan",
-        "testRun" : "5c1352ea85912959572dbd76",
-        "qaTest" : false,
-        "runNumber" : 791,
-        "passed" : true,
-        "problems" : true,
-        "environments" : [
-                {
-                        "key" : "hv",
-                        "value" : "-80",
-                        "description" : "High voltage [V]"
-                }
-        ]
+	"_id" : ObjectId("5cb6db928b6de04a4a3217a4"),
+	"sys" : {
+		"rev" : 0,
+		"cts" : ISODate("2019-04-17T07:53:54.319Z"),
+		"mts" : ISODate("2019-04-17T07:53:54.319Z")
+	},
+	"component" : "5cb6db418b6de04719047503",
+	"state" : "...",
+	"testType" : "std_digitalscan",
+	"testRun" : "5cb6db918b6de04a4a3217a2",
+	"qaTest" : false,
+	"runNumber" : 3119,
+	"passed" : true,
+	"problems" : true,
+	"tx" : 0,
+	"rx" : 0,
+	"dbVersion" : 0.9,
+	"beforeCfg" : "5cb6db958b6de04a4a3217af",
+	"afterCfg" : "5cb6dba78b6de04a4a3217b0",
+	"attachments" : [
+		{
+			"code" : "5cb6dba88b6de04a4a3217b1",
+			"dateTime" : ISODate("2019-04-17T07:54:16.100Z"),
+			"title" : "EnMask",
+			"description" : "describe",
+			"contentType" : "dat",
+			"filename" : "EnMask.dat"
+		},
+		{
+			"code" : "5cb6dba88b6de04a4a3217b3",
+			"dateTime" : ISODate("2019-04-17T07:54:16.102Z"),
+			"title" : "EnMask",
+			"description" : "describe",
+			"contentType" : "png",
+			"filename" : "EnMask.png"
+		}
+	]
 }
+
 ```
 
 ---
@@ -35,14 +51,21 @@ e.g.)
   * `mts` : modified date
 * `component` : document id of the component tested
 * `state` : 
-* `stage` : the process stage
 * `testType` : the name of this test
 * `testRun` : document id of this test
 * `qaTest` : 
 * `runNumber` : the run number of this test
 * `passed` : 
 * `problems` : 
-* `environments` : environment information of this test
-  * `key` : key word of the environment item
-  * `description` : the environment item
-  * `value` : the value of the environment item
+* `tx` : tx channel of this component in this test
+* `rx` : rx channel of this component in this test
+* `dbVersion` :  the version of Database
+* `beforeCfg` : chip config (before the test) id (document id in 'config' collection)
+* `afterCfg` : chip config (after the test) id (document id in 'config' collection)
+* `attachments` : the output data of Yarr in this test
+  * `code` : data id (document id in fs.files)
+  * `dateTime` : uploaded date
+  * `title` : title of the plot
+  * `description`
+  * `contentType` : the format of this data
+  * `filename` : the name of this data
