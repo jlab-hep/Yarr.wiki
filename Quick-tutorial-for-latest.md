@@ -73,6 +73,7 @@ Database: Already exist, exit.
  
 Create User Config file: ${HOME}/.yarr/<account_name>_user.json 
 ```
+---
 </div></details>
 
 ### 2. Prepare DCS information
@@ -99,6 +100,7 @@ Default setup is 'tx_fix = 0' and 'rx_start = 0'.
 > chip2: {tx=0, rx=1} <br>
 > chip3: {tx=0, rx=2} <br>
 > chip4: {tx=0, rx=3} <br>
+---
 </div></details>
 
 ### 2. Config creation
@@ -128,6 +130,7 @@ Change chipId ... [#(chipId)/n]
 0
 Created ABC-001_chip1.json
 ```
+---
 </div></details>
 
 <details><summary>to write component information into DB after config creation (click)</summary><div>
@@ -162,6 +165,7 @@ Database: Register Component:
     User identity: default
     Database: MAC Address: XX:XX:XX:XX:XX:XX
 ```
+---
 </div></details>
 
 <details><summary>to reset config files based on the existing connectivity.json (click)</summary><div>
@@ -177,6 +181,7 @@ Config files of ABC-001 are already exist, then move it to backup directory
 ( Create rd53a/ABC-001/controller.json    <--- reset controller config if you specify new one with '-r <new controller config>' )
 Reset ABC-001_chip1.json                  <--- chipId and name refers to existing chip config
 ```
+---
 </div></details>
 
 <details><summary>to reset all config files (click)</summary><div>
@@ -191,6 +196,7 @@ Reset config files of ABC-001
 Move config files to backup directory before reset
 Continue to remake config files ... [y/n]    <--- you can continue to create configs with "-i 'path-to-userCfg' -c 'number of chips’"
 ```
+---
 </div></details>
 
 ## 3) Scan
@@ -209,6 +215,7 @@ $ ./bin/scanConsole -r <controller> -c <connectivity> -s <scan> -p -W -I <enviro
 e.g.) 
 $ ./bin/scanConsole -r configs/rd53a/ABC-001/controller.json -c configs/rd53a/ABC-001/connectivity.json -s configs/scans/rd53a/std_digitalscan.json -p -W -I configs/rd53a/ABC-001/info.json
 ``` 
+---
 </div></details>
 
 ## 4) Useful scripts
@@ -229,6 +236,7 @@ $ ./doScan_rd53a.sh -m ABC-001 -s std_digitalscan    # not upload into database
 $ ./doScan_rd53a.sh -m ABC-001 -s std_digitalscan -d # upload into database
 ---> this can run: ./bin/scanConsole -r configs/rd53a/ABC-001/controller.json -c configs/rd53a/ABC-001/connectivity.json -s
 ```
+---
 </div></details>
 
 <details><summary> Yarr/src/doScan_fei4b.sh (click)</summary><div>
@@ -247,6 +255,7 @@ $ ./doScan_fei4b.sh -m KEK-777 -s digitalscan    # not upload into database
 $ ./doScan_fei4b.sh -m KEK-777 -s digitalscan -d # upload into database
 ---> this can run: ./bin/scanConsole -r configs/fei4b/KEK-777/controller.json -c configs/fei4b/KEK-777/connectivity.json -s digitalscan -p -m -1 -W -I configs/fei4b/KEK-777/info.json
 ```
+---
 </div></details>
 
 <details><summary> Yarr/src/doEverything.sh (click)</summary><div>
@@ -263,4 +272,5 @@ For example,
 $ cd Yarr/src
 $ ./doEverything.sh -a rd53a -m ABC-001 -d
 ```
+---
 </div></details>
