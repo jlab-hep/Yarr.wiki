@@ -1,0 +1,104 @@
+# Config
+Config files can be created by createConfg.sh.
+
+### structure
+
+```
+<src/configs>
+         |--- <rd53a or fei4b>
+                  |--- <serial number>
+                              |--- <serial number>_chip#.json : config file for chip
+                              |--- connectivity.json          : connectivity config file
+                              |--- controller.json            : controller config file (default is copied from specCfg.json)
+                              |--- info.json                  : test information config file
+                              |--- <backup>                   : backup directory
+```
+
+### config files
+
+<details><summary>connectivity.json</summary><div>
+
+```
+{
+    "module": {
+        "serialNumber": "'module-serial-number'",
+        "componentType": "Module"
+    },
+    "chipType": "RD53A",
+    "chips": [
+        {
+            "serialNumber": "'module-serial-number'_chip1",
+            "componentType": "Front-end Chip",
+            "chipId": 1,
+            "config": "configs/rd53a/'module-serial-number'/'module-serial-number'_chip1.json",
+            "tx": 'tx_fix',
+            "rx": 'rx_start'
+        },
+        {
+            "serialNumber": "'module-serial-number'_chip2",
+            "componentType": "Front-end Chip",
+            "chipId": 2,
+            "config": "configs/rd53a/'module-serial-number'/'module-serial-number'_chip2.json",
+            "tx": 'tx_fix',
+            "rx": 'rx_start'+1
+        },
+        {
+            "serialNumber": "'module-serial-number'_chip3",
+            "componentType": "Front-end Chip",
+            "chipId": 3,
+            "config": "configs/rd53a/'module-serial-number'/'module-serial-number'_chip3.json",
+            "tx": 'tx_fix',
+            "rx": 'rx_start'+2
+        },
+        {
+            "serialNumber": "'module-serial-number'_chip4",
+            "componentType": "Front-end Chip",
+            "chipId": 4,
+            "config": "configs/rd53a/'module-serial-number'/'module-serial-number'_chip4.json",
+            "tx": 'tx_fix',
+            "rx": 'rx_start'+3
+        }
+    ]
+}
+```
+</div></details>
+
+<details><summary> [serial number]_chip#.json </summary><div>
+
+Chip config is copied from default_<asic>.json and changed chipId and name:
+
+```
+{
+    "ASIC": {
+        "Parameter": {
+            "ChipId": #,
+            "Name": "<serial number>_chip1"
+        }
+    }
+}
+```
+</div></details>
+
+<details><summary>info.json</summary><div>
+Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
+
+```
+{
+    "assembly": {
+        "stage": "Testing",                    # assembly stage of this module
+    },
+    "environments": [
+        {
+            "key": "lv",                        # key word of the environment item
+            "path": "/tmp/lv.dat",              # path to the environment dat file
+            "description": "Low voltage [V]"    # description + unit
+        },
+        {
+            "key": "lv_current",                      # key word of the environment item
+            "value": "1.0",                           # value of the environment item
+            "description": "Low voltage current [A]"  # description + unit
+        }
+    ]
+}
+```
+</div></details>
