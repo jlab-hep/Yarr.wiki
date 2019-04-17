@@ -7,7 +7,7 @@ Database for using _synchronization DB_ function
 
 # Collections (= tables in SQL) name list
 ## in **yarrdb**
-* **component** <br>
+* [**component**](https://github.com/jlabhep/Yarr/wiki/component) <br>
 Component information of chips and modules 
 
 * **childParentRelation** <br>
@@ -30,3 +30,10 @@ Binary (text) File information
 
 * **fs.chunks** (GridFS) <br>
 Binary (text) File chunks
+
+
+  * [component](https://github.com/jlabhep/Yarr/wiki/component-for-old-db)
+  * [childParentRelation](https://github.com/jlabhep/Yarr/wiki/childParentRelation-for-old-db)
+  * [testRun](https://github.com/jlabhep/Yarr/wiki/testRun-for-old-db)
+  * [componentTestRun](https://github.com/jlabhep/Yarr/wiki/componentTestRun-for-old-db)
+  * [GridFS](https://github.com/jlabhep/Yarr/wiki/GridFS-for-old-db)
