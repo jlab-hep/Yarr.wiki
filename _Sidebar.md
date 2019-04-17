@@ -11,7 +11,6 @@
 * [Quick tutorial for Latest Version](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
   * [Config files](https://github.com/jlab-hep/Yarr/wiki/config-files)
   * [Register DCS information (in edit)](https://github.com/jlab-hep/Yarr/wiki/DCS-information)
-  * [Register Assembly stage (in edit)](https://github.com/jlab-hep/Yarr/wiki/Assembly-stage)
   * [Register Component (in edit)](https://github.com/jlab-hep/Yarr/wiki/Register-Component)
 
 * [Data schema](https://github.com/jlab-hep/Yarr/wiki/Data-schema)
