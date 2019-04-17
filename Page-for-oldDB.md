@@ -24,8 +24,8 @@
   * [Useful commands](https://github.com/jlabhep/Yarr/wiki/Useful-commands)
 
 * [Data schema](https://github.com/jlabhep/Yarr/wiki/Data-schema-for-old-db)
-  * [component](https://github.com/jlabhep/Yarr/wiki/component)
-  * [childParentRelation](https://github.com/jlabhep/Yarr/wiki/childParentRelation)
-  * [testRun](https://github.com/jlabhep/Yarr/wiki/testRun)
-  * [componentTestRun](https://github.com/jlabhep/Yarr/wiki/componentTestRun)
-  * [GridFS](https://github.com/jlabhep/Yarr/wiki/GridFS)
+  * [component](https://github.com/jlabhep/Yarr/wiki/component-for-old-db)
+  * [childParentRelation](https://github.com/jlabhep/Yarr/wiki/childParentRelation-for-old-db)
+  * [testRun](https://github.com/jlabhep/Yarr/wiki/testRun-for-old-db)
+  * [componentTestRun](https://github.com/jlabhep/Yarr/wiki/componentTestRun-for-old-db)
+  * [GridFS](https://github.com/jlabhep/Yarr/wiki/GridFS-for-old-db)
