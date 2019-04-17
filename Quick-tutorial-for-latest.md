@@ -195,6 +195,10 @@ Continue to remake config files ... [y/n]    <--- you can continue to create con
 
 ## 3. Do a scan
 
+**confirmation before scan**
+* info.json
+* connectivity config
+
 Basic command: scanConsole with uploading database
 
 <details><summary>Scan procedure (click)</summary><div>
