@@ -10,7 +10,7 @@
 
 * [Quick tutorial for Latest Version](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
   * [Register DCS information](https://github.com/jlab-hep/Yarr/wiki/DCS-information)
-  * [Register Assembly stage](https://github.com/jlab-hep/Yarr/wiki/stage)
+  * [Register Assembly stage](https://github.com/jlab-hep/Yarr/wiki/Assembly-stage)
   * [Register Component]()
 
 * [Data schema](https://github.com/jlab-hep/Yarr/wiki/Data-schema)
