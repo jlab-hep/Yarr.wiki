@@ -24,3 +24,6 @@ e.g.)
   * `mts` : modified date
 * `parent` : document id of the parent module
 * `child` : document id of one of the children chips
+* `chipId` : chip ID (only written in the document relating "Module" and "Front-end Chip")
+* `status` : whether active or dead relationship
+* `dbVersion` : the version of Database
