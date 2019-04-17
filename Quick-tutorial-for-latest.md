@@ -197,7 +197,7 @@ Continue to remake config files ... [y/n]    <--- you can continue to create con
 
 ### 0. confirmation before scan
   * [info.json](https://github.com/jlab-hep/Yarr/wiki/Test-information)
-  * [connectivity config]()
+  * [connectivity config](https://github.com/jlab-hep/Yarr/wiki/Connectivity)
 
 ### 1. Do a scan
 Basic command: scanConsole with uploading database
