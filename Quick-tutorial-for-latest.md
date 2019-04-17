@@ -12,7 +12,7 @@ $ cd Yarr/src
 #######################
 #  in the first time  #
 #######################
-$ source db_login.sh <account_name>     # set your account name
+$ source dbLogin.sh <account_name>     # set your account name
 User Config file is not exist: /home/kubota/.yarr/kubota_user.json
  
 Enter your name (<first name>_<last name>) or 'exit' ... 
@@ -46,7 +46,7 @@ Create User Config file: ${HOME}/.yarr/<account_name>_user.json
 ###########################
 #  after the second time  #
 ###########################
-$ source db_login.sh <account_name>     # set your account name
+$ source dbLogin.sh <account_name>     # set your account name
 User Config file is exist: ${HOME}/.yarr/<account_name>_user.json
  
 Logged in User Information
