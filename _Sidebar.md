@@ -11,6 +11,13 @@
 * [Quick tutorial for Latest Version](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
 
 * [Data schema](https://github.com/jlab-hep/Yarr/wiki/Data-schema)
+  * [component](https://github.com/jlabhep/Yarr/wiki/component)
+  * [childParentRelation](https://github.com/jlabhep/Yarr/wiki/childParentRelation)
+  * [testRun](https://github.com/jlabhep/Yarr/wiki/testRun)
+  * [componentTestRun](https://github.com/jlabhep/Yarr/wiki/componentTestRun)
+  * [config](https://github.com/jlabhep/Yarr/wiki/config)
+  * [user](https://github.com/jlabhep/Yarr/wiki/user)
+  * [GridFS](https://github.com/jlabhep/Yarr/wiki/GridFS)
 
 --------
 
