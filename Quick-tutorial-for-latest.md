@@ -4,12 +4,12 @@ This page describes how to upload data into database by scanConsole in YARR.
 
 ## 1) Ready
 
-### 1) [Login DB system](https://github.com/jlab-hep/Yarr/wiki/Login-DB)
+### 1. [Login DB system](https://github.com/jlab-hep/Yarr/wiki/Login-DB)
 
-### 2) [DCS information](https://github.com/jlab-hep/Yarr/wiki/DCS-information).
+### 2. [DCS information](https://github.com/jlab-hep/Yarr/wiki/DCS-information).
 
 ## 2) Create config files
-### 1) Ready
+### 1. Ready
    * `Yarr/src/configs/createConfig.sh`: To create config files and write component data into database.
 
      Change 'tx_fix', 'rx_start' in `Yarr/src/configs/createConfig.sh` as your YARR HW setup.
