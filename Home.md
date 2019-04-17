@@ -3,12 +3,12 @@
 **We have Sent merge request to YARR/devel!**
 
 ## Production tags
-|Tag|Version|Describe|
-|:--|:--|:--|
-|-|-|-|
-|db-v0.8|0.80|Unstable database version|
-|old-db-v|0.15|Old database version based on latest YARR software|
-|old-sw-old-db-v|0.10|Old database version based on old software version (YARR/master 7c4a0727)|
+|Tag|Version|Date|Describe|
+|:--|:--|:--|:--|
+|-|-|-|=|
+|db-v0.8|0.80|2018-03-|Unstable database version|
+|old-db-v|0.15|-|Old database version based on latest YARR software|
+|old-sw-old-db-v|0.10|-|Old database version based on old software version (YARR/master 7c4a0727)|
 
 ## Developing branch
 |Branch|Describe|
