@@ -49,5 +49,5 @@ e.g.) module component
 * `chipId` : chip ID (only written in the document of the component "Front-end Chip")
 * `children` : the number of children which this component has (only written in the document of parent component)
 * `address` : MAC address of the machine where you run the scanConsole
-* `user_id` : user's id (the document id in 'user' collection) who registered the component
+* `user_id` : document id of the user who registered this component
 * `dbVersion` : the version of Database
