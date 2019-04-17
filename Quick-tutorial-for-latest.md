@@ -196,7 +196,7 @@ Continue to remake config files ... [y/n]    <--- you can continue to create con
 ## 3) Scan
 
 ### 0. confirmation before scan
-  * [info.json]()
+  * [info.json](https://github.com/jlab-hep/Yarr/wiki/Test-information)
   * [connectivity config]()
 
 ### 1. Do a scan
