@@ -46,7 +46,7 @@ e.g.) module component
 * `serialNumber` : the serial number of this component
 * `chipType` : the asic type of the chip
 * `componentType` : the type of component (e.g. "Module", "Front-end Chip")
-* `chipId` : chip ID
+* `chipId` : chip ID (only written in the document of the component "Front-end Chip")
 * `children` : the number of children which this component has (only written in the document of parent component)
 * `address` : MAC address of the machine where you run the scanConsole
 * `user_id` : user's id (the document id in 'user' collection) who registered the component
