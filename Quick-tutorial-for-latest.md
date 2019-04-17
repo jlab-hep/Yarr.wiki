@@ -107,7 +107,6 @@ Check detail in thie [page](https://github.com/jlab-hep/Yarr/wiki/DCS-informatio
       > connectivity config <br>
       > controller config <br>
       > test information config <br>
-
      <details><summary>usage of createConfig.sh (click)</summary><div>
 
      ```shell-session
@@ -130,7 +129,6 @@ Check detail in thie [page](https://github.com/jlab-hep/Yarr/wiki/DCS-informatio
      0
      Created ABC-001_chip1.json
      ```
-
      </div></details>
 
      config files)
