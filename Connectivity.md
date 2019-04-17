@@ -90,3 +90,23 @@
   }
   ```
   </div></details>
+
+  <details><summary>chip document in component collection of DB (click)</summary><div>
+
+  ```
+  {
+      "_id" : ObjectId("5cb720738b6de063fd546913"),
+      "sys" : {
+          "rev" : 0,
+          "cts" : ISODate("2019-04-17T12:47:47.383Z"),
+          "mts" : ISODate("2019-04-17T12:47:47.383Z")
+      },
+      "serialNumber" : "RD53A-002_chip1",
+      "componentType" : "Front-end Chip",
+      "chipType" : "RD53A",
+      "chipId" : 0,
+      "address" : "XX:XX:XX:XX:XX:XX",
+      "user_id" : "5cb720618b6de0634a454262",
+      "dbVersion" : 1
+}
+```
