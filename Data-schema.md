@@ -10,30 +10,23 @@ Database for using _synchronization DB_ function
 * [**component**](https://github.com/jlabhep/Yarr/wiki/component) <br>
 Component information of chips and modules 
 
-* **childParentRelation** <br>
+* [**childParentRelation**](https://github.com/jlabhep/Yarr/wiki/childParentRelation) <br>
 Relationship between chips and modules 
 
-* **testRun** <br>
+* [**testRun**](https://github.com/jlabhep/Yarr/wiki/testRun) <br>
 Test (scan) information for each component with attachments information
 
-* **componentTestRun** <br>
+* [**componentTestRun**](https://github.com/jlabhep/Yarr/wiki/componentTestRun) <br>
 Relationship between component and testRun
 
-* **config** <br>
+* [**config**](https://github.com/jlabhep/Yarr/wiki/config) <br>
 Config file information
 
-* **user** <br>
+* [**user**](https://github.com/jlabhep/Yarr/wiki/user) <br>
 User information
 
-* **fs.files** (GridFS) <br>
+* [**fs.files**](https://github.com/jlabhep/Yarr/wiki/GridFS) (GridFS) <br>
 Binary (text) File information
 
-* **fs.chunks** (GridFS) <br>
+* [**fs.chunks**](https://github.com/jlabhep/Yarr/wiki/GridFS) (GridFS) <br>
 Binary (text) File chunks
-
-
-  * [component](https://github.com/jlabhep/Yarr/wiki/component-for-old-db)
-  * [childParentRelation](https://github.com/jlabhep/Yarr/wiki/childParentRelation-for-old-db)
-  * [testRun](https://github.com/jlabhep/Yarr/wiki/testRun-for-old-db)
-  * [componentTestRun](https://github.com/jlabhep/Yarr/wiki/componentTestRun-for-old-db)
-  * [GridFS](https://github.com/jlabhep/Yarr/wiki/GridFS-for-old-db)
