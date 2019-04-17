@@ -10,7 +10,7 @@ Install mongocxx, bsoncxx, boost libraries by using Software Collections reposit
 
 ### 2) Install
 ```
- $ sudo yum install devtoolset-7 rh-mongodb36-mongo-cxx-driver-devel rh-mongodb36-boost-devel httpd.x86_64
+ $ sudo yum install devtoolset-7 rh-mongodb36-mongo-cxx-driver-devel rh-mongodb36-boost-devel httpd.x86_64 openssl-devel
 ```
 
 # Check
