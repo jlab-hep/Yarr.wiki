@@ -1,5 +1,7 @@
 # connectivity.json
 
+<details><summary>connectivity.json </summary><div>
+
 ```
 {
     "module": {
@@ -43,6 +45,7 @@
     ]
 }
 ```
+</div></details>
 
 Check these points:
 
