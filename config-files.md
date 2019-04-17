@@ -1,4 +1,3 @@
-# Config
 Config files can be created by createConfg.sh.
 
 ### structure
