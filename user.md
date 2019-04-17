@@ -26,3 +26,4 @@ e.g.)
 * `userIdentity` : user's identity keyword
 * `institution` : the name of institution where user belongs
 * `userType` : the authority of this user
+* `dbVersion` :  the version of Database
