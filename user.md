@@ -1,0 +1,28 @@
+e.g.) 
+```
+{
+	"_id" : ObjectId("5cb6dace8b6de042ef053b72"),
+	"sys" : {
+		"rev" : 0,
+		"cts" : ISODate("2019-04-17T07:50:39.122Z"),
+		"mts" : ISODate("2019-04-17T07:50:39.122Z")
+	},
+	"userName" : "Arisa_Kubota",
+	"userIdentity" : "default",
+	"institution" : "Tokyo_Institute_Of_Technology",
+	"userType" : "readWrite",
+	"dbVersion" : 1.0
+}
+```
+
+---
+
+* `_id` : document id
+* `sys` : system information of this document
+  * `rev` : the number of revision
+  * `cts` : created date
+  * `mts` : modified date
+* `userName` : user's name (<first name>_<last name>)
+* `userIdentity` : user's identity keyword
+* `institution` : the name of institution where user belongs
+* `userType` : the authority of this user
