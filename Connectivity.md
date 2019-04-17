@@ -49,7 +49,7 @@
 
 
 ### 1. Module information
-  
+  **requirements**
   * module document {}
   * serial number
   * componentType -> "Module"
@@ -66,16 +66,27 @@
 
 ### 2. Chip information
 
+  **requirements**
+  *config: path/to/chip config file
+  *chipId -> must match the value "Parameter.ChipId" (written in chip config file) and "chipId" (written in component data registered in DB)
+  *tx
+  *rx
+
   <details><summary>chip document in connectivity.json (click)</summary><div>
 
   ```
   {
-      "serialNumber": "'module-serial-number'_chip1",
-      "componentType": "Front-end Chip",
-      "chipId": 1,
-      "config": "configs/rd53a/'module-serial-number'/'module-serial-number'_chip1.json",
-      "tx": 'tx_fix',
-      "rx": 'rx_start'
+      "chipType": "RD53A",
+      "chips": [
+          {
+              "serialNumber": "'module-serial-number'_chip1",
+              "componentType": "Front-end Chip",
+              "chipId": 1,
+              "config": "configs/rd53a/'module-serial-number'/'module-serial-number'_chip1.json",
+              "tx": 'tx_fix',
+              "rx": 'rx_start'
+          }
+      ]
   }
   ```
   </div></details>
