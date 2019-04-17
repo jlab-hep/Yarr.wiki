@@ -193,12 +193,13 @@ Continue to remake config files ... [y/n]    <--- you can continue to create con
 ```
 </div></details>
 
-## 3. Do a scan
+## 3) Scan
 
-**confirmation before scan**
-* info.json
-* connectivity config
+### 0. confirmation before scan
+  * [info.json]()
+  * [connectivity config]()
 
+### 1. Do a scan
 Basic command: scanConsole with uploading database
 
 <details><summary>Scan procedure (click)</summary><div>
@@ -210,7 +211,7 @@ $ ./bin/scanConsole -r configs/rd53a/ABC-001/controller.json -c configs/rd53a/AB
 ``` 
 </div></details>
 
-## 4. Useful scripts
+## 4) Useful scripts
 
 <details><summary> Yarr/src/doScan_rd53a.sh (click)</summary><div>
 
