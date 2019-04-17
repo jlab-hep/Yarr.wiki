@@ -51,7 +51,7 @@
 ### 1. Module information
   **requirements**
   * module document {}
-  * serial number
+  * serialNumber
   * componentType -> "Module"
 
   <details><summary>module document in connectivity.json (click)</summary><div>
@@ -65,12 +65,12 @@
   </div></details>
 
 ### 2. Chip information
-
   **requirements**
-  *config: path/to/chip config file
-  *chipId -> must match the value "Parameter.ChipId" (written in chip config file) and "chipId" (written in component data registered in DB)
-  *tx
-  *rx
+  * chipType
+  * config: path/to/chip config file
+  * chipId -> must match the value "Parameter.ChipId" (written in chip config file) and "chipId" (written in component data registered in DB)
+  * tx
+  * rx
 
   <details><summary>chip document in connectivity.json (click)</summary><div>
 
