@@ -207,6 +207,7 @@ $ ./bin/scanConsole -r configs/rd53a/ABC-001/controller.json -c configs/rd53a/AB
 </div></details>
 
 ## 4. Useful scripts
+
 <details><summary> Yarr/src/doScan_rd53a.sh (click)</summary><div>
 
 `doScan_rd53a.sh` can run a single scan for rd53a.
@@ -221,7 +222,8 @@ $ cd Yarr/src
 $ ./doScan_rd53a.sh -m ABC-001 -s std_digitalscan    # not upload into database
 ---> this can run: ./bin/scanConsole -r configs/rd53a/ABC-001/controller.json -c configs/rd53a/ABC-001/connectivity.json -s configs/scans/rd53a/std_digitalscan.json -p -m -1
 $ ./doScan_rd53a.sh -m ABC-001 -s std_digitalscan -d # upload into database
----> this can run: ./bin/scanConsole -r configs/rd53a/ABC-001/controller.json -c configs/rd53a/ABC-001/connectivity.json -s ```
+---> this can run: ./bin/scanConsole -r configs/rd53a/ABC-001/controller.json -c configs/rd53a/ABC-001/connectivity.json -s
+```
 </div></details>
 
 <details><summary> Yarr/src/doScan_fei4b.sh (click)</summary><div>
@@ -243,7 +245,9 @@ $ ./doScan_fei4b.sh -m KEK-777 -s digitalscan -d # upload into database
 </div></details>
 
 <details><summary> Yarr/src/doEverything.sh (click)</summary><div>
+
 `doEverything.sh` can run all scans. (QA)
+
 ```
 $ ./doEverything.sh -a rd53a -m 'module-serial-number'    # not upload into database
 $ ./doEverything.sh -a rd53a -m 'module-serial-number' -d # upload into database
