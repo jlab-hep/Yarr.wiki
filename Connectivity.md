@@ -1,4 +1,4 @@
-<details><summary>connectivity.json (click)</summary><div>
+# connectivity.json
 
 ```
 {
@@ -43,4 +43,15 @@
     ]
 }
 ```
-</div></details>
+
+Check these points:
+
+* Module information
+
+  ```
+      "module": {
+          "serialNumber": "'module-serial-number'",
+          "componentType": "Module"
+      }
+  ```
+
