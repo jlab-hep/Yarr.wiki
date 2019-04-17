@@ -81,10 +81,9 @@ Check detail in thie [page](https://github.com/jlab-hep/Yarr/wiki/DCS-informatio
 ### 1. Ready
    * `Yarr/src/configs/createConfig.sh`: To create config files and write component data into database.
 
-     Change 'tx_fix', 'rx_start' in `Yarr/src/configs/createConfig.sh` as your YARR HW setup.
+     Change 'tx_fix', 'rx_start' in `Yarr/src/configs/createConfig.sh` to fit your YARR HW setup.
 
-     <details><summary>createConfig.sh (click)</summary><div>
-
+     createConfig.sh)
      ```bash
      #!/bin/bash
      
@@ -99,15 +98,14 @@ Check detail in thie [page](https://github.com/jlab-hep/Yarr/wiki/DCS-informatio
      > chip3: {tx=0, rx=2} <br>
      > chip4: {tx=0, rx=3} <br>
 
-     </div></details>
-
 ### 2) Config creation
-   * `Yarr/src/configs/createConfig.sh` can make config file set 
+   * `Yarr/src/configs/createConfig.sh` can make [config files](https://github.com/jlab-hep/Yarr/wiki/config-files)
       > chip config <br>
       > connectivity config <br>
       > controller config <br>
       > test information config <br>
-     <details><summary>usage of createConfig.sh (click)</summary><div>
+   * usage of createConfig.sh
+     <details><summary>basic use</summary><div>
 
      ```shell-session
      $ cd Yarr/src/configs
@@ -131,98 +129,10 @@ Check detail in thie [page](https://github.com/jlab-hep/Yarr/wiki/DCS-informatio
      ```
      </div></details>
 
-     config files)
-     ```
-     <src/configs>
-       |--- <rd53a or fei4b>
-              |--- <serial number>
-                       |--- <serial number>_chip#.json : config file for chip
-                       |--- connectivity.json          : connectivity config file
-                       |--- controller.json            : controller config file (default is copied from specCfg.json)
-                       |--- info.json                  : test information config file
-                       |--- <backup>                   : backup directory
-     ```
-     * connectivity.json)
-       ```
-       {
-           "module": {
-               "serialNumber": "'module-serial-number'",
-               "componentType": "Module"
-           },
-           "chipType": "RD53A",
-           "chips": [
-               {
-                   "serialNumber": "'module-serial-number'_chip1",
-                   "componentType": "Front-end Chip",
-                   "chipId": 1,
-                   "config": "configs/rd53a/'module-serial-number'/chip1.json",
-                   "tx": 'tx_fix',
-                   "rx": 'rx_start'
-               },
-               {
-                   "serialNumber": "'module-serial-number'_chip2",
-                   "componentType": "Front-end Chip",
-                   "chipId": 2,
-                   "config": "configs/rd53a/'module-serial-number'/chip2.json",
-                   "tx": 'tx_fix',
-                   "rx": 'rx_start'+1
-               },
-               {
-                   "serialNumber": "'module-serial-number'_chip3",
-                   "componentType": "Front-end Chip",
-                   "chipId": 3,
-                   "config": "configs/rd53a/'module-serial-number'/chip3.json",
-                   "tx": 'tx_fix',
-                   "rx": 'rx_start'+2
-               },
-               {
-                   "serialNumber": "'module-serial-number'_chip4",
-                   "componentType": "Front-end Chip",
-                   "chipId": 4,
-                   "config": "configs/rd53a/'module-serial-number'/chip4.json",
-                   "tx": 'tx_fix',
-                   "rx": 'rx_start'+3
-               }
-           ]
-       }
-       ```
+     <details><summary>to write component information into DB after config creation</summary><div>
+     
+     `./createConfig.sh -d` can write component information into database after config creation
 
-     * <serial number>_chip#.json is copied from default_<asic>.json and changed chipId and name:
-       ```
-       {
-           "ASIC": {
-               "Parameter": {
-                   "ChipId": #,
-                   "Name": "<serial number>_chip1",
-               },
-           }
-       }
-       ```
-
-     * info.json) Change as test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
-       ```
-       {
-          "assembly": {
-               "stage": "Testing",                    # assembly stage of this module
-          },
-          "environments": [
-              {
-                  "key": "lv",                        # key word of the environment item
-                  "path": "/tmp/lv.dat",              # path to the environment dat file
-                  "description": "Low voltage [V]"    # description + unit
-              },
-              {
-                  "key": "lv_current",                      # key word of the environment item
-                  "value": "1.0",                           # value of the environment item
-                  "description": "Low voltage current [A]"  # description + unit
-              }
-          ]
-       }
-       ```
-
-   * `./createConfig.sh -d` can write component information into database after config creation
-
-     usage)
      ```
      $ cd Yarr/src/configs
      $ ./createConfig.sh -a 'rd53a/fei4b' -m 'module-serial-number' -i 'path-to-userCfg' -c 'number of chips’ -d
@@ -251,10 +161,12 @@ Check detail in thie [page](https://github.com/jlab-hep/Yarr/wiki/DCS-informatio
 	     User identity: default
      Database: MAC Address: XX:XX:XX:XX:XX:XX
      ```
+     </div></details>
 
-   * `./createConfig.sh` can reset config files based on connectivity.json exist
+     <details><summary>to reset config files based on the existing connectivity.json</summary><div>
 
-     usage)
+     `./createConfig.sh` can reset chip config files based on existing connectivity.json and chip config files
+
      ```
      $ cd Yarr/src/configs
      $ ./createConfig.sh -a 'rd53a/fei4b' -m 'module-serial-number'
@@ -262,12 +174,14 @@ Check detail in thie [page](https://github.com/jlab-hep/Yarr/wiki/DCS-informatio
      Config files of ABC-001 are already exist, then move it to backup directory
      ( Created rd53a/ABC-001/info.json         <--- reset user config if you specify new one with '-i <new user config>' )
      ( Create rd53a/ABC-001/controller.json    <--- reset controller config if you specify new one with '-r <new controller config>' )
-     Reset ABC-001_chip1.json                  <--- chipId and name refers to original config
+     Reset ABC-001_chip1.json                  <--- chipId and name refers to existing chip config
      ```
+     </div></details>
 
-   * `./createConfig.sh -R` can recreate config files (reset all config files and settings)
+     <details><summary>to reset all config files</summary><div>
 
-     usage)
+     `./createConfig.sh -R` can recreate config files (reset all config files and settings)
+
      ```
      $ cd Yarr/src/configs
      $ ./create_config.sh -a 'rd53a/fei4b' -m 'module-serial-number' -R
@@ -276,6 +190,7 @@ Check detail in thie [page](https://github.com/jlab-hep/Yarr/wiki/DCS-informatio
      Move config files to backup directory before reset
      Continue to remake config files ... [y/n]    <--- you can continue to create configs with "-i 'path-to-userCfg' -c 'number of chips’"
      ```
+     </div></details>
 
 ## 3) Do a scan
    * Basic command: scanConsole with uploading database
