@@ -16,7 +16,7 @@ Config files can be created by createConfg.sh.
 
 ### config files
 
-<details><summary>connectivity.json</summary><div>
+<details><summary>connectivity.json (click)</summary><div>
 
 ```
 {
@@ -63,7 +63,7 @@ Config files can be created by createConfg.sh.
 ```
 </div></details>
 
-<details><summary> [serial number]_chip#.json </summary><div>
+<details><summary> [serial number]_chip#.json (click) </summary><div>
 
 Chip config is copied from default_<asic>.json and changed chipId and name:
 
@@ -79,7 +79,7 @@ Chip config is copied from default_<asic>.json and changed chipId and name:
 ```
 </div></details>
 
-<details><summary>info.json</summary><div>
+<details><summary>info.json (click)</summary><div>
 Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
 
 ```
