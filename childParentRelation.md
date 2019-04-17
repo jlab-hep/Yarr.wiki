@@ -1,14 +1,17 @@
 e.g.)
 ```
 {
-        "_id" : ObjectId("5c134b5385912906a81ebf9a"),
-        "sys" : {
-                "rev" : 0,
-                "cts" : ISODate("2018-12-14T06:18:59.042Z"),
-                "mts" : ISODate("2018-12-14T06:18:59.042Z")
-        },
-        "parent" : "5c134b5385912906a81ebf96",
-        "child" : "5c134b5385912906a81ebf95"
+	"_id" : ObjectId("5cb6db418b6de04719047504"),
+	"sys" : {
+		"rev" : 0,
+		"cts" : ISODate("2019-04-17T07:52:34.099Z"),
+		"mts" : ISODate("2019-04-17T07:52:34.099Z")
+	},
+	"parent" : "5cb6db408b6de04719047502",
+	"child" : "5cb6db418b6de04719047503",
+	"chipId" : 0,
+	"status" : "active",
+	"dbVersion" : 1.0
 }
 ```
 
