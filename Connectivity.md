@@ -1,6 +1,6 @@
-# connectivity.json
+# Check points
 
-<details><summary>connectivity.json </summary><div>
+<details><summary>connectivity.json (click)</summary><div>
 
 ```
 {
@@ -47,14 +47,35 @@
 ```
 </div></details>
 
-Check these points:
 
-* Module information
+### 1. Module information
+  
+  * module document {}
+  * serial number
+  * componentType -> "Module"
+
+  <details><summary>module document in connectivity.json (click)</summary><div>
 
   ```
-      "module": {
-          "serialNumber": "'module-serial-number'",
-          "componentType": "Module"
-      }
+  "module": {
+      "serialNumber": "'module-serial-number'",
+      "componentType": "Module"
+  }
   ```
+  </div></details>
 
+### 2. Chip information
+
+  <details><summary>chip document in connectivity.json (click)</summary><div>
+
+  ```
+  {
+      "serialNumber": "'module-serial-number'_chip1",
+      "componentType": "Front-end Chip",
+      "chipId": 1,
+      "config": "configs/rd53a/'module-serial-number'/'module-serial-number'_chip1.json",
+      "tx": 'tx_fix',
+      "rx": 'rx_start'
+  }
+  ```
+  </div></details>
