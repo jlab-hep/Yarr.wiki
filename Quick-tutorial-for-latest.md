@@ -76,7 +76,7 @@ Create User Config file: ${HOME}/.yarr/<account_name>_user.json
 </div></details>
 
 ### 2. Prepare DCS information
-Check detail in thie [page](https://github.com/jlab-hep/Yarr/wiki/DCS-information).
+[Check detail](https://github.com/jlab-hep/Yarr/wiki/DCS-information).
 
 ## 2) Create config files
 ### 1. Ready
