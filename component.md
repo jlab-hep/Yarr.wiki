@@ -48,6 +48,6 @@ e.g.) module component
 * `componentType` : the type of component (e.g. "Module", "Front-end Chip")
 * `chipId` : chip ID (only written in the document of the component "Front-end Chip")
 * `children` : the number of children which this component has (only written in the document of parent component)
-* `address` : MAC address of the machine where you run the scanConsole
+* `address` : MAC address of the machine where you register this component
 * `user_id` : document id of the user who registered this component
 * `dbVersion` : the version of Database
