@@ -17,7 +17,7 @@ e.g.)
 	"problems" : true,
 	"tx" : 0,
 	"rx" : 0,
-	"dbVersion" : 0.9,
+	"dbVersion" : 1.0,
 	"beforeCfg" : "5cb6db958b6de04a4a3217af",
 	"afterCfg" : "5cb6dba78b6de04a4a3217b0",
 	"attachments" : [
