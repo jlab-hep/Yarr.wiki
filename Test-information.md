@@ -26,5 +26,20 @@ Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
   The assembly stage of this module.
   Put the keyword from the list:
 
+  ${HOME}/.yarr/database.json)
   ```
+  {
+      "stage": [
+          "Bare Module",
+          "Wire Bonded",
+          "Potted",
+          "Final Electrical",
+          "Complete",
+          "Loaded",
+          "Parylene",
+          "Initial Electrical",
+          "Thermal Cycling",
+          "Flex + Bare Module Attachment"
+      ]
+  }
   ```
