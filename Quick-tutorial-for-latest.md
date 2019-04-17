@@ -6,6 +6,8 @@ This page describes how to upload data into database by scanConsole in YARR.
 
 ### 1. Login DB system
 Login DB system before the scan (You can do it once when you start the machine.)
+<details><summary>Login procedure</summary><div>
+
 ```
 $ cd Yarr/src
 
@@ -70,6 +72,7 @@ Database: Already exist, exit.
  
 Create User Config file: ${HOME}/.yarr/<account_name>_user.json 
 ```
+</div></details>
 
 ### 2. DCS information
 Check detail in thie [page](https://github.com/jlab-hep/Yarr/wiki/DCS-information).
@@ -80,7 +83,8 @@ Check detail in thie [page](https://github.com/jlab-hep/Yarr/wiki/DCS-informatio
 
      Change 'tx_fix', 'rx_start' in `Yarr/src/configs/createConfig.sh` as your YARR HW setup.
 
-     createConfig.sh )
+     <details><summary>createConfig.sh )</summary><div>
+
      ```
      #!/bin/bash
      
@@ -94,6 +98,8 @@ Check detail in thie [page](https://github.com/jlab-hep/Yarr/wiki/DCS-informatio
      > chip2: {tx=0, rx=1} <br>
      > chip3: {tx=0, rx=2} <br>
      > chip4: {tx=0, rx=3} <br>
+
+     </div></details>
 
 ### 2) Config creation
    * `Yarr/src/configs/createConfig.sh` can make config file set 
