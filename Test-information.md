@@ -22,11 +22,14 @@ Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
 }
 ```
 
-* assembly.stage
-  The assembly stage of this module.
-  Put the keyword from the list:
+## assembly
+* stage 
 
-  ${HOME}/.yarr/database.json)
+  The assembly stage of this module.
+  Put the keyword from the list: 
+
+  <details><summary>${HOME}/.yarr/database.json</summary><div>
+
   ```
   {
       "stage": [
@@ -43,3 +46,35 @@ Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
       ]
   }
   ```
+  </div></details>
+
+## environments
+* key
+
+  The key of the environment the user wants to upload the data while scanning into DB.
+  Put the keyword from the list:
+
+  <details><summary>${HOME}/.yarr/database.json</summary><div>
+
+  ```
+  {
+      "environment": [
+          "lv",
+          "hv",
+          "lv_current",
+          "hv_current",
+          "temperture"
+      ],
+  } 
+  ```
+  </div></details>
+
+* path or value
+
+  It is possible to upload the environmental data written in [the fixed format]() automatically by setting { "path": path/to/data }.
+  It is also possible to upload only the data immediately before the test start by setting { "value": ### }.
+  
+* description
+
+  The description including the unit.
+  If there are same key but different data, separate them with different description.
