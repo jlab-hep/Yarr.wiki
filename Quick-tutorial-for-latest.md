@@ -8,7 +8,10 @@ This page describes how to upload data into database by scanConsole in YARR.
 Login DB system before the scan (You can do it once when you start the machine.)
 ```
 $ cd Yarr/src
-# in the first time
+
+#######################
+## in the first time ##
+#######################
 $ source db_login.sh <account_name>     # set your account name
 User Config file is not exist: /home/kubota/.yarr/kubota_user.json
  
@@ -40,7 +43,9 @@ Database: Register user's information:
 
 Create User Config file: ${HOME}/.yarr/<account_name>_user.json 
 
-# after the second time
+###########################
+## after the second time ##
+###########################
 $ source db_login.sh <account_name>     # set your account name
 User Config file is exist: ${HOME}/.yarr/<account_name>_user.json
  
