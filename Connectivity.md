@@ -45,6 +45,7 @@
     ]
 }
 ```
+---
 </div></details>
 
 
@@ -62,6 +63,7 @@
       "componentType": "Module"
   }
   ```
+  ---
   </div></details>
 
 ### 2. Chip information
@@ -89,6 +91,7 @@
       ]
   }
   ```
+  ---
   </div></details>
 
   <details><summary>chip document in component collection of DB (click)</summary><div>
@@ -110,4 +113,5 @@
       "dbVersion" : 1
   }
   ```
+  ---
   </div></details>
