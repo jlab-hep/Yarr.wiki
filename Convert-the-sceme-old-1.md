@@ -2,38 +2,38 @@ Please convert the scheme if you use old ver of DB (old-sw-old-db/old-db) before
 
 # 0. Ready
 
+Modify conf.yml as your DB in web-app-db-viewer.
+
+<details><summary> conf.yml (click) </summary><div>
 
 ```
 # Configs for web viewer
 
 mongoDB:
     host: 127.0.0.1
-    port: 28000
+    port: 27017
     db: yarrdb
-    #db: yarrdb_test
-    #db: yarrdb_latest
-    userdb: userdbA
-    version: 1.0
+    userdb: userdb
+    version: 1.0               ### set version 1.0
 
     # For user authentication
     #username: user
     #password: pwd
 
 flask:
-    host: 192.168.1.43
-    #host: 127.0.0.1 
+    host: 127.0.0.1
     port: 5000
-# For summary.py
-summary:
-    serial: KEK-149        # serial number of module to add summary
-    #stage: encapsulation # stage to add summary
-    stage:
 
-python: 2
-timezone: 9 
+python: 2                      ### set as your setup
+timezone: 9                    ### set as your setup
 ```
 
+</div></details>
+
+
 # 1. replicate
+
+`copyDB.py` can replicate your DB (old) before converting.
 
 ```
 $ python copyDB.py --config ../../conf.yml
@@ -49,22 +49,23 @@ $ python copyDB.py --config ../../conf.yml
  1. restore:   yarrdb_copy ---> yarrdb      (overwritten)
  2. remove:    yarrdb_copy ---> drop
  3. exit
-
-# Enter function number >> 1
-
-# yarrdb_copy is found.
-
-# Do you make it back to the original DB: yarrdb_copy ---> yarrdb? (y/n) > y
-
-# Restoring ...
-        [Start]  2019-04-21T17:17:30
-        [Finish] 2019-04-21T17:23:42
-# Succeeded in Restoring.
-
+ 
+# Enter function number >> 0                                 ### answer it
+ 
+# Do you replicate DB: yarrdb ---> yarrdb_copy? (y/n) > y    ### answer it
+ 
+# Replicating database to "yarrdb_copy" for replica ... 
+	2019-04-21T20:48:39 [Start]
+	2019-04-21T20:48:42 [Finish]
+# Succeeded in replicating.
+ 
 # Exit ...
 ```
 
 # 2. convert
+
+`convertDB.py` can convert your DB (old).
+It is recommended to run `copyDB.py` before running `convertDB.py`.
 
 ```
 $ python convertDB.py --config ../../conf.yml
@@ -76,20 +77,31 @@ $ python convertDB.py --config ../../conf.yml
 # This is the stage of step2. Convert
 # It is recommended to run "copyDB.py" first.
 
-# Do you convert db scheme? (y/n) > y
+# Do you convert db scheme? (y/n) > y                 ### answer it
+
 # Convert database scheme: yarrdb
         2019-04-21T17:41:43 [Start]
         2019-04-21T17:41:43 Module: <serial number>
         2019-04-21T17:43:07 Done.
+        ...
+        ...
+        ...
         2019-04-21T18:10:16 [Finish]
         # Succeeded to convert.
 
-# The path to log file: ./log/logCh_0421_1741.txt
+# Start time: 2019-04-21T17:40:26
+# Finish time: 2019-04-21T18:10:26
+# Total time: 0:30:00.551827 [s]
+
+# The path to log file: ./log/logCh_XXXX_XXXX.txt
 
 # Exit ...
 ```
 
 # 3. confirm
+
+`confirmDB.py` can confirm the scheme of DB after converting.
+It must be run after running `convertDB.py`.
 
 ```
 $ python cofirmDB.py --config ../../conf.yml
@@ -107,24 +119,44 @@ $ python cofirmDB.py --config ../../conf.yml
 # This is the stage of step3. Confirm
 # It must be run after step2. Convert
 
-# Do you confirm new db? (y/n) > y
+# Do you confirm new db? (y/n) > y             ### answer it
 # Confirm the module data ...
 
+# The chip <chip serial number> has more than one parent module
+# Select one from the list.
+ 
+----- parent list -----
+ 0  : <module serial number 1> (children:  4  )
+ 1  : <module serial number 2> (children:  4  )
+ 2  : unknown ---> skip to select this module
+ 
+# Enter module number >> 0                     ### answer it
+ 
+###### Confirmation before the convert ###### 
+--------------------------------------------- 
+ 0  : <module serial number 1> (children:  4  ) ---> select
+ 1  : <module serial number 2> (children:  4  ) ---> delete
+ 
+# Do you continue to convert for changing DB scheme? (y/n) > y
+ 
+# Start the convert...
+# Done.
+ 
 # Finish
 
 # Confirm the stage name ...
 
 #########################################
-###        encapsulation(HV0)         ###
+###    <unregistered stage name>      ###
 #########################################
    Module    :    from    -     to
 -----------------------------------------
-     QU-10    : 2019.02.26 - 2019.02.26
+   <serial>  : 2019.02.26 - 2019.02.26       ### module serial number and registered period on the stage
 -----------------------------------------
 
-# This stage name is not written in /home/kubota/.yarr/database.json
+# This stage name is not written in ${HOME}/.yarr/database.json
 # Then, it must be changed to the name in following list.
-# Select the stage from the list after checking data (ref ./log/logCo_0421_1839.txt)
+# Select the stage from the list after checking data (ref ./log/logCo_XXXX_XXXX.txt)
 
 ----- stage list ----- 
  0   : Bare Module
@@ -139,21 +171,14 @@ $ python cofirmDB.py --config ../../conf.yml
  9   : Flex + Bare Module Attachment
  10  : unknown ---> skip to convert this stage name
 
-# Enter stage number >> 2
+# Enter stage number >> 2                       ### answer it
 ###### Confirmation before the convert ######
 ---------------------------------------------
  before the convert  --->  after the convert
- encapsulation(HV0)  --->        Potted
-     __stage__       --->     Wire Bonded
-    encapslation     --->        Potted
-   encapsulation     --->        Potted
-       (HV0)         --->     Wire Bonded
-     __STAGE__       --->     Wire Bonded
-      wirebond       --->     Wire Bonded
-   wirebond(HV0)     --->     Wire Bonded
+<unregistered stage> --->        Potted
 ---------------------------------------------
 
-# Do you continue to convert their names for changing DB scheme? (y/n) > y
+# Do you continue to convert their names for changing DB scheme? (y/n) > y  ### answer it
 
 # Start the convert... 
 # Complete the convert of the stage name.
@@ -162,12 +187,12 @@ $ python cofirmDB.py --config ../../conf.yml
 # Confirm the environmental key ...
 
 #############################################################
-###  module_temperature  :   Temperature on Al side [C]   ###
+###  <unregistered key>  :     registered description     ###
 #############################################################
 
-# This key is not written in /home/kubota/.yarr/database.json
+# This key is not written in ${HOME}/.yarr/database.json
 # Then, it must be changed to the name in following list.
-# Select the environmental key from the list after checking data (ref ./log/logCo_0421_1839.txt)
+# Select the environmental key from the list after checking data (ref ./log/logCo_XXXX_XXXX.txt)
 
 ----- key list -----   
  0   : lv
@@ -177,15 +202,15 @@ $ python cofirmDB.py --config ../../conf.yml
  4   : temperature
  5   : unknown ---> skip to convert this stage name
 
-# Enter key number >> 4
+# Enter key number >> 4           ### answer it
 
 ###### Confirmation before the convert ######
 ---------------------------------------------
  before the convert  --->  after the convert
- module_temperature  --->     temperature
+ <unregistered key>  --->     temperature
 ---------------------------------------------
 
-# Do you continue to convert their key names for changing DB scheme? (y/n) > y
+# Do you continue to convert their key names for changing DB scheme? (y/n) > y   ### answer it
 
 # Start the convert... 
 
@@ -216,7 +241,7 @@ $ python cofirmDB.py --config ../../conf.yml
 # Finish time: 2019-04-21T18:41:29
 # Total time: 0:02:03.551827 [s]
 
-# The path to log file: ./log/logCo_0421_1839.txt
+# The path to log file: ./log/logCo_XXXX_XXXX.txt
 
 # Exit ...
 ```
