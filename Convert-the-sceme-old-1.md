@@ -1,5 +1,10 @@
 Please convert the scheme if you use old ver of DB (old-sw-old-db/old-db) before using DB SW (v1.0).
 
+# Conversion flow
+  ### 1. Replicate : python copyDB.py    : yarrdb      ---> yarrdb_copy
+  ### 2. Convert   : python convertDB.py : yarrdb(old) ---> yarrdb(new)
+  ### 3. Confirm   : python confirmDB.py : yarrdb(new) ---> yarrdb(confirmed)
+
 # 0. Ready
 
 Modify conf.yml as your DB in web-app-db-viewer.
@@ -31,13 +36,23 @@ timezone: 9                    ### set as your setup
 </div></details>
 
 
-# 1. replicate
+# 1. replicate : copyDB.py
 
-`copyDB.py` can replicate your DB (old) before converting.
+`copyDB.py` can replicate your DB (old) before conversion.
+
+It might take about 5 min for DB with the size 3.5 GB.
+
+* selectable function list
+  * replicate: yarrdb      ---> yarrdb_copy (overwritten)
+  * restore:   yarrdb_copy ---> yarrdb      (overwritten)
+  * remove:    yarrdb_copy ---> drop
+  * exit 
+
+<details><summary> process flow (click) </summary><div>
 
 ```
 $ python copyDB.py --config ../../conf.yml
-# Converting flow
+# Conversion flow
         1. Replicate : python copyDB.py    : yarrdb      ---> yarrdb_copy
         2. Convert   : python convertDB.py : yarrdb(old) ---> yarrdb(new)
         3. Confirm   : python confirmDB.py : yarrdb(new) ---> yarrdb(confirmed)
@@ -62,14 +77,21 @@ $ python copyDB.py --config ../../conf.yml
 # Exit ...
 ```
 
-# 2. convert
+</div></details>
+
+# 2. convert : convertDB.py
 
 `convertDB.py` can convert your DB (old).
+
 It is recommended to run `copyDB.py` before running `convertDB.py`.
+
+It might take about 30 min for DB with the size 3.5 GB.
+
+<details><summary> process flow (click) </summary><div>
 
 ```
 $ python convertDB.py --config ../../conf.yml
-# Converting flow
+# Conversion flow
         1. Replicate : python copyDB.py    : yarrdb      ---> yarrdb_copy
         2. Convert   : python convertDB.py : yarrdb(old) ---> yarrdb(new)
         3. Confirm   : python confirmDB.py : yarrdb(new) ---> yarrdb(confirmed)
@@ -77,7 +99,7 @@ $ python convertDB.py --config ../../conf.yml
 # This is the stage of step2. Convert
 # It is recommended to run "copyDB.py" first.
 
-# Do you convert db scheme? (y/n) > y                 ### answer it
+# Do you convert db scheme? (y/n) > y                 ### answer it (The conversion will be done automatically after answering.)
 
 # Convert database scheme: yarrdb
         2019-04-21T17:41:43 [Start]
@@ -87,7 +109,7 @@ $ python convertDB.py --config ../../conf.yml
         ...
         ...
         2019-04-21T18:10:16 [Finish]
-        # Succeeded to convert.
+        # Succeeded in conversion.
 
 # Start time: 2019-04-21T17:40:26
 # Finish time: 2019-04-21T18:10:26
@@ -98,23 +120,46 @@ $ python convertDB.py --config ../../conf.yml
 # Exit ...
 ```
 
+</div></details>
+
 # 3. confirm
 
-`confirmDB.py` can confirm the scheme of DB after converting.
+`confirmDB.py` can confirm the scheme of DB after conversion.
+
 It must be run after running `convertDB.py`.
+
+* Confirmation list
+  * module data             ### need to answer
+    Check whether there is a chip data registered as a child of multiple modules.
+  * stage name              ### need to answer
+    Check whether the stage name not listed is registered.
+  * environment key         ### need to answer
+    Check whether the environmental key not listed is registered.
+  * file data               ### automatically done
+    Check whether there are broken data (png/pdf/dat/json) registered and delete them.
+  * chip data               ### automatically done
+    Check whether there is a chip data registered without parent module and delete them.
+  * check all data          ### automatically done
+    Check whether all data has been converted and try the basic functions with data.
+
+If the conversion is successful: `# Confirmed no problems with the conversion of DB scheme.`
+
+If the conversion is failure: `# Confirmed some problems with the conversion of DB scheme.`
+
+<details><summary> process flow (click) </summary><div>
 
 ```
 $ python cofirmDB.py --config ../../conf.yml
-# Converting flow
+# Conversion flow
         1. Replicate : python copyDB.py    : yarrdb      ---> yarrdb_copy
         2. Convert   : python convertDB.py : yarrdb(old) ---> yarrdb(new)
         3. Confirm   : python confirmDB.py : yarrdb(new) ---> yarrdb(confirmed)
-                1. module data
-                2. stage name
-                3. environment key
-                4. file data
-                5. chip data
-                6. check all data
+                1. module data             ### need to answer
+                2. stage name              ### need to answer
+                3. environment key         ### need to answer
+                4. file data               ### automatically done
+                5. chip data               ### automatically done
+                6. check all data          ### automatically done
 
 # This is the stage of step3. Confirm
 # It must be run after step2. Convert
@@ -245,3 +290,5 @@ $ python cofirmDB.py --config ../../conf.yml
 
 # Exit ...
 ```
+
+</div></details>
