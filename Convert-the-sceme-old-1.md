@@ -122,7 +122,7 @@ $ python convertDB.py --config ../../conf.yml
 
 </div></details>
 
-# 3. confirm
+# 3. confirm : confirmDB.py
 
 `confirmDB.py` can confirm the scheme of DB after conversion.
 
