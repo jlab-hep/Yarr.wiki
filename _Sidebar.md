@@ -25,3 +25,5 @@
 --------
 
 * [Page for old-DB-SW](https://github.com/jlab-hep/Yarr/wiki/Page-for-oldDB)
+  * [Convert the scheme of DB: old-sw-old-db-v/old-db-v ---> db-v1.0]()
+  * [Convert the scheme of DB: db-v0.8 ---> db-v1.0]()
