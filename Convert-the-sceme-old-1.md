@@ -129,22 +129,29 @@ $ python convertDB.py --config ../../conf.yml
 It must be run after running `convertDB.py`.
 
 * Confirmation list
-  * module data             ### need to answer
+  * module data             
+    **Need to answer** <br>
     Check whether there is a chip data registered as a child of multiple modules.
-  * stage name              ### need to answer
+
+  * stage name             
+    **Need to answer** <br>
     Check whether the stage name not listed is registered.
-  * environment key         ### need to answer
+
+  * environment key         
+    **Need to answer** <br>
     Check whether the environmental key not listed is registered.
-  * file data               ### automatically done
+
+  * file data               
+    **Automatically done** <br>
     Check whether there are broken data (png/pdf/dat/json) registered and delete them.
-  * chip data               ### automatically done
+
+  * chip data              
+    **Automatically done** <br>
     Check whether there is a chip data registered without parent module and delete them.
-  * check all data          ### automatically done
+
+  * check all data         
+    **Automatically done** <br>
     Check whether all data has been converted and try the basic functions with data.
-
-If the conversion is successful: `# Confirmed no problems with the conversion of DB scheme.`
-
-If the conversion is failure: `# Confirmed some problems with the conversion of DB scheme.`
 
 <details><summary> process flow (click) </summary><div>
 
@@ -290,5 +297,12 @@ $ python cofirmDB.py --config ../../conf.yml
 
 # Exit ...
 ```
+
+> If the conversion is successful <br>
+>   `# Confirmed no problems with the conversion of DB scheme.` <br>
+> <br>
+> If the conversion is failure <br>
+>   `# Confirmed some problems with the conversion of DB scheme.` <br>
+>   Check log file for errors.
 
 </div></details>
