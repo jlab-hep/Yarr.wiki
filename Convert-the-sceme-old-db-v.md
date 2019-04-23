@@ -17,6 +17,11 @@ ___Backup mongoDB database before the process of conversion___
   ### 2. Convert   : python convertDB.py : yarrdb(old) ---> yarrdb(new)
   ### 3. Confirm   : python confirmDB.py : yarrdb(new) ---> yarrdb(confirmed)
 
+  ```
+   $ git clone https://github.com/jlab-hep/localDB-tools.git
+   $ cd localDB-tools/scripts/writeDB
+  ```
+
 # 0. Ready
 
 Modify conf.yml as your DB in web-app-db-viewer.
@@ -62,7 +67,7 @@ It might take about 5 min for DB with the size 3.5 GB.
   * restore:   yarrdb_copy ---> yarrdb      (overwritten) <br>
     __If you have some problems in conversion, you can restore the DB from the replica and start over.__
   * remove:    yarrdb_copy ---> drop <br>
-    __You can drop DB after conversion succeeded.__
+    __You can drop the replica after conversion succeeded.__
   * exit 
 
 <details><summary> process flow (click) </summary><div>
