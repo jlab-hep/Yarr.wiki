@@ -1,13 +1,16 @@
 Please convert the scheme if you use old ver of DB (old-sw-old-db/old-db) before using DB SW (v1.0).
 
 ___Backup mongoDB database before the process of conversion___
+
+<details><summary> how to get the backup of DB (click) </summary><div>
+
 ```
  $ sudo systemctl stop mongod.service
  $ date=`date +"%y%m%d"`
  $ sudo tar zcvf mongo-${date}.tar.gz /var/lib/mongo
  $ sudo systemctl restart mongod.service
 ```
-
+</div></details>
 
 # Conversion flow
   ### 1. Replicate : python copyDB.py    : yarrdb      ---> yarrdb_copy
@@ -20,7 +23,7 @@ Modify conf.yml as your DB in web-app-db-viewer.
 
 ___Set the version of DB in conf.yml to 1.0___
 
-<details><summary> conf.yml (click) </summary><div>
+<details><summary> conf.yml (click) </summary><div> 
 
 ```
 # Configs for web viewer
@@ -53,10 +56,13 @@ timezone: 9                    ### set as your setup
 
 It might take about 5 min for DB with the size 3.5 GB.
 
-* selectable function list
-  * replicate: yarrdb      ---> yarrdb_copy (overwritten)
-  * restore:   yarrdb_copy ---> yarrdb      (overwritten)
-  * remove:    yarrdb_copy ---> drop
+* function list in copyDB.py
+  * replicate: yarrdb      ---> yarrdb_copy (overwritten) <br>
+    __Replicate your DB before conversion__
+  * restore:   yarrdb_copy ---> yarrdb      (overwritten) <br>
+    __If you have some problems in conversion, you can restore the DB from the replica and start over.__
+  * remove:    yarrdb_copy ---> drop <br>
+    __You can drop DB after conversion succeeded.__
   * exit 
 
 <details><summary> process flow (click) </summary><div>
