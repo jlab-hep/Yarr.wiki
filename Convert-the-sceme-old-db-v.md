@@ -1,5 +1,14 @@
 Please convert the scheme if you use old ver of DB (old-sw-old-db/old-db) before using DB SW (v1.0).
 
+___Backup mongoDB database before the process of conversion___
+```
+ $ sudo systemctl stop mongod.service
+ $ date=`date +"%y%m%d"`
+ $ sudo tar zcvf mongo-${date}.tar.gz /var/lib/mongo
+ $ sudo systemctl restart mongod.service
+```
+
+
 # Conversion flow
   ### 1. Replicate : python copyDB.py    : yarrdb      ---> yarrdb_copy
   ### 2. Convert   : python convertDB.py : yarrdb(old) ---> yarrdb(new)
@@ -8,6 +17,8 @@ Please convert the scheme if you use old ver of DB (old-sw-old-db/old-db) before
 # 0. Ready
 
 Modify conf.yml as your DB in web-app-db-viewer.
+
+___Set the version of DB in conf.yml to 1.0___
 
 <details><summary> conf.yml (click) </summary><div>
 
