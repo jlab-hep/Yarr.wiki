@@ -39,6 +39,7 @@ mongoDB:
     db: yarrdb
     userdb: userdb
     version: 1.0               ### set version 1.0
+    oldversion: 0.5            ### set version 0.5
 
     # For user authentication
     #username: user
@@ -173,6 +174,21 @@ $ python convertDB.py --config ../../conf.yml
 # This is the stage of step2. Convert
 # It is recommended to run "copyDB.py" first.
 
+# Conversion flow
+	1. Replicate : python copyDB.py    : yarrdb8      ---> yarrdb8_copy
+	2. Convert   : python convertDB.py : yarrdb8(old) ---> yarrdb8(new)
+	3. Confirm   : python confirmDB.py : yarrdb8(new) ---> yarrdb8(confirmed)
+ 
+# This is the stage of step2. Convert
+# It is recommended to run "copyDB.py" first.
+ 
+       Database information       
+----------------------------------
+ name: yarrdb
+ version (before conversion): 0.5
+ version (after conversion):  1.0
+----------------------------------
+ 
 # Do you convert db scheme? (y/n) > y                 ### answer it (The conversion will be done automatically after answering.)
 
 # Convert database scheme: yarrdb
@@ -250,6 +266,13 @@ $ python cofirmDB.py --config ../../conf.yml
 
 # This is the stage of step3. Confirm
 # It must be run after step2. Convert
+
+       Database information       
+----------------------------------
+ name: yarrdb8
+ version (before conversion): 0.5
+ version (after conversion):  1.0
+----------------------------------
 
 # Do you confirm new db? (y/n) > y   ### answer it
 # Confirm the module data ...
