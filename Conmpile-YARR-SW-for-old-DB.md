@@ -1,8 +1,8 @@
 # Version of DB on YARR SW
 There is 3 versions of DB on YARR SW by ASIC types.
-* "database_devel" branch for both of RD53A and FEI4B
-* "database" branch for RD53A
-* "old-yarr-db" branch for FEI4B
+* tag: "db-v0.8" for both of RD53A and FEI4B with sw (Yarr: d412eaf9)
+* tag: "old-db-v" for RD53A with old-sw (Yarr: 0f968b5f)
+* tag: "old-sw-old-db-v" for FEI4B with old-sw (Yarr: 7c4a0727)
 
 # Ready
 
