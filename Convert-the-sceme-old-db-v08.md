@@ -17,95 +17,98 @@ ___Be sure to back up DB before proceeding with the conversion process.___
   ### 2. Convert   : python convertDB.py : yarrdb(old) ---> yarrdb(new)
   ### 3. Confirm   : python confirmDB.py : yarrdb(new) ---> yarrdb(confirmed)
 
-  ```
-   $ git clone https://github.com/jlab-hep/localDB-tools.git
-   $ cd localDB-tools/scripts/writeDB
-  ```
-
 # 0. Ready
 
-Modify conf.yml as your DB in web-app-db-viewer.
+## 1. Clone
+   ```
+    $ git clone https://github.com/jlab-hep/localDB-tools.git
+    $ cd localDB-tools/scripts/writeDB
+   ```
 
-___Set the version of DB in conf.yml to 1.0.___
+## 2. conf.yml
 
-<details><summary> conf.yml (click) </summary><div> 
+   Modify conf.yml as your DB in web-app-db-viewer.
 
-```
-# Configs for web viewer
+   ___Set the old version of DB in conf.yml to 0.8___ <br>
+   ___Set the version of DB in conf.yml to 1.0___
+  
+   <details><summary> conf.yml (click) </summary><div> 
+   
+   ```
+   # Configs for web viewer
 
-mongoDB:
-    host: 127.0.0.1
-    port: 27017
-    db: yarrdb
-    userdb: userdb
-    version: 1.0               ### set version 1.0
-    oldversion: 0.8            ### set version 0.8
+   mongoDB:
+       host: 127.0.0.1
+       port: 27017
+       db: yarrdb
+       userdb: userdb
+       version: 1.0               ### set version 1.0
+       oldversion: 0.8            ### set version 0.8
 
-    # For user authentication
-    #username: user
-    #password: pwd
+       # For user authentication 
+       #username: user
+       #password: pwd
 
-flask:
-    host: 127.0.0.1
-    port: 5000
+   flask:
+       host: 127.0.0.1
+       port: 5000
 
-python: 2                      ### set as your setup
-timezone: 9                    ### set as your setup
-```
+   python: 2                      ### set as your setup
+   timezone: 9                    ### set as your setup
+   ```
 
-</div></details>
+   </div></details>
 
-Prepare config file of database if you don't have `${HOME}/.yarr/database.json`.
+## 3. database.json
+   Prepare config file of database if you don't have `${HOME}/.yarr/database.json`.
 
-```
- $ cd Yarr/src
- $ source dbLogin.sh <account>
- ...
- Create DB Config file: ${HOME}/.yarr/database.json
-```
+   ```
+    $ cd Yarr/src
+    $ source dbLogin.sh <account>
+    ...
+    Create DB Config file: ${HOME}/.yarr/database.json
+   ```
+   
+   <details><summary> database.json (click) </summary><div> 
 
-<details><summary> database.json (click) </summary><div> 
+   ```
+   {
+       "stage": [
+           "Bare Module",
+           "Wire Bonded",
+           "Potted",
+           "Final Electrical",
+           "Complete",
+           "Loaded",
+           "Parylene",
+           "Initial Electrical",
+           "Thermal Cycling",
+           "Flex + Bare Module Attachment"
+       ],
+       "environment": [
+           "lv",
+           "hv",
+           "lv_current",
+           "hv_current",
+           "temperature"
+       ],
+       "component": [
+           "Front-end Chip",
+           "Front-end Chips Wafer",
+           "Hybrid",
+           "Module",
+           "Sensor Tile",
+           "Sensor Wafer"
+       ]
+   }
+   ```
 
-```
-  1 {
-  2     "stage": [
-  3         "Bare Module",
-  4         "Wire Bonded",
-  5         "Potted",
-  6         "Final Electrical",
-  7         "Complete",
-  8         "Loaded",
-  9         "Parylene",
- 10         "Initial Electrical",
- 11         "Thermal Cycling",
- 12         "Flex + Bare Module Attachment"
- 13     ],
- 14     "environment": [
- 15         "lv",
- 16         "hv",
- 17         "lv_current",
- 18         "hv_current",
- 19         "temperature"
- 20     ],
- 21     "component": [
- 22         "Front-end Chip",
- 23         "Front-end Chips Wafer",
- 24         "Hybrid",
- 25         "Module",
- 26         "Sensor Tile",
- 27         "Sensor Wafer"
- 28     ]
- 29 }
-```
-
-</div></details>
+   </div></details>
 
 # 1. replicate : copyDB.py
 
-`copyDB.py` can replicate your DB (old) before conversion.
-
-Select the process you want to run from the list.
-
+`copyDB.py` can replicate your DB (old) before conversion. <br>
+Select the process you want to run from the list. <br>
 It might take about 5 min for DB with the size 3.5 GB.
 
 ___DO NOT kill the process with ctrl+C.___
@@ -216,7 +219,7 @@ $ python convertDB.py --config ../../conf.yml
 
 `confirmDB.py` can confirm the scheme of DB after conversion.
 
-It must be run after running `convertDB.py`.
+___It must be run after running `convertDB.py`.___
 
   * Confirmation list
     * component data             
