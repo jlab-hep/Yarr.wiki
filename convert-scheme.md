@@ -414,3 +414,43 @@ $ python cofirmDB.py --config ../../conf.yml
 >   Check log file for errors.
 
 </div></details>
+
+# 4. FAQ
+
+  ## retry the conversion
+
+  If there were some problems in the conversion, you can restore DB from replica one and retry the conversion. <br>
+  Select the function "1" in copyDB.py for restoring DB.
+
+  <details><summary> process flow (click) </summary><div>
+
+  ```
+  $ python copyDB.py --config ../../conf.yml
+  # Conversion flow
+          1. Replicate : python copyDB.py    : yarrdb      ---> yarrdb_copy
+          2. Convert   : python convertDB.py : yarrdb(old) ---> yarrdb(new)
+          3. Confirm   : python confirmDB.py : yarrdb(new) ---> yarrdb(confirmed)
+
+  # This is the stage of step1. Replicate
+
+  --- function list ---  
+   0. replicate: yarrdb      ---> yarrdb_copy (overwritten)
+   1. restore:   yarrdb_copy ---> yarrdb      (overwritten)
+   2. remove:    yarrdb_copy ---> drop
+   3. exit
+ 
+  # Enter function number >> 1                                 ### answer it
+
+  # yarrdb_copy is found. 
+
+  # Do you make it back to the original DB: yarrdb_copy ---> yarrdb? (y/n) > y    ### answer it
+ 
+  # Restoring ... 
+          2019-04-21T20:48:39 [Start]
+          2019-04-21T20:48:42 [Finish]
+  # Succeeded in Restoring.
+ 
+  # Exit ...
+  ```
+
+  </div></details>
