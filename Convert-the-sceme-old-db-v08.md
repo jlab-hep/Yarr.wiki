@@ -110,14 +110,14 @@ It might take about 5 min for DB with the size 3.5 GB.
 
 ___DO NOT kill the process with ctrl+C.___
 
-* function list in copyDB.py
-  * replicate: yarrdb      ---> yarrdb_copy (overwritten) <br>
-    ... __Replicate your DB before conversion__
-  * restore:   yarrdb_copy ---> yarrdb      (overwritten) <br>
-    ... __If you have some problems in conversion, you can restore the DB from the replica and start over.__
-  * remove:    yarrdb_copy ---> drop <br>
-    ... __You can drop the replica after conversion succeeded.__
-  * exit 
+  * function list in copyDB.py
+    * replicate: yarrdb      ---> yarrdb_copy (overwritten) <br>
+      ... __Replicate your DB before conversion__
+    * restore:   yarrdb_copy ---> yarrdb      (overwritten) <br>
+      ... __If you have some problems in conversion, you can restore the DB from the replica and start over.__
+    * remove:    yarrdb_copy ---> drop <br>
+      ... __You can drop the replica after conversion succeeded.__
+    * exit 
 
 <details><summary> process flow (click) </summary><div>
 
@@ -218,36 +218,36 @@ $ python convertDB.py --config ../../conf.yml
 
 It must be run after running `convertDB.py`.
 
-* Confirmation list
-  * component data             
-    **Need your confirmation** <br>
-    It checks whether there is a chip data registered as a child of multiple modules in this stage. <br>
-    You select a module from the list to be registered as a parent. <br>
-    Also it checks whether there is a module data with no children.
+  * Confirmation list
+    * component data             
+      **Need your confirmation** <br>
+      It checks whether there is a chip data registered as a child of multiple modules in this stage. <br>
+      You select a module from the list to be registered as a parent. <br>
+      Also it checks whether there is a module data with no children.
 
-  * stage name             
-    **Need your confirmation** <br>
-    It checks whether the stage name not listed is registered in this stage. <br>
-    You select a stage name from the list to be registered. <br>
-    The stage name registered before will be recorded as a comment of test data.
+    * stage name             
+      **Need your confirmation** <br>
+      It checks whether the stage name not listed is registered in this stage. <br>
+      You select a stage name from the list to be registered. <br>
+      The stage name registered before will be recorded as a comment of test data.
 
-  * environment key         
-    **Need your confirmation** <br>
-    It checks whether the environmental key not listed is registered in this stage. <br>
-    You select a environmental key from the list to be registered. <br>
-    The environmental key registered before will be recorded as a comment of test data.
+    * environment key         
+      **Need your confirmation** <br>
+      It checks whether the environmental key not listed is registered in this stage. <br>
+      You select a environmental key from the list to be registered. <br>
+      The environmental key registered before will be recorded as a comment of test data.
 
-  * test data               
-    **Automatically done** <br>
-    It checks whether there is any test data for which no relational component has been registered, and delete them in this stage.
+    * test data               
+      **Automatically done** <br>
+      It checks whether there is any test data for which no relational component has been registered, and delete them in this stage.
 
-  * file data               
-    **Automatically done** <br>
-    It checks whether there is any broken data (png/pdf/dat/json) registered and delete them in this stage.
+    * file data               
+      **Automatically done** <br>
+      It checks whether there is any broken data (png/pdf/dat/json) registered and delete them in this stage.
 
-  * check all data         
-    **Automatically done** <br>
-    Check whether all data has been converted and try the basic functions with data.
+    * check all data         
+      **Automatically done** <br>
+      Check whether all data has been converted and try the basic functions with data.
 
 <details><summary> process flow (click) </summary><div>
 
