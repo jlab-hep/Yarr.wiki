@@ -16,25 +16,19 @@ $ cd Yarr
 * For latest version of DB SW + YARR
 
   ```
-  $ git checkout database-latest
-  ```
-
-* For latest version of YARR
-
-  ```
-  $ git checkout database_devel
+  $ git checkout -b tag-db-08 db-v0.8
   ```
 
 * For RD53A
 
   ```
-  $ git checkout database
+  $ git checkout -b tag-old-db refs/tags/old-db-v
   ```
 
 * For FEI4B
 
   ```
-  $ git checkout old-yarr-db
+  $ git checkout -b tag-old-sw-old-db refs/tags/old-sw-old-db-v
   ```
 
 ## 3) Load mongocxx and boost libraries
