@@ -42,8 +42,8 @@ ___Be sure to back up DB before proceeding with the conversion process.___
        port: 27017
        db: yarrdb
        userdb: userdb
-       version: 1.0               ### set version 1.0
        oldversion: 0.5            ### set version 0.5
+       version: 1.0               ### set version 1.0
 
        # For user authentication 
        #username: user
