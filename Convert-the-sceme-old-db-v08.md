@@ -1,15 +1,34 @@
-Please convert the scheme if you use old ver of DB (old-sw-old-db/old-db) before using DB SW (v1.0).
+Please convert the scheme if you use old version of DB (db-v0.8) before using DB SW (v1.0).
+
+___Be sure to back up DB before proceeding with the conversion process.___
+
+<details><summary> how to get the backup of DB (click) </summary><div>
+
+```
+ $ sudo systemctl stop mongod.service
+ $ date=`date +"%y%m%d"`
+ $ sudo tar zcvf mongo-${date}.tar.gz /var/lib/mongo
+ $ sudo systemctl restart mongod.service
+```
+</div></details>
 
 # Conversion flow
   ### 1. Replicate : python copyDB.py    : yarrdb      ---> yarrdb_copy
   ### 2. Convert   : python convertDB.py : yarrdb(old) ---> yarrdb(new)
   ### 3. Confirm   : python confirmDB.py : yarrdb(new) ---> yarrdb(confirmed)
 
+  ```
+   $ git clone https://github.com/jlab-hep/localDB-tools.git
+   $ cd localDB-tools/scripts/writeDB
+  ```
+
 # 0. Ready
 
 Modify conf.yml as your DB in web-app-db-viewer.
 
-<details><summary> conf.yml (click) </summary><div>
+___Set the version of DB in conf.yml to 1.0.___
+
+<details><summary> conf.yml (click) </summary><div> 
 
 ```
 # Configs for web viewer
@@ -20,6 +39,7 @@ mongoDB:
     db: yarrdb
     userdb: userdb
     version: 1.0               ### set version 1.0
+    oldversion: 0.8            ### set version 0.8
 
     # For user authentication
     #username: user
@@ -35,17 +55,68 @@ timezone: 9                    ### set as your setup
 
 </div></details>
 
+Prepare config file of database if you don't have `${HOME}/.yarr/database.json`.
+
+```
+ $ cd Yarr/src
+ $ source dbLogin.sh <account>
+ ...
+ Create DB Config file: ${HOME}/.yarr/database.json
+```
+
+<details><summary> database.json (click) </summary><div> 
+
+```
+  1 {
+  2     "stage": [
+  3         "Bare Module",
+  4         "Wire Bonded",
+  5         "Potted",
+  6         "Final Electrical",
+  7         "Complete",
+  8         "Loaded",
+  9         "Parylene",
+ 10         "Initial Electrical",
+ 11         "Thermal Cycling",
+ 12         "Flex + Bare Module Attachment"
+ 13     ],
+ 14     "environment": [
+ 15         "lv",
+ 16         "hv",
+ 17         "lv_current",
+ 18         "hv_current",
+ 19         "temperature"
+ 20     ],
+ 21     "component": [
+ 22         "Front-end Chip",
+ 23         "Front-end Chips Wafer",
+ 24         "Hybrid",
+ 25         "Module",
+ 26         "Sensor Tile",
+ 27         "Sensor Wafer"
+ 28     ]
+ 29 }
+```
+
+</div></details>
 
 # 1. replicate : copyDB.py
 
 `copyDB.py` can replicate your DB (old) before conversion.
 
+Select the process you want to run from the list.
+
 It might take about 5 min for DB with the size 3.5 GB.
 
-* selectable function list
-  * replicate: yarrdb      ---> yarrdb_copy (overwritten)
-  * restore:   yarrdb_copy ---> yarrdb      (overwritten)
-  * remove:    yarrdb_copy ---> drop
+___DO NOT kill the process with ctrl+C.___
+
+* function list in copyDB.py
+  * replicate: yarrdb      ---> yarrdb_copy (overwritten) <br>
+    ... __Replicate your DB before conversion__
+  * restore:   yarrdb_copy ---> yarrdb      (overwritten) <br>
+    ... __If you have some problems in conversion, you can restore the DB from the replica and start over.__
+  * remove:    yarrdb_copy ---> drop <br>
+    ... __You can drop the replica after conversion succeeded.__
   * exit 
 
 <details><summary> process flow (click) </summary><div>
@@ -85,7 +156,11 @@ $ python copyDB.py --config ../../conf.yml
 
 It is recommended to run `copyDB.py` before running `convertDB.py`.
 
+The conversion is done automatically after answering the first confirmation.
+
 It might take about 30 min for DB with the size 3.5 GB.
+
+___DO NOT kill the process with ctrl+C.___
 
 <details><summary> process flow (click) </summary><div>
 
@@ -99,6 +174,21 @@ $ python convertDB.py --config ../../conf.yml
 # This is the stage of step2. Convert
 # It is recommended to run "copyDB.py" first.
 
+# Conversion flow
+	1. Replicate : python copyDB.py    : yarrdb8      ---> yarrdb8_copy
+	2. Convert   : python convertDB.py : yarrdb8(old) ---> yarrdb8(new)
+	3. Confirm   : python confirmDB.py : yarrdb8(new) ---> yarrdb8(confirmed)
+ 
+# This is the stage of step2. Convert
+# It is recommended to run "copyDB.py" first.
+ 
+       Database information       
+----------------------------------
+ name: yarrdb
+ version (before conversion): 0.8
+ version (after conversion):  1.0
+----------------------------------
+ 
 # Do you convert db scheme? (y/n) > y                 ### answer it (The conversion will be done automatically after answering.)
 
 # Convert database scheme: yarrdb
@@ -106,7 +196,7 @@ $ python convertDB.py --config ../../conf.yml
         2019-04-21T17:41:43 Module: <serial number>
         2019-04-21T17:43:07 Done.
         ...
-        ...
+        ... (running automatically)
         ...
         2019-04-21T18:10:16 [Finish]
         # Succeeded in conversion.
@@ -115,7 +205,7 @@ $ python convertDB.py --config ../../conf.yml
 # Finish time: 2019-04-21T18:10:26
 # Total time: 0:30:00.551827 [s]
 
-# The path to log file: ./log/logCh_XXXX_XXXX.txt
+# The path to log file: ./log/logConvert_XXXX_XXXX.txt
 
 # Exit ...
 ```
@@ -129,25 +219,31 @@ $ python convertDB.py --config ../../conf.yml
 It must be run after running `convertDB.py`.
 
 * Confirmation list
-  * module data             
-    **Need to answer** <br>
-    Check whether there is a chip data registered as a child of multiple modules.
+  * component data             
+    **Need your confirmation** <br>
+    It checks whether there is a chip data registered as a child of multiple modules in this stage. <br>
+    You select a module from the list to be registered as a parent. <br>
+    Also it checks whether there is a module data with no children.
 
   * stage name             
-    **Need to answer** <br>
-    Check whether the stage name not listed is registered.
+    **Need your confirmation** <br>
+    It checks whether the stage name not listed is registered in this stage. <br>
+    You select a stage name from the list to be registered. <br>
+    The stage name registered before will be recorded as a comment of test data.
 
   * environment key         
-    **Need to answer** <br>
-    Check whether the environmental key not listed is registered.
+    **Need your confirmation** <br>
+    It checks whether the environmental key not listed is registered in this stage. <br>
+    You select a environmental key from the list to be registered. <br>
+    The environmental key registered before will be recorded as a comment of test data.
+
+  * test data               
+    **Automatically done** <br>
+    It checks whether there is any test data for which no relational component has been registered, and delete them in this stage.
 
   * file data               
     **Automatically done** <br>
-    Check whether there are broken data (png/pdf/dat/json) registered and delete them.
-
-  * chip data              
-    **Automatically done** <br>
-    Check whether there is a chip data registered without parent module and delete them.
+    It checks whether there is any broken data (png/pdf/dat/json) registered and delete them in this stage.
 
   * check all data         
     **Automatically done** <br>
@@ -161,17 +257,24 @@ $ python cofirmDB.py --config ../../conf.yml
         1. Replicate : python copyDB.py    : yarrdb      ---> yarrdb_copy
         2. Convert   : python convertDB.py : yarrdb(old) ---> yarrdb(new)
         3. Confirm   : python confirmDB.py : yarrdb(new) ---> yarrdb(confirmed)
-                1. module data             ### need to answer
-                2. stage name              ### need to answer
-                3. environment key         ### need to answer
-                4. file data               ### automatically done
-                5. chip data               ### automatically done
+                1. component data          ### need your confirmation
+                2. stage name              ### need your confirmation
+                3. environment key         ### need your confirmation
+                4. test data               ### automatically done
+                5. file data               ### automatically done
                 6. check all data          ### automatically done
 
 # This is the stage of step3. Confirm
 # It must be run after step2. Convert
 
-# Do you confirm new db? (y/n) > y             ### answer it
+       Database information       
+----------------------------------
+ name: yarrdb8
+ version (before conversion): 0.8
+ version (after conversion):  1.0
+----------------------------------
+
+# Do you confirm new db? (y/n) > y   ### answer it
 # Confirm the module data ...
 
 # The chip <chip serial number> has more than one parent module
@@ -182,14 +285,14 @@ $ python cofirmDB.py --config ../../conf.yml
  1  : <module serial number 2> (children:  4  )
  2  : unknown ---> skip to select this module
  
-# Enter module number >> 0                     ### answer it
+# Enter module number >> 0   ### answer it
  
 ###### Confirmation before the convert ###### 
 --------------------------------------------- 
  0  : <module serial number 1> (children:  4  ) ---> select
  1  : <module serial number 2> (children:  4  ) ---> delete
  
-# Do you continue to convert for changing DB scheme? (y/n) > y
+# Do you continue to convert for changing DB scheme? (y/n) > y   ### answer it
  
 # Start the convert...
 # Done.
@@ -207,8 +310,8 @@ $ python cofirmDB.py --config ../../conf.yml
 -----------------------------------------
 
 # This stage name is not written in ${HOME}/.yarr/database.json
-# Then, it must be changed to the name in following list.
-# Select the stage from the list after checking data (ref ./log/logCo_XXXX_XXXX.txt)
+# Then, it must be changed to the name in following list. (The stage name registered before is recorded as comment.)
+# Select the stage from the list after checking data (ref ./log/logConfirm_XXXX_XXXX.txt)
 
 ----- stage list ----- 
  0   : Bare Module
@@ -223,7 +326,7 @@ $ python cofirmDB.py --config ../../conf.yml
  9   : Flex + Bare Module Attachment
  10  : unknown ---> skip to convert this stage name
 
-# Enter stage number >> 2                       ### answer it
+# Enter stage number >> 2   ### answer it
 ###### Confirmation before the convert ######
 ---------------------------------------------
  before the convert  --->  after the convert
@@ -243,8 +346,8 @@ $ python cofirmDB.py --config ../../conf.yml
 #############################################################
 
 # This key is not written in ${HOME}/.yarr/database.json
-# Then, it must be changed to the name in following list.
-# Select the environmental key from the list after checking data (ref ./log/logCo_XXXX_XXXX.txt)
+# Then, it must be changed to the name in following list. (The key name registered before is recorded as comment.)
+# Select the environmental key from the list after checking data (ref ./log/logConfirm_XXXX_XXXX.txt)
 
 ----- key list -----   
  0   : lv
@@ -254,7 +357,7 @@ $ python cofirmDB.py --config ../../conf.yml
  4   : temperature
  5   : unknown ---> skip to convert this stage name
 
-# Enter key number >> 4           ### answer it
+# Enter key number >> 4   ### answer it
 
 ###### Confirmation before the convert ######
 ---------------------------------------------
@@ -270,15 +373,15 @@ $ python cofirmDB.py --config ../../conf.yml
 
 # Finish
 
+# Checking test data ...
+
+# Finish
+
 # Checking broken data ...
 
 # Finish
 
 # Checking fs.files ...
-
-# Finish
-
-# Checking chip data ...
 
 # Finish
 
@@ -293,7 +396,7 @@ $ python cofirmDB.py --config ../../conf.yml
 # Finish time: 2019-04-21T18:41:29
 # Total time: 0:02:03.551827 [s]
 
-# The path to log file: ./log/logCo_XXXX_XXXX.txt
+# The path to log file: ./log/logConfirm_XXXX_XXXX.txt
 
 # Exit ...
 ```
