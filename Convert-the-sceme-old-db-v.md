@@ -54,6 +54,50 @@ timezone: 9                    ### set as your setup
 
 </div></details>
 
+Prepare config file of database if you don't have `${HOME}/.yarr/database.json`.
+
+```
+ $ cd Yarr/src
+ $ source dbLogin.sh <account>
+ ...
+ Create DB Config file: ${HOME}/.yarr/database.json
+```
+
+<details><summary> database.json (click) </summary><div> 
+
+```
+  1 {
+  2     "stage": [
+  3         "Bare Module",
+  4         "Wire Bonded",
+  5         "Potted",
+  6         "Final Electrical",
+  7         "Complete",
+  8         "Loaded",
+  9         "Parylene",
+ 10         "Initial Electrical",
+ 11         "Thermal Cycling",
+ 12         "Flex + Bare Module Attachment"
+ 13     ],
+ 14     "environment": [
+ 15         "lv",
+ 16         "hv",
+ 17         "lv_current",
+ 18         "hv_current",
+ 19         "temperature"
+ 20     ],
+ 21     "component": [
+ 22         "Front-end Chip",
+ 23         "Front-end Chips Wafer",
+ 24         "Hybrid",
+ 25         "Module",
+ 26         "Sensor Tile",
+ 27         "Sensor Wafer"
+ 28     ]
+ 29 }
+```
+
+</div></details>
 
 # 1. replicate : copyDB.py
 
@@ -207,7 +251,7 @@ $ python cofirmDB.py --config ../../conf.yml
 # This is the stage of step3. Confirm
 # It must be run after step2. Convert
 
-# Do you confirm new db? (y/n) > y             ### answer it
+# Do you confirm new db? (y/n) > y   ### answer it
 # Confirm the module data ...
 
 # The chip <chip serial number> has more than one parent module
@@ -218,14 +262,14 @@ $ python cofirmDB.py --config ../../conf.yml
  1  : <module serial number 2> (children:  4  )
  2  : unknown ---> skip to select this module
  
-# Enter module number >> 0                     ### answer it
+# Enter module number >> 0   ### answer it
  
 ###### Confirmation before the convert ###### 
 --------------------------------------------- 
  0  : <module serial number 1> (children:  4  ) ---> select
  1  : <module serial number 2> (children:  4  ) ---> delete
  
-# Do you continue to convert for changing DB scheme? (y/n) > y
+# Do you continue to convert for changing DB scheme? (y/n) > y   ### answer it
  
 # Start the convert...
 # Done.
@@ -243,8 +287,8 @@ $ python cofirmDB.py --config ../../conf.yml
 -----------------------------------------
 
 # This stage name is not written in ${HOME}/.yarr/database.json
-# Then, it must be changed to the name in following list.
-# Select the stage from the list after checking data (ref ./log/logCo_XXXX_XXXX.txt)
+# Then, it must be changed to the name in following list. (The stage name registered before is recorded as comment.)
+# Select the stage from the list after checking data (ref ./log/logConfirm_XXXX_XXXX.txt)
 
 ----- stage list ----- 
  0   : Bare Module
@@ -259,7 +303,7 @@ $ python cofirmDB.py --config ../../conf.yml
  9   : Flex + Bare Module Attachment
  10  : unknown ---> skip to convert this stage name
 
-# Enter stage number >> 2                       ### answer it
+# Enter stage number >> 2   ### answer it
 ###### Confirmation before the convert ######
 ---------------------------------------------
  before the convert  --->  after the convert
@@ -279,8 +323,8 @@ $ python cofirmDB.py --config ../../conf.yml
 #############################################################
 
 # This key is not written in ${HOME}/.yarr/database.json
-# Then, it must be changed to the name in following list.
-# Select the environmental key from the list after checking data (ref ./log/logCo_XXXX_XXXX.txt)
+# Then, it must be changed to the name in following list. (The key name registered before is recorded as comment.)
+# Select the environmental key from the list after checking data (ref ./log/logConfirm_XXXX_XXXX.txt)
 
 ----- key list -----   
  0   : lv
@@ -290,7 +334,7 @@ $ python cofirmDB.py --config ../../conf.yml
  4   : temperature
  5   : unknown ---> skip to convert this stage name
 
-# Enter key number >> 4           ### answer it
+# Enter key number >> 4   ### answer it
 
 ###### Confirmation before the convert ######
 ---------------------------------------------
@@ -306,15 +350,15 @@ $ python cofirmDB.py --config ../../conf.yml
 
 # Finish
 
+# Checking test data ...
+
+# Finish
+
 # Checking broken data ...
 
 # Finish
 
 # Checking fs.files ...
-
-# Finish
-
-# Checking chip data ...
 
 # Finish
 
