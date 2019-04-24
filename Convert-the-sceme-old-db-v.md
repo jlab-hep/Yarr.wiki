@@ -63,15 +63,15 @@ Select the process you want to run from the list.
 
 It might take about 5 min for DB with the size 3.5 GB.
 
-___DO NOT abort the process with ctrl+C.___
+___DO NOT kill the process with ctrl+C.___
 
 * function list in copyDB.py
   * replicate: yarrdb      ---> yarrdb_copy (overwritten) <br>
-    __Replicate your DB before conversion__
+    ... __Replicate your DB before conversion__
   * restore:   yarrdb_copy ---> yarrdb      (overwritten) <br>
-    __If you have some problems in conversion, you can restore the DB from the replica and start over.__
+    ... __If you have some problems in conversion, you can restore the DB from the replica and start over.__
   * remove:    yarrdb_copy ---> drop <br>
-    __You can drop the replica after conversion succeeded.__
+    ... __You can drop the replica after conversion succeeded.__
   * exit 
 
 <details><summary> process flow (click) </summary><div>
@@ -111,7 +111,11 @@ $ python copyDB.py --config ../../conf.yml
 
 It is recommended to run `copyDB.py` before running `convertDB.py`.
 
+The conversion is done automatically after answering the first confirmation.
+
 It might take about 30 min for DB with the size 3.5 GB.
+
+___DO NOT kill the process with ctrl+C.___
 
 <details><summary> process flow (click) </summary><div>
 
@@ -132,7 +136,7 @@ $ python convertDB.py --config ../../conf.yml
         2019-04-21T17:41:43 Module: <serial number>
         2019-04-21T17:43:07 Done.
         ...
-        ...
+        ... (running automatically)
         ...
         2019-04-21T18:10:16 [Finish]
         # Succeeded in conversion.
@@ -141,7 +145,7 @@ $ python convertDB.py --config ../../conf.yml
 # Finish time: 2019-04-21T18:10:26
 # Total time: 0:30:00.551827 [s]
 
-# The path to log file: ./log/logCh_XXXX_XXXX.txt
+# The path to log file: ./log/logConvert_XXXX_XXXX.txt
 
 # Exit ...
 ```
@@ -155,25 +159,31 @@ $ python convertDB.py --config ../../conf.yml
 It must be run after running `convertDB.py`.
 
 * Confirmation list
-  * module data             
-    **Need to answer** <br>
-    Check whether there is a chip data registered as a child of multiple modules.
+  * component data             
+    **Need your confirmation** <br>
+    It checks whether there is a chip data registered as a child of multiple modules in this stage. <br>
+    You select a module from the list to be registered as a parent. <br>
+    Also it checks whether there is a module data with no children.
 
   * stage name             
-    **Need to answer** <br>
-    Check whether the stage name not listed is registered.
+    **Need your confirmation** <br>
+    It checks whether the stage name not listed is registered in this stage. <br>
+    You select a stage name from the list to be registered. <br>
+    The stage name registered before will be recorded as a comment of test data.
 
   * environment key         
-    **Need to answer** <br>
-    Check whether the environmental key not listed is registered.
+    **Need your confirmation** <br>
+    It checks whether the environmental key not listed is registered in this stage. <br>
+    You select a environmental key from the list to be registered. <br>
+    The environmental key registered before will be recorded as a comment of test data.
+
+  * test data               
+    **Automatically done** <br>
+    It checks whether there is any test data for which no relational component has been registered, and delete them in this stage.
 
   * file data               
     **Automatically done** <br>
-    Check whether there are broken data (png/pdf/dat/json) registered and delete them.
-
-  * chip data              
-    **Automatically done** <br>
-    Check whether there is a chip data registered without parent module and delete them.
+    It checks whether there is any broken data (png/pdf/dat/json) registered and delete them in this stage.
 
   * check all data         
     **Automatically done** <br>
@@ -187,11 +197,11 @@ $ python cofirmDB.py --config ../../conf.yml
         1. Replicate : python copyDB.py    : yarrdb      ---> yarrdb_copy
         2. Convert   : python convertDB.py : yarrdb(old) ---> yarrdb(new)
         3. Confirm   : python confirmDB.py : yarrdb(new) ---> yarrdb(confirmed)
-                1. module data             ### need to answer
-                2. stage name              ### need to answer
-                3. environment key         ### need to answer
-                4. file data               ### automatically done
-                5. chip data               ### automatically done
+                1. component data          ### need your confirmation
+                2. stage name              ### need your confirmation
+                3. environment key         ### need your confirmation
+                4. test data               ### automatically done
+                5. file data               ### automatically done
                 6. check all data          ### automatically done
 
 # This is the stage of step3. Confirm
@@ -319,7 +329,7 @@ $ python cofirmDB.py --config ../../conf.yml
 # Finish time: 2019-04-21T18:41:29
 # Total time: 0:02:03.551827 [s]
 
-# The path to log file: ./log/logCo_XXXX_XXXX.txt
+# The path to log file: ./log/logConfirm_XXXX_XXXX.txt
 
 # Exit ...
 ```
