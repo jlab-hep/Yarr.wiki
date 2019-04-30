@@ -57,7 +57,7 @@ You can check data in database via web interface with [viewer application](https
 ## 2) Create configuration file
    ```
    $ cd localDB-tools/viewer
-   $ cp scripts/yaml/web-conf.yml conf.yml
+   $ cp ../scripts/yaml/web-conf.yml conf.yml
    ```
 
 # Usage
