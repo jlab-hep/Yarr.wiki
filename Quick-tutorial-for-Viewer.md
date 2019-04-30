@@ -2,7 +2,7 @@ This page describes how to check data in database via web interface.
 
 ## 0) Configuration file
 
-1) Change `web-app-db-yarr/conf.yml` as your setup. 
+1) Change `localDB-tools/viewer/conf.yml` as your setup. 
 
    It looks like below :
    ```
@@ -11,19 +11,15 @@ This page describes how to check data in database via web interface.
      port: 27017     # port of mongodb
      db: yarrdb
      userdb: userdb
+     version: 1.0
  
    # For user authentication
-   #username: viewer
-   #password: viewerpass
+   #username: viewer     # not required
+   #password: viewerpass # not required
 
    flask:
      host: 127.0.0.1 # IP address where the viewer running
      port: 5000      # port of the viewer
- 
-   # For summary.py
-   summary:
-     serial: AA-11        # serial number of module to add summary
-     stage: encapsulation # stage to add summary
  
    python: 2         # version of python you use
    ```
@@ -31,7 +27,7 @@ This page describes how to check data in database via web interface.
 
 ## 1) Start a web server
 ```
-$ cd path/to/web-app-db-yarr 
+$ cd path/to/localDB-tools/viewer
 $ python app.py --config conf.yml
 
 * Serving Flask app "app" (lazy loading)
