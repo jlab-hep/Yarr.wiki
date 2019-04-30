@@ -13,7 +13,7 @@
   * [DCS information (in edit)](https://github.com/jlab-hep/Yarr/wiki/DCS-information)
   * [Register Component (in edit)](https://github.com/jlab-hep/Yarr/wiki/Register-Component)
 
-* [Quick tutorial for Viewer application]()
+* [Quick tutorial for Viewer application](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Viewer)
 
 * [Data schema](https://github.com/jlab-hep/Yarr/wiki/Data-schema)
   * [component](https://github.com/jlabhep/Yarr/wiki/component)
