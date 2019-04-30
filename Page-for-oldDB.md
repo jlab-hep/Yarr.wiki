@@ -15,7 +15,7 @@
   * [For FEI4B quad module](https://github.com/jlabhep/Yarr/wiki/fei4b-quad)
   * [For RD53A module](https://github.com/jlabhep/Yarr/wiki/rd53a)
 
-* [Quick tutorial for Viewer](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Viewer)
+* [Quick tutorial for Viewer](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Viewer-old)
 
 * [How it works?](https://github.com/jlabhep/Yarr/wiki/How-it-works)
 
