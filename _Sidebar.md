@@ -8,10 +8,12 @@
   * [Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW)
   * [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface)
 
-* [Quick tutorial for Latest Version](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
+* [Quick tutorial for LocalDB SW](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
   * [Config files](https://github.com/jlab-hep/Yarr/wiki/config-files)
   * [DCS information (in edit)](https://github.com/jlab-hep/Yarr/wiki/DCS-information)
   * [Register Component (in edit)](https://github.com/jlab-hep/Yarr/wiki/Register-Component)
+
+* [Quick tutorial for Viewer application]()
 
 * [Data schema](https://github.com/jlab-hep/Yarr/wiki/Data-schema)
   * [component](https://github.com/jlabhep/Yarr/wiki/component)
