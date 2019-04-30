@@ -1,4 +1,4 @@
-You can check data in database via web interface with [viewer application](https://gitlab.cern.ch/akubota/web-app-db-yarr) powered by Python and Flask with PyMongo python module.
+You can check data in database via web interface with [viewer application](https://github.com/jlab-hep/localDB-tools) powered by Python and Flask with PyMongo python module.
 > requirements
 >* centOS7
 >* local database is running
@@ -15,15 +15,15 @@ You can check data in database via web interface with [viewer application](https
 
 ## 1) Install pip and modules
 
-1) Download web-app-db-yarr
+1) Download localDB-tools
    ```
    $ cd /var/www
-   $ git clone https://gitlab.cern.ch/akubota/web-app-db-yarr.git
-   $ cd web-app-db-yarr
+   $ git clone https://github.com/jlab-hep/localDB-tools
+   $ cd localDB-tools/viewer
    $ git checkout devel
    $ cd ../
-   $ chown -R $USER web-app-db-yarr
-   $ chgrp -R $USER web-app-db-yarr
+   $ chown -R $USER localDB-tools
+   $ chgrp -R $USER localDB-tools
    ```
 
 2) Install pip
@@ -48,7 +48,7 @@ You can check data in database via web interface with [viewer application](https
 
 3) Install python modules
    ```
-   $ cd web-app-db-yarr/scripts/install
+   $ cd localDB-tools/scripts/install
    # change PIPPATH in 'make_pipinstall.sh' if you use python3
    $ ./make_pipinstall.sh    
    $ sudo python pipinstall.py
@@ -56,7 +56,7 @@ You can check data in database via web interface with [viewer application](https
 
 ## 2) Create configuration file
    ```
-   $ cd web-app-db-yarr
+   $ cd localDB-tools
    $ cp scripts/yaml/web-conf.yml conf.yml
    ```
 
@@ -72,7 +72,7 @@ The viewer can be accessed via apache.
 ## 1) Configure apache2
 
    ```
-   $ cd /var/www/web-app-db-yarr
+   $ cd /var/www/localDB-tools
    $ sudo cp scripts/apache/config.conf /etc/httpd/conf.d/web-app-db-yarr.conf
    ```
 
