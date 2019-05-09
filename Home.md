@@ -33,6 +33,6 @@
 
 |Role|Name|Institution|E-mail|
 |:--|:--|:--|:--|
-|Developer|[Hideyuki Oide]()|[Tokyo Tech](http://www-hep.phys.titech.ac.jp/jlab/index_e.html)|hideyuki.oide(a)cern.ch|
-|Developer|[Eunchong Kim](https://github.com/newini)|[Tokyo Tech](http://www-hep.phys.titech.ac.jp/jlab/index_e.html)|eunchong.kim(a)cern.ch|
-|Developer|[Alisa Kubota](https://github.com/arisakubota)|[Tokyo Tech](http://www-hep.phys.titech.ac.jp/jlab/index_e.html)|arisa.kubota(a)cern.ch|
+|Developer|[Hideyuki Oide]()|[Tokyo Institute of Technology](http://www-hep.phys.titech.ac.jp/jlab/index_e.html)|hideyuki.oide(a)cern.ch|
+|Developer|[Eunchong Kim](https://github.com/newini)|[Tokyo Institute of Technology](http://www-hep.phys.titech.ac.jp/jlab/index_e.html)|eunchong.kim(a)cern.ch|
+|Developer|[Alisa Kubota](https://github.com/arisakubota)|[Tokyo Institute of Technology](http://www-hep.phys.titech.ac.jp/jlab/index_e.html)|arisa.kubota(a)cern.ch|
