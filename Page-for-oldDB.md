@@ -23,7 +23,7 @@
   * [Control mongo DB server](https://github.com/jlabhep/Yarr/wiki/Start-a-open-server)
   * [Useful commands](https://github.com/jlabhep/Yarr/wiki/Useful-commands)
 
-* [Data schema](https://github.com/jlabhep/Yarr/wiki/Data-schema-for-old-db)
+* [Data schema]
   * [component](https://github.com/jlabhep/Yarr/wiki/component-for-old-db)
   * [childParentRelation](https://github.com/jlabhep/Yarr/wiki/childParentRelation-for-old-db)
   * [testRun](https://github.com/jlabhep/Yarr/wiki/testRun-for-old-db)
