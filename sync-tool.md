@@ -1,5 +1,5 @@
 # Getting start
-## Download
+### Download
 ```
 git clone https://github.com/jlab-hep/localDB-tools.git
 cd localDB-tools/sync-tool
