@@ -1,12 +1,12 @@
 # Getting start
-### Download
+## download
 ```
 git clone https://github.com/jlab-hep/localDB-tools.git
 cd localDB-tools/sync-tool
 source setup_sync_tool.sh
 ```
 
-## Configure servers
+## configure servers
 edit `my_configure.yml` to config your local mongoDB server and master mongoDB server.
 
 # Usage
