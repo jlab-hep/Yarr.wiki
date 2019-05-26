@@ -15,7 +15,8 @@
 
 * [Quick tutorial for Viewer application](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Viewer)
 
-* [Sync tool](https://github.com/jlab-hep/Yarr/wiki/sync-tool)
+* [LocalDB tools](https://github.com/jlab-hep/Yarr/wiki/LocalDB-tools)
+  * [Sync tool](https://github.com/jlab-hep/Yarr/wiki/sync-tool)
 
 * [Data schema](https://github.com/jlab-hep/Yarr/wiki/Data-schema)
   * [component](https://github.com/jlabhep/Yarr/wiki/component)
