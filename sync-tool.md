@@ -11,12 +11,13 @@ edit `my_configure.yml` to config your local mongoDB server and master mongoDB s
 
 # Usage
 ```
-./bin/localdbtool-sync.py --config my_configure.yml --sync-opt commit
+./bin/localdbtool-sync.py  --sync-opt commit --config my_configure.yml
 ```
 
 ## options
-* `--sync-opt`
+* `--sync-opt`: options for sync-tool
   * `commit`: commit all new/modified data which taken on the local.
   * `push`: upload committed data to the master server.
   * `fetch`: get commits from the master server.
   * `pull`: get committed data from the master server.
+* `--config`: path to configure file.
