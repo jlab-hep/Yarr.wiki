@@ -24,5 +24,5 @@ edit `my_configure.yml` to config your local mongoDB server and master mongoDB s
   * `push`: upload committed data to the master server.
   * `fetch`: get commits from the master server.
   * `pull`: get committed data from the master server.
-  * `auto`: will do `commit`, `push`, `fetch` and `pull` in order.
+  * `auto`: will do `commit`, `fetch`, `pull` and `push` in order.
 * `-f|--config`: path to configure file.
