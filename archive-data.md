@@ -1,1 +1,28 @@
-hoge
+# Getting start
+## download
+```
+git clone https://github.com/jlab-hep/localDB-tools.git
+cd localDB-tools/archive-tool
+source setup_archive_tool.sh
+```
+
+## configure servers
+edit `my_archive_configure.yml` to config your local mongoDB database directory and where to put archives.
+* `data_path: /var/lib/mongo`: where the local data is. Default is `/var/lib/mongo`.
+* `archive_path: /root/archive-mongo-data`: where the archives will be put. We recommend to use external HDD/SSD.
+* `n_archives: 2`: # of archives. It depends on size of your disk storage.
+
+## (ADVANCE) install to run archive-tool automatically
+`make install` with root privileges. Then edit the configure file `/etc/localdbtools/archive.yml`.
+
+
+# Usage
+```
+./bin/localdbtool-archive.sh -f my_archive_configure.yml
+```
+
+## options
+* `-f`: path to configure file.
+* `-d`: path to local data directory.
+* `-a`: path to archives will be put.
+* `-n`: # of archives to keep.
