@@ -23,7 +23,7 @@ The archive-tool `/usr/bin/localdbtool-archive.sh` will be run automatically as 
 ```
 
 ## options
-* `-f`: path to configure file.
-* `-d`: path to local data directory.
-* `-a`: path to archives will be put.
-* `-n`: # of archives to keep.
+* `-f|--config`: path to configure file.
+* `-d|--data-path`: path to local data directory.
+* `-a|--archive-path`: path to archives will be put.
+* `-n|--n-archives`: # of archives to keep.
