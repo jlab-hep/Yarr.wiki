@@ -8,6 +8,7 @@ source setup_sync_tool.sh
 
 ## configure servers
 edit `my_configure.yml` to config your local mongoDB server and master mongoDB server.
+
 * `local`: configures for local mongoDB server.
   * `host`: host ip of mongoDB. Default value is `localhost` or `127.0.0.1`.
   * `port`: host port of mongoDB. Default value is `27017`.
