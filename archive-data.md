@@ -14,6 +14,7 @@ edit `my_archive_configure.yml` to config your local mongoDB database directory 
 
 ## (ADVANCE) install to run archive-tool automatically
 `make install` with root privileges. Then edit the configure file `/etc/localdbtools/archive.yml`.
+The archive-tool `/usr/bin/localdbtool-archive.sh` will be run automatically as schedule task by `cron`. The `cron` configure is `/etc/cron.d/localdbtool-archive`. By default, the task will be executed every Sunday 3:00 am.
 
 
 # Usage
