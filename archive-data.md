@@ -8,8 +8,8 @@ source setup_archive_tool.sh
 
 ## configure servers
 edit `my_archive_configure.yml` to config your local mongoDB database directory and where to put archives.
-* `data_path: /var/lib/mongo`: where the local data is. Default is `/var/lib/mongo`.
-* `archive_path: /root/archive-mongo-data`: where the archives will be put. We recommend to use external HDD/SSD.
+* `data_path: /var/lib/mongo`: path where the local data is. Default path is `/var/lib/mongo`.
+* `archive_path: /root/archive-mongo-data`: path where the archives will be put. We recommend to use external HDD/SSD.
 * `n_archives: 2`: # of archives. It depends on size of your disk storage.
 
 ## (ADVANCE) install to run archive-tool automatically
