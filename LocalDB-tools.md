@@ -1,2 +1,3 @@
-* sync-tool
-* verify-tool (under construction!)
+* sync tool
+* verification tool (under construction!)
+* archive tool
