@@ -9,6 +9,7 @@ source setup_archive_tool.sh
 ## configure servers
 edit `my_archive_configure.yml` to config your local mongoDB database directory and where to put archives.
 ![archive_yml](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/archive_yml.png)
+
 * `data_path: /var/lib/mongo`: path where the local data is. Default path is `/var/lib/mongo`.
 * `archive_path: /root/archive-mongo-data`: path where the archives will be put. We recommend to use external HDD/SSD.
 * `n_archives: 2`: # of archives. It depends on size of your disk storage.
