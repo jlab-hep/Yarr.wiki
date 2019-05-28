@@ -1,7 +1,7 @@
 # Introduce
 The _sync-tool_ is to synchronize multiple localDB servers for ITk. Before using sync-tool, we need a stable, network-accessible _master server_ which handle whole ITK data.
 
-![Sync overall](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/sync-tool-overall.png)
+![Sync overall](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/sync_overall.png)
 
 # Getting start
 ## download
@@ -26,6 +26,7 @@ edit `my_configure.yml` to config your local mongoDB server and master mongoDB s
 ## (ADVANCE) install to run sync-tool automatically
 `make install` with root privileges. Then edit the configure file `/etc/localdbtools/default.yml`. The sync-tool `usr/bin/localdbtool-sync.py` will be run automatically as schedule task by `cron`. The `cron` configure is `/etc/cron.d/localdbtool-sync`. By default, the task will be Execute every day 3:00 am except Sunday.
 
+![sync_cron](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/sync_cron_configure.png)
 
 # Usage
 ```
