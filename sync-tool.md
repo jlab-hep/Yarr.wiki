@@ -1,6 +1,7 @@
 # Introduce
 The _sync-tool_ is to synchronize multiple localDB servers for ITk. Before using sync-tool, we need a stable, network-accessible _master server_ which handle whole ITK data.
 
+![Sync overall](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/sync-tool-overall.png)
 
 # Getting start
 ## download
