@@ -13,6 +13,7 @@ source setup_sync_tool.sh
 
 ## configure servers
 edit `my_configure.yml` to config your local mongoDB server and master mongoDB server.
+![default_configures](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/default_yml.png)
 
 * `local`: configures for local mongoDB server.
   * `host`: host ip of mongoDB. Default value is `localhost` or `127.0.0.1`.
