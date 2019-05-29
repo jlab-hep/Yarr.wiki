@@ -218,6 +218,8 @@ $ ./bin/scanConsole -r configs/rd53a/ABC-001/controller.json -c configs/rd53a/AB
 ---
 </div></details>
 
+You can check the results in `127.0.0.1:5000/yarrdb/` in browser if the viewer is running.
+
 ## 4) Useful scripts
 
 <details><summary> Yarr/src/doScan_rd53a.sh (click)</summary><div>
