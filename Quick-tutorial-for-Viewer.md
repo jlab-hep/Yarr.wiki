@@ -9,7 +9,7 @@ This page describes how to check data in database via web interface.
    mongoDB:
      host: 127.0.0.1 # IP address where mongodb running
      port: 27017     # port of mongodb
-     db: yarrdb
+     db: localdb
      userdb: userdb
      version: 1.0
  
@@ -33,5 +33,5 @@ $ python app.py --config conf.yml
 * Serving Flask app "app" (lazy loading)
 * Running on http://127.0.0.1:5000/
 ```
-> type "127.0.0.1:5000/yarrdb/" in browser to check the viewer <br>
-> also type "127.0.0.1/yarrdb/" is avalable to check after starting apache system (ref : [installation](https://github.com/jlab-hep/Yarr/wiki/Web-interface)/Advance)
+> type "127.0.0.1:5000/localdb/" in browser to check the viewer <br>
+> also type "127.0.0.1/localdb/" is avalable to check after starting apache system (ref : [installation](https://github.com/jlab-hep/Yarr/wiki/Web-interface)/Advance)
