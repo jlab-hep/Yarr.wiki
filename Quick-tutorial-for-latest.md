@@ -54,6 +54,8 @@ Default setup is 'tx_fix = 0' and 'rx_start = 0'.
 ### 2. Config creation
 `Yarr/src/configs/createConfig.sh` can make [config files](https://github.com/jlab-hep/Yarr/wiki/config-files)
 
+[Check detail](https://github.com/jlab-hep/Yarr/wiki/createConfig).
+
 ## 3) Scan
 
 ### 0. confirmation before scan
