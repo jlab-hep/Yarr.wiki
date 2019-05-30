@@ -8,7 +8,7 @@
   * Yarr SW
     ```
     git clone https://gitlab.cern.ch/YARR/YARR.git
-    git checkout devel-database
+    git checkout devel-localdb
     ```
 
 ## Installer
