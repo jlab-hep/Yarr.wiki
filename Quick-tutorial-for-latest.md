@@ -10,7 +10,8 @@ Login DB system before the scan (You can do it once when you start the machine).
 (first login)
 ```shell-session
 $ cd Yarr/src
-$ source dbLogin.sh <account name>   # set your account name as you like and answer some questions
+$ source dbLogin.sh <account name>   
+  # set account name as you like and answer following questions
 ```
 
 (e.x.)
