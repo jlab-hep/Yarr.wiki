@@ -14,11 +14,21 @@
 ## Installer
   You can install and compile following software and start mongodb and httpd server by this installer : `db_install.sh`
 
+  * libraries and server system (python27, mongodb36, apache ... ref: [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries))
+  * Viewer application software (ref: [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface))
+
+  usage)
   ```
   cd path/to/Yarr
   cd localdb
-  sudo db_install.sh
+  ./db_install.sh
+  [2019-05-31 05:47:01]  Start installing necessary packages...
+  [2019-05-31 05:47:01]  Adding mongodb-org-3.6 repository.
+  [sudo] password for user: XXXXXXX:          # Enter password
   ```
+
+  ---> Libraries will be installed
+  ---> Viewer application SW will be installed in /var/www/web-app-db-yarr
 
   After installation, you can upload data into database with Yarr SW and check them with Viewer application following tutorials:
   * [usage for Yarr SW](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
