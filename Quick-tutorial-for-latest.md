@@ -72,7 +72,7 @@ Logged in User Information
   Identity: default
  
 Are you sure that's correct? [y/n]
-y
+> y
  
 DBHandler: Login user: 
 	account: Arisa
