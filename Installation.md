@@ -28,6 +28,7 @@
   ```
 
   ---> Libraries will be installed
+
   ---> Viewer application SW will be installed in /var/www/web-app-db-yarr
 
   After installation, you can upload data into database with Yarr SW and check them with Viewer application following tutorials:
