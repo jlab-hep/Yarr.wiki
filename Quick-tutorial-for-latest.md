@@ -58,7 +58,7 @@ Default setup is 'tx_fix = 0' and 'rx_start = 0'.
 $ cd Yarr/src/configs
 $ ./createConfig.sh -a 'rd53a/fei4b' -m 'module-serial-number' -i 'path-to-userCfg' -c 'number of chips’ -d
 e.g.) 
-$ ./create_config.sh -a rd53a -m ABC-001 -r controller/specCfg.json -i testRunInfo.json -c 1 -d
+$ ./createConfig.sh -a rd53a -m ABC-001 -r controller/specCfg.json -i testRunInfo.json -c 1 -d
 Create rd53a/ABC-001/ABC-001_chip1.json
 ---------------------
 name: ABC-001_chip1
