@@ -22,10 +22,10 @@ Required information
 * Location where you test
 * Machine's name
 
-[Detail](https://github.com/jlab-hep/Yarr/wiki/dbLogin).
+[More detail](https://github.com/jlab-hep/Yarr/wiki/dbLogin).
 
 ### 2. Prepare DCS information
-[Detail](https://github.com/jlab-hep/Yarr/wiki/DCS-information).
+[More detail](https://github.com/jlab-hep/Yarr/wiki/DCS-information).
 
 ## 2) Create config files
 ### 1. Ready
@@ -96,7 +96,7 @@ DBHandler: MAC Address: XX:XX:XX:XX:XX:XX
 ---
 </div></details>
 
-[Detail](https://github.com/jlab-hep/Yarr/wiki/createConfig).
+[More detail](https://github.com/jlab-hep/Yarr/wiki/createConfig).
 
 ## 3) Scan
 
@@ -115,4 +115,4 @@ e.g.)
 
 You can check the results in '127.0.0.1:5000/localdb/' in browser if the viewer is running.
 
-[Detail](https://github.com/jlab-hep/Yarr/wiki/detailScan).
+[More detail](https://github.com/jlab-hep/Yarr/wiki/detailScan).
