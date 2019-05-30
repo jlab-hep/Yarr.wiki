@@ -9,8 +9,8 @@ Login DB system before the scan (You can do it once when you start the machine).
 
 (first login)
 ```shell-session
-$ cd Yarr/src
-$ source dbLogin.sh <account name>   
+cd Yarr/src
+source dbLogin.sh <account name>   
   # set account name as you like and answer following questions
 ```
 
@@ -55,10 +55,10 @@ Default setup is 'tx_fix = 0' and 'rx_start = 0'.
 `Yarr/src/configs/createConfig.sh` can make [config files](https://github.com/jlab-hep/Yarr/wiki/config-files)
 
 ```
-$ cd Yarr/src/configs
-$ ./createConfig.sh -a 'rd53a/fei4b' -m 'module-serial-number' -i 'path-to-userCfg' -c 'number of chips’ -d
+cd Yarr/src/configs
+./createConfig.sh -a 'rd53a/fei4b' -m 'module-serial-number' -i 'path-to-userCfg' -c 'number of chips’ -d
 e.g.) 
-$ ./createConfig.sh -a rd53a -m ABC-001 -r controller/specCfg.json -i testRunInfo.json -c 1 -d
+./createConfig.sh -a rd53a -m ABC-001 -r controller/specCfg.json -i testRunInfo.json -c 1 -d
 Create rd53a/ABC-001/ABC-001_chip1.json
 ---------------------
 name: ABC-001_chip1
@@ -108,9 +108,9 @@ DBHandler: MAC Address: XX:XX:XX:XX:XX:XX
 Basic command: scanConsole with uploading database
 
 ```shell-session
-$ ./bin/scanConsole -r <controller> -c <connectivity> -s <scan> -p -W -I <environment info> 
+./bin/scanConsole -r <controller> -c <connectivity> -s <scan> -p -W -I <environment info> 
 e.g.) 
-$ ./bin/scanConsole -r configs/rd53a/ABC-001/controller.json -c configs/rd53a/ABC-001/connectivity.json -s configs/scans/rd53a/std_digitalscan.json -p -W -I configs/rd53a/ABC-001/info.json
+./bin/scanConsole -r configs/rd53a/ABC-001/controller.json -c configs/rd53a/ABC-001/connectivity.json -s configs/scans/rd53a/std_digitalscan.json -p -W -I configs/rd53a/ABC-001/info.json
 ``` 
 
 You can check the results in '127.0.0.1:5000/localdb/' in browser if the viewer is running.
