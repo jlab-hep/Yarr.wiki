@@ -14,7 +14,7 @@ $ source dbLogin.sh <account name>
   # set account name as you like and answer following questions
 ```
 
-Questions
+Required information
 * Your name (FirstName LastName)
 * Your institution
 * Your identification key (if you want to set)
