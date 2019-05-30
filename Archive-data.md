@@ -1,4 +1,5 @@
 # 1. Introduction
+The archive-tool creates a/some archive tar.gz files to back-up local database.
 
 
 # 2. Getting start
