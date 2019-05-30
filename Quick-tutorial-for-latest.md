@@ -10,20 +10,25 @@ Login DB system before the scan (You can do it once when you start the machine).
 (first login)
 ```shell-session
 $ cd Yarr/src
+$ source dbLogin.sh <account name>   # set your account name as you like and answer some questions
+```
 
+(e.x.)
+```shell-session
+$ source dbLogin.sh Arisa
 User Config file is not exist: /home/kubota/.yarr/Arisa_user.json
  
 Enter your name (<first name> <last name>) or 'exit' ... 
-Arisa Kubota
+> Arisa Kubota
  
 Enter your institution (ABC Laboratory) or 'exit' ... 
-Tokyo Institute of Technology
+> Tokyo Institute of Technology
  
 You can set the identification key (e.x. nickname, SW version you use ...)
 Do you want to set the identification key? [y/n]
     y => continue to set the identification key
     n => set the identification key 'default'
-n
+> n
  
 Logged in User Information
   Account: Arisa
@@ -32,7 +37,7 @@ Logged in User Information
   Identity: default
  
 Are you sure that's correct? [y/n]
-y
+> y
  
 DBHandler: Login user: 
 	account: Arisa
