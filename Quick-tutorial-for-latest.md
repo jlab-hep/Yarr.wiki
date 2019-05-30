@@ -54,6 +54,48 @@ Default setup is 'tx_fix = 0' and 'rx_start = 0'.
 ### 2. Config creation
 `Yarr/src/configs/createConfig.sh` can make [config files](https://github.com/jlab-hep/Yarr/wiki/config-files)
 
+```
+$ cd Yarr/src/configs
+$ ./createConfig.sh -a 'rd53a/fei4b' -m 'module-serial-number' -i 'path-to-userCfg' -c 'number of chips’ -d
+e.g.) 
+$ ./create_config.sh -a rd53a -m ABC-001 -r controller/specCfg.json -i testRunInfo.json -c 1 -d
+Create rd53a/ABC-001/ABC-001_chip1.json
+---------------------
+name: ABC-001_chip1
+chipId: 1
+---------------------
+Change name ... [<chipName>/n] 
+n
+Change chipId ... [#(chipId)/n] 
+0
+ 
+serial number: ABC-001
+controller config: controller/specCfg.json
+dcs config: testRunInfo.json
+num of chips: 1
+** ABC-001_chip1
+    name: ABC-001_chip1
+    chipId: 0
+ 
+Make sure? [y/n]
+y
+Created config directory rd53a/ABC-001
+Created rd53a/ABC-001/controller.json
+Created rd53a/ABC-001/info.json
+Created rd53a/ABC-001/connectivity.json
+Created ABC-001_chip1.json
+./bin/dbAccessor -C configs/rd53a/ABC-001/connectivity.json 
+DBHandler: Register Component:
+	connecitivity config file : configs/rd53a/ABC-001/connectivity.json
+DBHandler: User Information 
+	User name: Arisa_Kubota
+	Institution: _Titech
+	User identity: default
+DBHandler: MAC Address: XX:XX:XX:XX:XX:XX
+```
+---
+</div></details>
+
 [Check detail](https://github.com/jlab-hep/Yarr/wiki/createConfig).
 
 ## 3) Scan
