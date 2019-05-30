@@ -121,7 +121,7 @@ Default setup is 'tx_fix = 0' and 'rx_start = 0'.
 
 **usage of createConfig.sh**
 
-<details><summary>basic use procedure (click)</summary><div>
+(basic use procedure)
 
 ```shell-session
 $ cd Yarr/src/configs
@@ -144,7 +144,6 @@ Change chipId ... [#(chipId)/n]
 Created ABC-001_chip1.json
 ```
 ---
-</div></details>
 
 <details><summary>to write component information into DB after config creation (click)</summary><div>
 
