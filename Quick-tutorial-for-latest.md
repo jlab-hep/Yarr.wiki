@@ -1,6 +1,13 @@
 This page describes how to upload data into database by scanConsole in YARR.
 
+## 0) Compile
 
+```
+cd path/to/Yarr
+cd src
+git checkout devel-localdb
+make -j4
+```
 
 ## 1) Ready
 
