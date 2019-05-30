@@ -6,6 +6,7 @@
 |Tag|Version|Date|Describe|
 |:--|:--|:--|:--|
 |-|-|-|=|
+|-|1.00|-|will be soon|
 |db-v0.8|0.80|2018-03-|Unstable database version|
 |old-db-v|0.15|-|Old database version based on latest YARR software|
 |old-sw-old-db-v|0.10|-|Old database version based on old software version (YARR/master 7c4a0727)|
