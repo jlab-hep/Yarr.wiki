@@ -14,6 +14,14 @@ $ source dbLogin.sh <account name>
   # set account name as you like and answer following questions
 ```
 
+Questions
+* Your name (FirstName LastName)
+* Your institution
+* Your identification key (if you want to set)
+
+* Location where you test
+* Machine's name
+
 (e.x.)
 ```shell-session
 $ source dbLogin.sh Arisa
