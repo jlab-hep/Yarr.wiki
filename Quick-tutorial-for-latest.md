@@ -107,3 +107,4 @@ DBHandler: MAC Address: XX:XX:XX:XX:XX:XX
 ### 1. Do a scan
 Basic command: scanConsole with uploading database
 
+[Check detail](https://github.com/jlab-hep/Yarr/wiki/detailScan).
