@@ -13,9 +13,8 @@
   * [DCS information (in edit)](https://github.com/jlab-hep/Yarr/wiki/DCS-information)
   * [Register Component (in edit)](https://github.com/jlab-hep/Yarr/wiki/Register-Component)
 
-* [Quick tutorial for Viewer application](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Viewer)
-
 * [LocalDB tools](https://github.com/jlab-hep/Yarr/wiki/LocalDB-tools)
+  * [Viewer(web interface)](https://github.com/jlab-hep/Yarr/wiki/Viewer)
   * [Sync](https://github.com/jlab-hep/Yarr/wiki/sync-tool)
   * [Archive data](https://github.com/jlab-hep/Yarr/wiki/archive-data)
 
