@@ -1,4 +1,4 @@
-# Introduction
+# 1. Introduction
 The Viewer is a beautiful and convenient web interface for LocalDB.
 
 We can:
@@ -7,34 +7,21 @@ We can:
 * sync (not implemented yet)
 
 
-# Install
+# 2. Getting start
+## a) download
+```
+git clone https://github.com/jlab-hep/localDB-tools.git
+cd localDB-tools/viewer
+source setup_viewer.sh
+```
 
-## 0) Configuration file
+## b) Configure
+Edit `localDB-tools/viewer/my_web_configure.yml` as your setup.
 
-1) Change `localDB-tools/viewer/conf.yml` as your setup. 
-
-   It looks like below :
-   ```
-   mongoDB:
-     host: 127.0.0.1 # IP address where mongodb running
-     port: 27017     # port of mongodb
-     db: localdb
-     userdb: userdb
-     version: 1.0
- 
-   # For user authentication
-   #username: viewer     # not required
-   #password: viewerpass # not required
-
-   flask:
-     host: 127.0.0.1 # IP address where the viewer running
-     port: 5000      # port of the viewer
- 
-   python: 2         # version of python you use
-   ```
+![viewer_configure](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/viewer_configure.png)
 
 
-## 1) Start a web server
+# 3. Usage
 ```
 $ cd path/to/localDB-tools/viewer
 $ python app.py --config conf.yml
