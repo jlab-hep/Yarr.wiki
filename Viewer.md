@@ -1,4 +1,13 @@
-This page describes how to check data in database via web interface.
+# Introduction
+The Viewer is a beautiful and convenient web interface for LocalDB.
+
+We can:
+* check data
+* register module/chip (under construct)
+* sync (not implemented yet)
+
+
+# Install
 
 ## 0) Configuration file
 
