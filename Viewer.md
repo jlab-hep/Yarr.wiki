@@ -15,7 +15,7 @@ cd localDB-tools/viewer
 source setup_viewer.sh
 ```
 
-## b) Configure
+## b) configure
 Edit `localDB-tools/viewer/my_web_configure.yml` as your setup.
 
 ![viewer_configure](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/viewer_configure.png)
@@ -23,8 +23,8 @@ Edit `localDB-tools/viewer/my_web_configure.yml` as your setup.
 
 # 3. Usage
 ```
-$ cd path/to/localDB-tools/viewer
-$ python app.py --config conf.yml
+$ cd localDB-tools/viewer
+$ python app.py --config my_web_configure.yml
 
 * Serving Flask app "app" (lazy loading)
 * Running on http://127.0.0.1:5000/
