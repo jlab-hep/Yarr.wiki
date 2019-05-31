@@ -25,9 +25,10 @@ Edit `localDB-tools/viewer/my_web_configure.yml` as your setup.
 ```
 $ cd localDB-tools/viewer
 $ python app.py --config my_web_configure.yml
-
-* Serving Flask app "app" (lazy loading)
-* Running on http://127.0.0.1:5000/
 ```
-> type "127.0.0.1:5000/localdb/" in browser to check the viewer <br>
-> also type "127.0.0.1/localdb/" is avalable to check after starting apache system (ref : [installation](https://github.com/jlab-hep/Yarr/wiki/Web-interface)/Advance)
+
+![viewer_app](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/viewer_app.png)
+
+type "127.0.0.1:5000/localdb/" in browser to check the viewer
+
+(ref : [installation](https://github.com/jlab-hep/Yarr/wiki/Web-interface)/Advance)
