@@ -29,6 +29,6 @@ $ python app.py --config my_web_configure.yml
 
 ![viewer_app](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/viewer_app.png)
 
-type "127.0.0.1:5000/localdb/" in browser to check the viewer
+type "http://127.0.0.1:5000/localdb/" in browser to check the viewer
 
 (ref : [installation](https://github.com/jlab-hep/Yarr/wiki/Web-interface)/Advance)
