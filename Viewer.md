@@ -18,7 +18,7 @@ source setup_viewer.sh
 ## b) configure
 Edit `localDB-tools/viewer/my_web_configure.yml` as your setup.
 
-Defeult config file is in `localDB-tools/scripts/yaml/web-conf.yml`
+(You can copy it from `localDB-tools/scripts/yaml/web-conf.yml`)
 
 ![viewer_configure](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/viewer_configure.png)
 
