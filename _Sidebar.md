@@ -3,10 +3,6 @@
 * [About DB for YARR](https://github.com/jlabhep/Yarr/wiki/About)
 
 * [Installation](https://github.com/jlabhep/Yarr/wiki/Installation)
-  * [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
-  * [Install and start server](https://github.com/jlab-hep/Yarr/wiki/Install-and-start-server)
-  * [Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW)
-  * [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface)
 
 * [Quick tutorial for LocalDB SW](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
   * [Config files](https://github.com/jlab-hep/Yarr/wiki/config-files)
