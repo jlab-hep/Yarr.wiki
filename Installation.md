@@ -12,8 +12,7 @@
   git clone https://gitlab.cern.ch/YARR/YARR.git
   git checkout devel-localdb
   ```
-  * [Libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries) required for using Local Database system and Viewer Application can be installed by the installed: `db_install.sh`
-    * Viewer application software (ref: [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface))
+  * Libraries required for using [Local Database system](https://github.com/jlab-hep/Yarr/wiki/Install-libraries) and [Viewer Application](https://github.com/jlabhep/Yarr/wiki/Web-interface) can be installed by the installed: `db_install.sh`
 
   usage)
   ```
