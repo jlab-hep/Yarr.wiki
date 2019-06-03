@@ -1,4 +1,4 @@
-Local DB system powered by MongoDB
+This page is the instruction to install MongoDB libraries for centOS7.
 > requirements
 >* centOS7
 
