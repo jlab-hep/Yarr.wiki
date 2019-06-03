@@ -10,20 +10,19 @@ You can check data in database via web interface with Viewer Application powered
 ## 0) environmental setting
    ```
    source /opt/rh/devtoolset-7/enable
-   source /opr/rh/python27/thispython.sh
    ```
 
 ## 1) Install pip and modules
 
 1) Download localDB-tools
    ```
-   $ cd /var/www
-   $ git clone https://github.com/jlab-hep/localDB-tools
-   $ cd localDB-tools/viewer
-   $ git checkout devel
-   $ cd ../
-   $ chown -R $USER localDB-tools
-   $ chgrp -R $USER localDB-tools
+   cd /var/www
+   git clone https://github.com/jlab-hep/localDB-tools
+   cd localDB-tools/viewer
+   git checkout devel
+   cd ../
+   chown -R $USER localDB-tools
+   chgrp -R $USER localDB-tools
    ```
 
 2) Install pip
