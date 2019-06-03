@@ -5,23 +5,24 @@ Install mongocxx, bsoncxx, boost libraries by using Software Collections reposit
 
 ### 1) Add centos-release-scl repository
 ```
- $ sudo yum install centos-release-scl
+sudo yum install centos-release-scl
 ```
 
 ### 2) Install
 ```
- $ sudo yum install devtoolset-7 rh-mongodb36-mongo-cxx-driver-devel rh-mongodb36-boost-devel httpd.x86_64 openssl-devel
+sudo yum install devtoolset-7 rh-mongodb36-mongo-cxx-driver-devel rh-mongodb36-boost-devel httpd.x86_64 openssl-devel
+```
+
+### 3) Load Path
+```
+source /opt/rh/rh-mongodb36/enable
 ```
 
 # Check
-Load path, type 
-```
- $ source /opt/rh/rh-mongodb36/enable
-```
 
 Check the libraries, 
 ```
- $ echo $(pkg-config --cflags --libs libmongocxx)
+echo $(pkg-config --cflags --libs libmongocxx)
 ```
 
 This will show as below
