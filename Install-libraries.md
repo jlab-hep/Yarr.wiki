@@ -1,4 +1,4 @@
-This installation is for CentOS 7
+Local DB system powered by MongoDB
 > requirements
 >* centOS7
 
