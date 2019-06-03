@@ -12,9 +12,10 @@
 |old-sw-old-db-v|0.10|-|Old database version based on old software version (YARR/master 7c4a0727)|
 
 ## Developing branch
-|Branch|Describe|
-|:--|:--|
-|database-devel|Developing branch|
+|Remote|Branch|Describe|
+|:--|:--|:--|
+|gitlab.cern.ch/YARR/YARR|devel-localdb|Developing branch|
+|github.com/jlab-hep/Yarr|database-devel|Developing branch|
 
 ## On this wiki includes,
 
