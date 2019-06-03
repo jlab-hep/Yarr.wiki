@@ -117,3 +117,7 @@ The viewer can be accessed via apache.
    sudo firewall-cmd --add-service=http --permanent
    sudo firewall-cmd --reload
    ```
+
+-------
+
+Back to the page: [Instllation](https://github.com/jlab-hep/Yarr/wiki/Installation)
