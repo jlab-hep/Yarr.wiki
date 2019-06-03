@@ -2,16 +2,15 @@ This page is the instruction to set Viewer Application(https://github.com/jlab-h
 You can check data in database via web interface with Viewer Application powered by Python and Flask with PyMongo python module.
 > requirements
 >* centOS7
->* local database is running
->* ROOT software
->* python 2.X or 3.X which can use PyROOT
+>* Local Database is running
+>* ROOT software enabled by `source path/to/bin/thisroot.sh`
+>* python 2.X or 3.X which can use PyROOT enabled by `source path/to/thispython.sh`
 
 # Ready
 ## 0) environmental setting
    ```
-   $ source path/to/devtoolset-2/enable
-   $ source path/to/bin/thispython.sh
-   $ source path/to/bin/thisroot.sh
+   source /opt/rh/devtoolset-7/enable
+   source /opr/rh/python27/thispython.sh
    ```
 
 ## 1) Install pip and modules
