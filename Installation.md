@@ -1,21 +1,20 @@
-## Requirements
+## Pre Requirements
   * centOS7
   * user account who is authorized for sudo in computer
-  * git
-    ```
-    sudo yum install git
-    ```
-  * Yarr SW
-    ```
-    git clone https://gitlab.cern.ch/YARR/YARR.git
-    git checkout devel-localdb
-    ```
 
-## Installer
-  You can install and compile following software and start mongodb and httpd server by this installer : `db_install.sh`
-
-  * libraries and server system (python27, mongodb36, apache ... ref: [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries))
-  * Viewer application software (ref: [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface))
+## Requirements
+  * git         
+  ```
+  sudo yum install git
+  ```
+  * YARR SW    
+  ```
+  git clone https://gitlab.cern.ch/YARR/YARR.git
+  git checkout devel-localdb
+  ```
+  * Libraries required for using Local Database system and Viewer Application can be installed by the installed: `db_install.sh`
+    ** libraries and server system (python27, mongodb36, apache ... ref: [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries))
+    ** Viewer application software (ref: [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface))
 
   usage)
   ```
