@@ -36,3 +36,5 @@ This will show as below
 
 * The libraries will be at
 `/opt/rh/rh-mongodb36/root/usr/lib64`
+
+# Back to the page: [Installation](https://github.com/jlab-hep/Yarr/wiki/Installation)
