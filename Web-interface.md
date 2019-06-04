@@ -16,13 +16,9 @@ You can check data in database via web interface with Viewer Application powered
 
 1) Download localDB-tools
    ```
-   cd /var/www
    git clone https://github.com/jlab-hep/localDB-tools
    cd localDB-tools/viewer
    git checkout devel
-   cd ../
-   chown -R $USER localDB-tools
-   chgrp -R $USER localDB-tools
    ```
 
 2) Install pip
@@ -41,8 +37,8 @@ You can check data in database via web interface with Viewer Application powered
 
    * In case of none-sudo user, do below to install on local.(not recommended)
      ```
-     $ curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
-     $ python get-pip.py --user
+     curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+     python get-pip.py --user
      ```
 
 3) Install python modules
