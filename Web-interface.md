@@ -85,5 +85,5 @@ You can check data in database via web interface with Viewer Application powered
 
 -------
 
-Back to the page: [Instllation](https://github.com/jlab-hep/Yarr/wiki/Installation)
+Back to the page: [Installation](https://github.com/jlab-hep/Yarr/wiki/Installation)
 
