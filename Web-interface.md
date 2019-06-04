@@ -21,7 +21,10 @@ You can check data in database via web interface with Viewer Application powered
    git checkout devel
    ```
 
-2) Install pip
+2) Install pip 
+
+   <details><summary>(click)</summary><div>
+
    * python2
      ```
      $ sudo yum install epel-release
@@ -40,6 +43,9 @@ You can check data in database via web interface with Viewer Application powered
      curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
      python get-pip.py --user
      ```
+
+   ---
+   </div></details>
 
 3) Install python modules
    ```
