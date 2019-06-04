@@ -49,11 +49,25 @@ You can check data in database via web interface with Viewer Application powered
 
 3) Install python modules
    ```
-   $ cd localDB-tools/scripts/install
-   # change PIPPATH in 'make_pipinstall.sh' if you use python3
-   $ ./make_pipinstall.sh    
-   $ sudo python pipinstall.py
+   $ cd localDB-tools/scripts/install   
+   $ sudo pip install -r requirements.txt
    ```
+   >* Click==7.0
+   >* Flask==1.0.2
+   >* Flask-HTTPAuth>=3.2.4
+   >* Flask-PyMongo>=2.1.0
+   >* itsdangerous>=1.0.0
+   >* Jinja2>=2.10
+   >* MarkupSafe>=1.0
+   >* pdf2image>=1.0.0
+   >* Pillow>=5.3.0
+   >* prettytable==0.7.2
+   >* pymongo>=3.7.2
+   >* python-dateutil>=2.7.5
+   >* PyYAML>=3.13
+   >* setuptools>=39.2.0
+   >* six>=1.11.0
+   >* Werkzeug>=0.14.1
 
 ## 2) Create configuration file
    ```
