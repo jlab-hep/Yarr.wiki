@@ -14,7 +14,7 @@
   ```
   * Libraries required for Local Database system([Ref](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)) and libraries required for Viewer Application([Ref](https://github.com/jlabhep/Yarr/wiki/Web-interface)) can be installed by the installer: `db_install.sh`
 
-  usage)
+  usage) required user account who is authorized for sudo in computer
   ```
   cd path/to/Yarr
   cd localdb
