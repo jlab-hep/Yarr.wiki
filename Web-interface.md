@@ -52,6 +52,7 @@ You can check data in database via web interface with Viewer Application powered
    $ cd localDB-tools/scripts/install   
    $ sudo pip install -r requirements.txt
    ```
+   > required packages
    >* Click==7.0
    >* Flask==1.0.2
    >* Flask-HTTPAuth>=3.2.4
