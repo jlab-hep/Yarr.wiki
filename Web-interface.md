@@ -58,8 +58,9 @@ You can check data in database via web interface with Viewer Application powered
 # Usage
    Check [Quick tutorial for Viewer](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Viewer)
 
-# Advance: apache
-[more detail](https://github.com/jlab-hep/Yarr/wiki/apache)
+# Advance
+  ## apache
+  [more detail](https://github.com/jlab-hep/Yarr/wiki/apache)
 
 -------
 
