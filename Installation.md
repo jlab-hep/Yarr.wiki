@@ -33,9 +33,9 @@ This page describes how to install libraries for using Local DB system in scan b
 
   ---> Libraries will be installed
 
-  ---> Viewer application SW will be installed in /var/www/localDB-tools
+  ---> Viewer Application SW will be installed in /var/www/localDB-tools
 
-  After installation, you can upload data into database with Yarr SW and check them with Viewer application following tutorials:
+  After installation, you can upload data into database with Yarr SW and check them with Viewer Application following tutorials:
   * [usage for Yarr SW with Local DB](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
   * [usage for Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
 
