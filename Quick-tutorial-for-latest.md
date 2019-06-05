@@ -38,6 +38,7 @@ e.g.) ./createConfig.sh -a rd53a -m ABC-001 -c 1 -r controller/specCfg.json -i t
 ```
 
 <details><summary>flow) (click)</summary><div>
+
 ```
 cd Yarr/src/configs
 ./createConfig.sh -a rd53a -m ABC-001 -c 1 -r controller/specCfg.json -i testRunInfo.json -d
@@ -73,6 +74,7 @@ DBHandler: User Information
 	User identity: default
 DBHandler: MAC Address: 30:9c:23:ab:70:cf
 ```
+
 ------
 </div></details>
 
