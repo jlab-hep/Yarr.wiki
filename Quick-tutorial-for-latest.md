@@ -14,20 +14,17 @@ make -j4
 ### 1. Login DB system
 Login DB system before the scan (You can do it once when you start the machine).
 
-(first login)
 ```shell-session
 cd Yarr/src
 source dbLogin.sh <account name>   
   # set account name as you like and answer following questions
 ```
-
-Required information
-* Your name (FirstName LastName)
-* Your institution
-* Your identification key (if you want to set)
-
-* Location where you test
-* Machine's name
+> Required information
+>* Your name (FirstName LastName)
+>* Your institution
+>* Your identification key (if you want to set)
+>* Location where you test
+>* Machine's name
 
 [More detail](https://github.com/jlab-hep/Yarr/wiki/dbLogin).
 
