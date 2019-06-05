@@ -1,10 +1,10 @@
 This page describes how to install libraries for using Local DB system in scan by YARR SW.
 
-# Pre Requirements
+## Pre Requirements
   * centOS7
   * user account who is authorized for sudo in computer
 
-# Requirements
+## Requirements
   * git         
   ```
   sudo yum install git
