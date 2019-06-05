@@ -19,7 +19,7 @@ This page describes how to install libraries for using Local DB system in scan b
   * Required libraries for Viewer Application([Ref](https://github.com/jlabhep/Yarr/wiki/Web-interface)) 
 
   ### (a) Automatic installation by the installer
-  * Libraries can be installed by the installer: `db_install.sh`
+  Libraries can be installed by the installer: `db_install.sh`
 
   usage) required user account who is authorized for sudo in computer
   ```
