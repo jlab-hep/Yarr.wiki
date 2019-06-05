@@ -37,7 +37,7 @@ This page describes how to install libraries for using Local DB system in scan b
 
   After installation, you can upload data into database with Yarr SW and check them with Viewer Application following tutorials:
   * [usage for Yarr SW with Local DB](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
-  * [usage for Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
+  * [usage for Viewer Application]()
 
   ### (b) Manual Installation
   * [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
