@@ -6,7 +6,7 @@ You can check data in database via web interface with Viewer Application powered
 >* ROOT software enabled by `source path/to/bin/thisroot.sh`
 >* python 2.X or 3.X which can use PyROOT enabled by `source path/to/thispython.sh`
 
-# Ready
+# Installation
 ## 0) environmental setting
    ```
    source /opt/rh/devtoolset-7/enable
@@ -75,6 +75,8 @@ You can check data in database via web interface with Viewer Application powered
    $ cd localDB-tools/viewer
    $ cp ../scripts/yaml/web-conf.yml conf.yml
    ```
+
+# Check
 
 # Usage
    Check [Quick tutorial for Viewer](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-Viewer)
