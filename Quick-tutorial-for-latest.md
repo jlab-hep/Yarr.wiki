@@ -34,9 +34,10 @@ More detail: [here](https://github.com/jlab-hep/Yarr/wiki/dbLogin).
 basic usage)
 ```
 ./createConfig.sh -a [rd53a/fei4b] -m [serial number] -c 1 -r [path/to/controller] -i [path/to/DCSconfig] -d
+e.g.) ./createConfig.sh -a rd53a -m ABC-001 -c 1 -r controller/specCfg.json -i testRunInfo.json -d
 ```
 
-e.g.)
+<details><summary>flow) (click)</summary><div>
 ```
 cd Yarr/src/configs
 ./createConfig.sh -a rd53a -m ABC-001 -c 1 -r controller/specCfg.json -i testRunInfo.json -d
@@ -72,6 +73,8 @@ DBHandler: User Information
 	User identity: default
 DBHandler: MAC Address: 30:9c:23:ab:70:cf
 ```
+------
+</div></details>
 
 [More detail](https://github.com/jlab-hep/Yarr/wiki/createConfig).
 
