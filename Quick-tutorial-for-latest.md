@@ -28,11 +28,8 @@ source dbLogin.sh <account name>
 More detail: [here](https://github.com/jlab-hep/Yarr/wiki/dbLogin).
 
 ## 2) Create config files
-### 1. Ready
-`Yarr/src/configs/createConfig.sh` can create config files and write component data into database.
 
-### 2. Config creation
-`Yarr/src/configs/createConfig.sh` can make [config files](https://github.com/jlab-hep/Yarr/wiki/config-files)
+`Yarr/src/configs/createConfig.sh` can create [config files](https://github.com/jlab-hep/Yarr/wiki/config-files) and write component data into database.
 
 basic usage)
 ```
