@@ -14,6 +14,7 @@ sudo yum install centos-release-scl
 ```
 sudo yum install devtoolset-7 rh-mongodb36-mongo-cxx-driver-devel rh-mongodb36-boost-devel httpd.x86_64 openssl-devel
 ```
+> Libraries
 >* devtoolset-7 
 >* rh-mongodb36-mongo-cxx-driver-devel
 >* rh-mongodb36-boost-devel
