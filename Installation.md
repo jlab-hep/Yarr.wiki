@@ -1,10 +1,10 @@
 This page describes how to install libraries for using Local DB system in scan by YARR SW.
 
-## Pre Requirements
+# Pre Requirements
   * centOS7
   * user account who is authorized for sudo in computer
 
-## Requirements
+# Requirements
   * git         
   ```
   sudo yum install git
@@ -15,7 +15,7 @@ This page describes how to install libraries for using Local DB system in scan b
   git checkout devel-localdb
   ```
 ## Libraries
-  ### Automatic installation by the installer
+  ### (a) Automatic installation by the installer
   * Libraries required for Local Database system([Ref](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)) and libraries required for Viewer Application([Ref](https://github.com/jlabhep/Yarr/wiki/Web-interface)) can be installed by the installer: `db_install.sh`
 
   usage) required user account who is authorized for sudo in computer
@@ -35,7 +35,7 @@ This page describes how to install libraries for using Local DB system in scan b
   After installation, you can upload data into database with Yarr SW and check them with Viewer application following tutorials:
   * [usage for Yarr SW](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
 
-  ### For Manual Installation
+  ### (b) Manual Installation
   * [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
   * [Install and start server](https://github.com/jlab-hep/Yarr/wiki/Install-and-start-server)
   * [Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW)
