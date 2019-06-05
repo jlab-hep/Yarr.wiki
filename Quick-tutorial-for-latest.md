@@ -26,10 +26,10 @@ source dbLogin.sh <account name>
 >* Location where you test
 >* Machine's name
 
-[More detail](https://github.com/jlab-hep/Yarr/wiki/dbLogin).
+More detail: [here](https://github.com/jlab-hep/Yarr/wiki/dbLogin).
 
-### 2. Prepare DCS information
-[More detail](https://github.com/jlab-hep/Yarr/wiki/DCS-information).
+### 2. Prepare DCS information (option)
+More detail: [here](https://github.com/jlab-hep/Yarr/wiki/DCS-information).
 
 ## 2) Create config files
 ### 1. Ready
