@@ -28,9 +28,6 @@ source dbLogin.sh <account name>
 
 More detail: [here](https://github.com/jlab-hep/Yarr/wiki/dbLogin).
 
-### 2. Prepare DCS information (option)
-More detail: [here](https://github.com/jlab-hep/Yarr/wiki/DCS-information).
-
 ## 2) Create config files
 ### 1. Ready
 `Yarr/src/configs/createConfig.sh` can create config files and write component data into database.
@@ -120,3 +117,7 @@ e.g.)
 You can check the results in '127.0.0.1:5000/localdb/' in browser if the viewer is running.
 
 [More detail](https://github.com/jlab-hep/Yarr/wiki/detailScan).
+
+
+### 2. Prepare DCS information (option)
+More detail: [here](https://github.com/jlab-hep/Yarr/wiki/DCS-information).
