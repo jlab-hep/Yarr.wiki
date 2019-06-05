@@ -9,9 +9,8 @@ git checkout devel-localdb
 make -j4
 ```
 
-## 1) Ready
+## 1) Login DB system
 
-### 1. Login DB system
 Login DB system before the scan (You can do it once when you start the machine).
 
 ```shell-session
@@ -32,50 +31,32 @@ More detail: [here](https://github.com/jlab-hep/Yarr/wiki/dbLogin).
 ### 1. Ready
 `Yarr/src/configs/createConfig.sh` can create config files and write component data into database.
 
-Change 'tx_fix' and 'rx_start' in `Yarr/src/configs/createConfig.sh` to suit your YARR HW setup.
-
-<details><summary>createConfig.sh (click)</summary><div>
-
-```bash
-#!/bin/bash
-     
-# Change fixed tx channel and rx start channel
-tx_fix=0      ### change number as your setup 
-rx_start=0    ### change number as your setup  
-```
-
-Default setup is 'tx_fix = 0' and 'rx_start = 0'. 
-> chip1: {tx=0, rx=0} <br>
-> chip2: {tx=0, rx=1} <br>
-> chip3: {tx=0, rx=2} <br>
-> chip4: {tx=0, rx=3} <br>
----
-</div></details>
-
 ### 2. Config creation
 `Yarr/src/configs/createConfig.sh` can make [config files](https://github.com/jlab-hep/Yarr/wiki/config-files)
 
+basic usage)
+```
+./createConfig.sh -a [rd53a/fei4b] -m [serial number] -c 1 -r [path/to/controller] -i [path/to/DCSconfig] -d
+```
+
+e.g.)
 ```
 cd Yarr/src/configs
-./createConfig.sh -a 'rd53a/fei4b' -m 'module-serial-number' -i 'path-to-userCfg' -c 'number of chips’ -d
-e.g.) 
-./createConfig.sh -a rd53a -m ABC-001 -r controller/specCfg.json -i testRunInfo.json -c 1 -d
+./createConfig.sh -a rd53a -m ABC-001 -c 1 -r controller/specCfg.json -i testRunInfo.json -d
 Create rd53a/ABC-001/ABC-001_chip1.json
 ---------------------
-name: ABC-001_chip1
-chipId: 1
+chip serial number: ABC-001_chip1
 ---------------------
-Change name ... [<chipName>/n] 
-n
-Change chipId ... [#(chipId)/n] 
+Set chipId for chip1... [#(chipId)] 
+# set chipId for each chips and overwrite the chipId field in the chip config file
 0
- 
+
 serial number: ABC-001
 controller config: controller/specCfg.json
 dcs config: testRunInfo.json
 num of chips: 1
 ** ABC-001_chip1
-    name: ABC-001_chip1
+    chip serial number: ABC-001_chip1
     chipId: 0
  
 Make sure? [y/n]
@@ -92,10 +73,8 @@ DBHandler: User Information
 	User name: Arisa_Kubota
 	Institution: _Titech
 	User identity: default
-DBHandler: MAC Address: XX:XX:XX:XX:XX:XX
+DBHandler: MAC Address: 30:9c:23:ab:70:cf
 ```
----
-</div></details>
 
 [More detail](https://github.com/jlab-hep/Yarr/wiki/createConfig).
 
@@ -121,3 +100,25 @@ You can check the results in '127.0.0.1:5000/localdb/' in browser if the viewer 
 
 ### 2. Prepare DCS information (option)
 More detail: [here](https://github.com/jlab-hep/Yarr/wiki/DCS-information).
+
+
+
+Change 'tx_fix' and 'rx_start' in `Yarr/src/configs/createConfig.sh` to suit your YARR HW setup.
+
+<details><summary>createConfig.sh (click)</summary><div>
+
+```bash
+#!/bin/bash
+     
+# Change fixed tx channel and rx start channel
+tx_fix=0      ### change number as your setup 
+rx_start=0    ### change number as your setup  
+```
+
+Default setup is 'tx_fix = 0' and 'rx_start = 0'. 
+> chip1: {tx=0, rx=0} <br>
+> chip2: {tx=0, rx=1} <br>
+> chip3: {tx=0, rx=2} <br>
+> chip4: {tx=0, rx=3} <br>
+---
+</div></details>
