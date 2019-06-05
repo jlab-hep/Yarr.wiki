@@ -1,4 +1,4 @@
-This page is the instruction to install MongoDB libraries for centOS7.
+This page is the instruction to install MongoDB libraries.
 > requirements
 >* centOS7
 
