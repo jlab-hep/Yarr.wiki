@@ -78,8 +78,14 @@ DBHandler: MAC Address: 30:9c:23:ab:70:cf
 ## 3) Scan
 
 ### 0. confirmation before scan
-  * [info.json](https://github.com/jlab-hep/Yarr/wiki/Test-information)
+  * [info.json](https://github.com/jlab-hep/Yarr/wiki/Test-information) <br>
+    There are production information written in this file.
+    * production stage name
+    * DCS
   * [connectivity config](https://github.com/jlab-hep/Yarr/wiki/Connectivity)
+    There are component information written in this file.
+    * Module serial number
+    * Chip serial number, config, tx/rx channel
 
 ### 1. Do a scan
 Basic command: scanConsole with uploading database
