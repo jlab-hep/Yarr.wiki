@@ -87,7 +87,7 @@ DBHandler: MAC Address: 30:9c:23:ab:70:cf
     There are production information written in this file.
     * production stage name
     * DCS
-  * [connectivity config](https://github.com/jlab-hep/Yarr/wiki/Connectivity)
+  * [connectivity config](https://github.com/jlab-hep/Yarr/wiki/Connectivity) <br>
     There are component information written in this file.
     * Module serial number
     * Chip serial number, config, tx/rx channel
