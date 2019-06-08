@@ -74,6 +74,7 @@ DBHandler: User Information
 	User identity: default
 DBHandler: MAC Address: 30:9c:23:ab:70:cf
 ```
+--> config files are created in Yarr/src/configs/rd53a/ABC-001
 
 ------
 </div></details>
