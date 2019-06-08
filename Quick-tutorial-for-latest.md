@@ -31,6 +31,11 @@ More detail: [here](https://github.com/jlab-hep/Yarr/wiki/dbLogin).
 
 `Yarr/src/configs/createConfig.sh` can create [config files](https://github.com/jlab-hep/Yarr/wiki/config-files) and write component data into database.
 
+* chip config file
+* connectivity.json
+* controller.json
+* info.json
+
 basic usage)
 ```
 ./createConfig.sh -a [rd53a/fei4b] -m [serial number] -c 1 -r [path/to/controller] -i [path/to/DCSconfig] -d
@@ -38,10 +43,6 @@ e.g.)
 ./createConfig.sh -a rd53a -m ABC-001 -c 1 -r controller/specCfg.json -i testRunInfo.json -d
 ```
 ---> config files are created in Yarr/src/configs/[rd53a/fei4b]/[serial number]
-* chip config file
-* connectivity.json
-* controller.json
-* info.json
 
 <details><summary>flow) (click)</summary><div>
 
