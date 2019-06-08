@@ -33,9 +33,22 @@ More detail: [here](https://github.com/jlab-hep/Yarr/wiki/dbLogin).
 
 basic usage)
 ```
-./createConfig.sh -a [rd53a/fei4b] -m [serial number] -c 1 -r [path/to/controller] -i [path/to/DCSconfig] -d
+./createConfig.sh \
+-a [rd53a/fei4b] \
+-m [serial number] \
+-c [number of chips] \
+-r [path/to/controller] \
+-i [path/to/DCSconfig] \
+-d
+
 e.g.) 
-./createConfig.sh -a rd53a -m ABC-001 -c 1 -r controller/specCfg.json -i testRunInfo.json -d
+./createConfig.sh \
+-a rd53a \
+-m ABC-001 \
+-c 1 \
+-r controller/specCfg.json \
+-i testRunInfo.json \
+-d
 ```
 > config files are created in Yarr/src/configs/[rd53a/fei4b]/[serial number]
 >* chip config files
@@ -118,7 +131,7 @@ e.g.)
 > `-p -W \` <br>
 > `-I configs/[rd53a/fei4b]/[serial number]/info.json` <br>
 > <br>
-> scanConsole with option `-W` uoload scan result into LocalDB
+> scanConsole with option `-W` upload scan result into LocalDB
 
 <details><summary>./bin/scanConsole) (click)</summary><div>
 
