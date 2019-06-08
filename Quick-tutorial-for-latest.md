@@ -34,7 +34,9 @@ More detail: [here](https://github.com/jlab-hep/Yarr/wiki/dbLogin).
 basic usage)
 ```
 ./createConfig.sh -a [rd53a/fei4b] -m [serial number] -c 1 -r [path/to/controller] -i [path/to/DCSconfig] -d
-e.g.) ./createConfig.sh -a rd53a -m ABC-001 -c 1 -r controller/specCfg.json -i testRunInfo.json -d
+e.g.) 
+./createConfig.sh -a rd53a -m ABC-001 -c 1 -r controller/specCfg.json -i testRunInfo.json -d
+### ---> config files (chip config and connectivity.json, controller.json, info.json) are created in Yarr/src/configs/rd53a/ABC-001
 ```
 
 <details><summary>flow) (click)</summary><div>
