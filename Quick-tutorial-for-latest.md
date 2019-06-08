@@ -121,6 +121,7 @@ e.g.)
 > scanConsole with option `-W` uoload scan result into LocalDB
 
 <details><summary>./bin/scanConsole) (click)</summary><div>
+
 ```shell-session
 ./bin/scanConsole -r <controller> -c <connectivity> -s <scan> -p -W -I <environment info> 
 e.g.) 
