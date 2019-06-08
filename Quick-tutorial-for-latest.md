@@ -93,22 +93,33 @@ DBHandler: MAC Address: 30:9c:23:ab:70:cf
    Fix some values in config files as your setup.
 
   * [info.json](https://github.com/jlab-hep/Yarr/wiki/Test-information) <br>
-    There are production information written in this file to upload additional information of the test.
+    There are production information to upload additional information of the test.
     * production stage name (default: "Testing")
     * DCS (default: None)
   * [connectivity config](https://github.com/jlab-hep/Yarr/wiki/Connectivity) <br>
-    There are component information written in this file. <br>
+    There are component information. <br>
     DO NOT CHANGE SERIAL NUMBER.
     * Chip Id, config, tx/rx channel
 
 ### 1. Do a scan
-Basic command: scanConsole with uploading database
+`Yarr/src/doScan_[rd53a/fei4b].sh` can run the scan with uploading database
 
+usage)
+```
+cd Yarr/src
+./doScan_[rd53a/fei4b].sh -m [serial number] -s [scan config] -d
+e.g.)
+./doScan_rd53a.sh -m ABC-001 -s configs/scan/rd53a/std_digitalscan.json -d
+```
+
+<details><summary>./bin/scanConsole) (click)</summary><div>
 ```shell-session
 ./bin/scanConsole -r <controller> -c <connectivity> -s <scan> -p -W -I <environment info> 
 e.g.) 
 ./bin/scanConsole -r configs/rd53a/ABC-001/controller.json -c configs/rd53a/ABC-001/connectivity.json -s configs/scans/rd53a/std_digitalscan.json -p -W -I configs/rd53a/ABC-001/info.json
 ``` 
+------
+</div></details>
 
 You can check the results in '127.0.0.1:5000/localdb/' in browser if the viewer is running.
 
