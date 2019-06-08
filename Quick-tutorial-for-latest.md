@@ -90,14 +90,17 @@ DBHandler: MAC Address: 30:9c:23:ab:70:cf
 ## 3) Scan
 
 ### 0. confirmation before scan
+  Change some config files as your setup.
+
   * [info.json](https://github.com/jlab-hep/Yarr/wiki/Test-information) <br>
-    There are production information written in this file.
+    There are production information written in this file to upload additional information of the test.
     * production stage name (default: "Testing")
     * DCS (default: None)
   * [connectivity config](https://github.com/jlab-hep/Yarr/wiki/Connectivity) <br>
-    There are component information written in this file.
-    * Module serial number
-    * Chip serial number, config, tx/rx channel
+    There are component information written in this file. <br>
+    Fix tx/rx channel as your setup.
+    * Serial number (DO NOT CHANGE)
+    * Chip Id, config, tx/rx channel
 
 ### 1. Do a scan
 Basic command: scanConsole with uploading database
