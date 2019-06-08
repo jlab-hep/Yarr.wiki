@@ -130,6 +130,7 @@ cd Yarr/src
 -m [serial number] \
 -s [scan config] \
 -d
+
 e.g.)
 ./doScan_rd53a.sh \
 -m ABC-001 \
