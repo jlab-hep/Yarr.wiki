@@ -60,7 +60,13 @@ e.g.)
 
 ```
 cd Yarr/src/configs
-./createConfig.sh -a rd53a -m ABC-001 -c 1 -r controller/specCfg.json -i testRunInfo.json -d
+./createConfig.sh \
+-a rd53a \
+-m ABC-001 \
+-c 1 \
+-r controller/specCfg.json \
+-i testRunInfo.json \
+-d
 Create rd53a/ABC-001/ABC-001_chip1.json
 ---------------------
 chip serial number: ABC-001_chip1
@@ -120,12 +126,19 @@ DBHandler: MAC Address: 30:9c:23:ab:70:cf
 usage)
 ```
 cd Yarr/src
-./doScan_[rd53a/fei4b].sh -m [serial number] -s [scan config] -d
+./doScan_[rd53a/fei4b].sh \
+-m [serial number] \
+-s [scan config] \
+-d
 e.g.)
-./doScan_rd53a.sh -m ABC-001 -s configs/scan/rd53a/std_digitalscan.json -d
+./doScan_rd53a.sh \
+-m ABC-001 \
+-s configs/scan/rd53a/std_digitalscan.json \
+-d
 ```
 > This script can execute: <br>
-> `./bin/scanConsole -r configs/[rd53a/fei4b]/[serial number]/controller.json \` <br>
+> `./bin/scanConsole` <br>
+> `-r configs/[rd53a/fei4b]/[serial number]/controller.json \` <br>
 > `-c configs/[rd53a/fei4b]/[serial number]/connectivity.json \` <br>
 > `-s [scan config] \` <br>
 > `-p -W \` <br>
@@ -136,9 +149,20 @@ e.g.)
 <details><summary>./bin/scanConsole) (click)</summary><div>
 
 ```shell-session
-./bin/scanConsole -r <controller> -c <connectivity> -s <scan> -p -W -I <environment info> 
+./bin/scanConsole \
+-r [path to controller config] \
+-c [path to connectivity config] \
+-s [path to scan config] \
+-p -W \
+-I [path to environment info config]
+ 
 e.g.) 
-./bin/scanConsole -r configs/rd53a/ABC-001/controller.json -c configs/rd53a/ABC-001/connectivity.json -s configs/scans/rd53a/std_digitalscan.json -p -W -I configs/rd53a/ABC-001/info.json
+./bin/scanConsole \
+-r configs/rd53a/ABC-001/controller.json \
+-c configs/rd53a/ABC-001/connectivity.json \
+-s configs/scans/rd53a/std_digitalscan.json \
+-p -W \
+-I configs/rd53a/ABC-001/info.json
 ``` 
 ------
 </div></details>
@@ -146,4 +170,3 @@ e.g.)
 You can check the results in '127.0.0.1:5000/localdb/' in browser if the viewer is running.
 
 [More detail](https://github.com/jlab-hep/Yarr/wiki/detailScan).
-
