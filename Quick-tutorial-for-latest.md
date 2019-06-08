@@ -111,6 +111,12 @@ cd Yarr/src
 e.g.)
 ./doScan_rd53a.sh -m ABC-001 -s configs/scan/rd53a/std_digitalscan.json -d
 ```
+> This script can execute:
+> ./bin/scanConsole -r configs/[rd53a/fei4b]/[serial number]/controller.json \
+> -c configs/[rd53a/fei4b]/[serial number]/connectivity.json \
+> -s [scan config] \
+> -p -W \
+> -I configs/[rd53a/fei4b]/[serial number]/info.json
 
 <details><summary>./bin/scanConsole) (click)</summary><div>
 ```shell-session
