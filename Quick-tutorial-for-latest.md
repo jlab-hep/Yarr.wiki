@@ -85,8 +85,8 @@ DBHandler: MAC Address: 30:9c:23:ab:70:cf
 ### 0. confirmation before scan
   * [info.json](https://github.com/jlab-hep/Yarr/wiki/Test-information) <br>
     There are production information written in this file.
-    * production stage name
-    * DCS
+    * production stage name (default: "Testing")
+    * DCS (default: None)
   * [connectivity config](https://github.com/jlab-hep/Yarr/wiki/Connectivity) <br>
     There are component information written in this file.
     * Module serial number
