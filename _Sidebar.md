@@ -4,7 +4,7 @@
 
 * [Installation](https://github.com/jlabhep/Yarr/wiki/Installation)
 
-* [Quick tutorial for LocalDB SW](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
+* [LocalDB SW in YARR](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
   * [Config files](https://github.com/jlab-hep/Yarr/wiki/config-files)
   * [DCS information (in edit)](https://github.com/jlab-hep/Yarr/wiki/DCS-information)
   * [Register Component (in edit)](https://github.com/jlab-hep/Yarr/wiki/Register-Component)
