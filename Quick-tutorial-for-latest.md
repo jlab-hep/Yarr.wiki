@@ -11,7 +11,7 @@ make -j4
 
 ## 1) Login DB system
 
-Login DB system before the scan (You can do it once when you start the machine).
+Login DB system before the scan.
 
 ```shell-session
 cd Yarr/src
