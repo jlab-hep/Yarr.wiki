@@ -49,7 +49,7 @@ Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
   ---
   </div></details>
 
-## environments
+## environments [ref](https://github.com/jlab-hep/Yarr/wiki/DCS-information)
 * key
 
   The key of the environment the user wants to upload the data while scanning into DB.
