@@ -112,28 +112,3 @@ You can check the results in '127.0.0.1:5000/localdb/' in browser if the viewer 
 
 [More detail](https://github.com/jlab-hep/Yarr/wiki/detailScan).
 
-
-### 2. Prepare DCS information (option)
-More detail: [here](https://github.com/jlab-hep/Yarr/wiki/DCS-information).
-
-
-
-Change 'tx_fix' and 'rx_start' in `Yarr/src/configs/createConfig.sh` to suit your YARR HW setup.
-
-<details><summary>createConfig.sh (click)</summary><div>
-
-```bash
-#!/bin/bash
-     
-# Change fixed tx channel and rx start channel
-tx_fix=0      ### change number as your setup 
-rx_start=0    ### change number as your setup  
-```
-
-Default setup is 'tx_fix = 0' and 'rx_start = 0'. 
-> chip1: {tx=0, rx=0} <br>
-> chip2: {tx=0, rx=1} <br>
-> chip3: {tx=0, rx=2} <br>
-> chip4: {tx=0, rx=3} <br>
----
-</div></details>
