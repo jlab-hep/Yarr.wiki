@@ -31,7 +31,7 @@ More detail: [here](https://github.com/jlab-hep/Yarr/wiki/dbLogin).
 
 `Yarr/src/configs/createConfig.sh` can create [config files](https://github.com/jlab-hep/Yarr/wiki/config-files) and write component data into database.
 
-* chip config file
+* chip config files
 * connectivity.json
 * controller.json
 * info.json
