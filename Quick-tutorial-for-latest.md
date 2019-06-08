@@ -1,6 +1,9 @@
 This page describes how to upload data into database by scanConsole in YARR.
 
-## 0) Compile
+<details><summary> 0. Compile (click to expand) </summary><div>
+<br>
+
+Compile SW on `devel-localdb` branch to use YARR SW with Local DB system.
 
 ```
 cd path/to/Yarr
@@ -8,13 +11,16 @@ cd src
 git checkout devel-localdb
 make -j4
 ```
+---
+</div></details>
 
-## 1) Login DB system
+<details><summary> 1. Login DB system (click to expand) </summary><div>
+<br>
 
-Login DB system before the scan.
+Login DB system by the script `YARR/src/dbLogin.sh` before the scan.
 
 ```shell-session
-cd Yarr/src
+cd YARR/src
 source dbLogin.sh <account name>   
   # set account name as you like and answer following questions
 ```
@@ -27,9 +33,13 @@ source dbLogin.sh <account name>
 
 More detail: [here](https://github.com/jlab-hep/Yarr/wiki/dbLogin).
 
-## 2) Create config files
+---
+</div></details>
 
-`Yarr/src/configs/createConfig.sh` can create [config files](https://github.com/jlab-hep/Yarr/wiki/config-files) and write component data into database.
+<details><summary> 2. Create config files (click to expand) </summary><div>
+<br>
+
+Create [config files](https://github.com/jlab-hep/Yarr/wiki/config-files) and write component data into database by the script `YARR/src/configs/createConfig.sh`.
 
 basic usage)
 ```
@@ -50,16 +60,16 @@ e.g.)
 -i testRunInfo.json \
 -d
 ```
-> config files are created in Yarr/src/configs/[rd53a/fei4b]/[serial number]
->* chip config files
->* connectivity.json
->* controller.json
->* info.json
+> config files are created in YARR/src/configs/[rd53a/fei4b]/[serial number]
+>* chip config files    copied from YARR/src/configs/defaults/default_[rd53a/fei4b].json
+>* connectivity.json    
+>* controller.json      copied from [path/to/controller]
+>* info.json            copied from [path/to/DCSconfig]
 
 <details><summary>flow) (click)</summary><div>
 
 ```
-cd Yarr/src/configs
+cd YARR/src/configs
 ./createConfig.sh \
 -a rd53a \
 -m ABC-001 \
@@ -99,12 +109,15 @@ DBHandler: User Information
 	User identity: default
 DBHandler: MAC Address: 30:9c:23:ab:70:cf
 ```
---> config files are created in Yarr/src/configs/rd53a/ABC-001
+--> config files are created in YARR/src/configs/rd53a/ABC-001
 
 ------
 </div></details>
 
 [More detail](https://github.com/jlab-hep/Yarr/wiki/createConfig).
+
+---
+</div></details>
 
 ## 3) Scan
 
@@ -121,11 +134,12 @@ DBHandler: MAC Address: 30:9c:23:ab:70:cf
     * Chip Id, config, tx/rx channel
 
 ### 1. Do a scan
-`Yarr/src/doScan_[rd53a/fei4b].sh` can run the scan with uploading database
+
+`YARR/src/doScan_[rd53a/fei4b].sh` can run the scan with uploading database
 
 usage)
 ```
-cd Yarr/src
+cd YARR/src
 ./doScan_[rd53a/fei4b].sh \
 -m [serial number] \
 -s [scan config] \
