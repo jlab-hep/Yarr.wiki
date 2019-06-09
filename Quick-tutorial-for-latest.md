@@ -119,7 +119,7 @@ DBHandler: MAC Address: 30:9c:23:ab:70:cf
 ---
 </div></details>
 
-<details><summary> 3. Confirmation (click to expand) </summary><div>
+<details><summary> 3-0. Confirmation (click to expand) </summary><div>
 
    Fix some values in config files as your setup.
 
@@ -135,7 +135,7 @@ DBHandler: MAC Address: 30:9c:23:ab:70:cf
 ------
 </div></details>
 
-<details><summary> 2.5. Scan (click to expand) </summary><div>
+<details><summary> 3-1. Scan (click to expand) </summary><div>
 
 `YARR/src/doScan_[rd53a/fei4b].sh` can run the scan with uploading database
 
