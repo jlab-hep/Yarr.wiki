@@ -119,7 +119,7 @@ DBHandler: MAC Address: 30:9c:23:ab:70:cf
 ---
 </div></details>
 
-## 3) Scan
+<details><summary> 3. Scan (click to expand) </summary><div>
 
 ### 0. confirmation before scan
    Fix some values in config files as your setup.
@@ -185,3 +185,5 @@ e.g.)
 You can check the results in '127.0.0.1:5000/localdb/' in browser if the viewer is running. [ref](https://github.com/jlab-hep/Yarr/wiki/Viewer)
 
 [More detail](https://github.com/jlab-hep/Yarr/wiki/detailScan).
+
+</div></details>
