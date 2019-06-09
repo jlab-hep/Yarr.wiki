@@ -35,8 +35,6 @@ source dbLogin.sh <account name>
 >* Location where you test
 >* Machine's name
 
-More detail: [here](https://github.com/jlab-hep/Yarr/wiki/dbLogin).
-
 ---
 </div></details>
 
@@ -118,8 +116,6 @@ DBHandler: MAC Address: 30:9c:23:ab:70:cf
 ------
 </div></details>
 
-[More detail](https://github.com/jlab-hep/Yarr/wiki/createConfig).
-
 ---
 </div></details>
 
@@ -186,9 +182,19 @@ e.g.)
 ------
 </div></details>
 
-You can check the results in '127.0.0.1:5000/localdb/' in browser if the viewer is running. [ref](https://github.com/jlab-hep/Yarr/wiki/Viewer)
+You can check the results in '127.0.0.1:5000/localdb/' in browser if the viewer is running. <br>
+(Ref. [About Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Viewer))
 
-[More detail](https://github.com/jlab-hep/Yarr/wiki/detailScan).
+------
+</div></details>
+
+<details><summary> #. More detail </summary><div>
+
+* [About login Database system](https://github.com/jlab-hep/Yarr/wiki/dbLogin)
+
+* [About config creation](https://github.com/jlab-hep/Yarr/wiki/createConfig)
+
+* [About scan with Local DB system](https://github.com/jlab-hep/Yarr/wiki/detailScan)
 
 ------
 </div></details>
