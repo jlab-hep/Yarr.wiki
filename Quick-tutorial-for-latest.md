@@ -155,13 +155,12 @@ You can check the results in '127.0.0.1:5000/localdb/' in browser if the viewer 
 ------
 </div></details>
 
-<details><summary> #. More detail </summary><div>
+------
+
+### More detail
 
 * [About login Database system](https://github.com/jlab-hep/Yarr/wiki/dbLogin)
 
 * [About config creation](https://github.com/jlab-hep/Yarr/wiki/createConfig)
 
 * [About scan with Local DB system](https://github.com/jlab-hep/Yarr/wiki/detailScan)
-
-------
-</div></details>
