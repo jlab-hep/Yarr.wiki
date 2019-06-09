@@ -119,9 +119,8 @@ DBHandler: MAC Address: 30:9c:23:ab:70:cf
 ---
 </div></details>
 
-<details><summary> 3. Scan (click to expand) </summary><div>
+<details><summary> 3. Confirmation (click to expand) </summary><div>
 
-### 0. confirmation before scan
    Fix some values in config files as your setup.
 
   * [info.json](https://github.com/jlab-hep/Yarr/wiki/Test-information) <br>
@@ -133,7 +132,10 @@ DBHandler: MAC Address: 30:9c:23:ab:70:cf
     DO NOT CHANGE SERIAL NUMBER.
     * Chip Id, config, tx/rx channel
 
-### 1. Do a scan
+------
+</div></details>
+
+<details><summary> 3. Scan (click to expand) </summary><div>
 
 `YARR/src/doScan_[rd53a/fei4b].sh` can run the scan with uploading database
 
