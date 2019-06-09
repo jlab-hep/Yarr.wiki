@@ -23,17 +23,20 @@ make -j4
 
 Login DB system by the script `YARR/src/dbLogin.sh` before the scan.
 
+usage)
 ```shell-session
 cd YARR/src
-source dbLogin.sh <account name>   
-  # set account name as you like and answer following questions
+source dbLogin.sh [account name] 
 ```
 > Required information
+>* Account name (anything as you like)
 >* Your name (FirstName LastName)
 >* Your institution
 >* Your identification key (if you want to set)
 >* Location where you test
 >* Machine's name
+>
+> user config file `[account name]_user.json` is created in ${HOME}/.yarr/
 
 ---
 </div></details>
@@ -62,7 +65,7 @@ e.g.)
 -i testRunInfo.json \
 -d
 ```
-> config files are created in YARR/src/configs/[rd53a/fei4b]/[serial number]
+> config files are created in YARR/src/configs/[rd53a/fei4b]/[serial number]/
 >* chip config files    copied from YARR/src/configs/defaults/default_[rd53a/fei4b].json
 >* connectivity.json    
 >* controller.json      copied from [path/to/controller]
