@@ -50,6 +50,8 @@ Create [config files](https://github.com/jlab-hep/Yarr/wiki/config-files) and wr
 
 basic usage)
 ```
+cd configs
+
 ./createConfig.sh \
 -a [rd53a/fei4b] \
 -m [serial number] \
