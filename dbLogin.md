@@ -1,8 +1,15 @@
 ## Login Local DB system
 
 You need to login Local DB system before the readout test to upload test data associated with the user information. <br>
-`YARR/src/dbLogin.sh` can register the user data and create the user config file, and upload test data associated with the user information by loading the user config file. <br>
-It also can register the cite data (where you are testing) and create the cite config file, and upload test data associated with the cite information by loading the cite config file.
+
+`YARR/src/dbLogin.sh` can
+* allow the user to login
+* register the user data 
+* create the user config file: `${HOME}/.yarr/${DBUSER}_user.json`
+* register the site data (where you are testing) 
+* create the site config file: `${HOME}/.yarr/address`
+
+In readout test, user/site data can be upload associated with test data by loading the user/site config file.
 
 usage)
 ```
@@ -12,9 +19,12 @@ source dbLogin.sh [user account name]
 
 ### Login Database system / Create user config / Register user data
 
-`dbLogin.sh` set the environment variable `DBUSER` (`DBUSER` is set to be [user account name]), so you need to login Local DB once when you log in this machine. <br>
+`dbLogin.sh` set the environment variable `DBUSER` to be [user account name]. <br>
+You need to login Local DB once when you log in this machine. <br>
 If there is not your user data in Local DB,
-`dbLogin.sh` can register your user data and create the user config file `${HOME}/.yarr/${DBUSER}_user.json`. <br>
+`dbLogin.sh` can 
+* register your user data
+* create the user config file `${HOME}/.yarr/${DBUSER}_user.json`
 
 <details><summary>flow in the first registration) (click)</summary><div>
 
@@ -28,13 +38,15 @@ If there is not your user data in Local DB,
 
 </div></details>
 
-### Create cite config and Register cite data
+### Create site config and Register site data
 
-If there is not this cite data in Local DB,
-`dbLogin.sh` can register the cite data and create the cite config file `${HOME}/.yarr/address`. <br>
+If there is not this site data in Local DB,
+`dbLogin.sh` can 
+* register the site data
+* create the site config file `${HOME}/.yarr/address`
 
 <details><summary>flow) (click)</summary><div>
 
-![dbLogin flow cite](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/dbLogin_3.png)
+![dbLogin flow site](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/dbLogin_3.png)
 
 </div></details>
