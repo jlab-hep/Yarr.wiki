@@ -4,6 +4,8 @@ This page describes how to upload data into database by scanConsole in YARR.
 
 You can run the scan and upload the results into Local DB by following the steps (click the item to expand the description).
 
+### Procedure
+
 <details><summary> 0. Compile (click to expand) </summary><div>
 <br>
 
