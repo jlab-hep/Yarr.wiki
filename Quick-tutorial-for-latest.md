@@ -127,7 +127,7 @@ cd YARR/src
 e.g.)
 ./doScan_rd53a.sh \
 -m ABC-001 \
--s configs/scan/rd53a/std_digitalscan.json \
+-s configs/scans/rd53a/std_digitalscan.json \
 -d
 ```
 > This script can execute: <br>
