@@ -73,47 +73,8 @@ e.g.)
 
 <details><summary>flow) (click)</summary><div>
 
-```
-cd YARR/src/configs
-./createConfig.sh \
--a rd53a \
--m ABC-001 \
--c 1 \
--r controller/specCfg.json \
--i testRunInfo.json \
--d
-Create rd53a/ABC-001/ABC-001_chip1.json
----------------------
-chip serial number: ABC-001_chip1
----------------------
-Set chipId for chip1... [#(chipId)] 
-# set chipId for each chips and overwrite the chipId field in the chip config file
-0
+![Config Creation](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/config_creation.png)
 
-serial number: ABC-001
-controller config: controller/specCfg.json
-dcs config: testRunInfo.json
-num of chips: 1
-** ABC-001_chip1
-    chip serial number: ABC-001_chip1
-    chipId: 0
- 
-Make sure? [y/n]
-y
-Created config directory rd53a/ABC-001
-Created rd53a/ABC-001/controller.json
-Created rd53a/ABC-001/info.json
-Created rd53a/ABC-001/connectivity.json
-Created ABC-001_chip1.json
-./bin/dbAccessor -C configs/rd53a/ABC-001/connectivity.json 
-DBHandler: Register Component:
-	connecitivity config file : configs/rd53a/ABC-001/connectivity.json
-DBHandler: User Information 
-	User name: Arisa_Kubota
-	Institution: _Titech
-	User identity: default
-DBHandler: MAC Address: 30:9c:23:ab:70:cf
-```
 --> config files are created in YARR/src/configs/rd53a/ABC-001
 
 </div></details>
