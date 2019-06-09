@@ -2,6 +2,13 @@
 
 (basic use procedure)
 
+<details><summary>flow)</summary><div>
+
+![Config Creation](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/config_creation.png)
+
+---
+</div></details>
+
 ```shell-session
 $ cd Yarr/src/configs
 $ ./createConfig.sh -a 'rd53a-or-fei4b' -m 'module-serial-number' -r 'path/to/controllerCfg' -i 'path/to/testInfoCfg' -c 'number of chips'
