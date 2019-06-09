@@ -1,74 +1,40 @@
-(e.x.)
-```shell-session
-$ source dbLogin.sh Arisa
-User Config file is not exist: /home/kubota/.yarr/Arisa_user.json
- 
-Enter your name (<first name> <last name>) or 'exit' ... 
-> Arisa Kubota
- 
-Enter your institution (ABC Laboratory) or 'exit' ... 
-> Tokyo Institute of Technology
- 
-You can set the identification key (e.x. nickname, SW version you use ...)
-Do you want to set the identification key? [y/n]
-    y => continue to set the identification key
-    n => set the identification key 'default'
-> n
- 
-Logged in User Information
-  Account: Arisa
-  Name: Arisa_Kubota
-  Institution: Tokyo_Institute_of_Technology
-  Identity: default
- 
-Are you sure that's correct? [y/n]
-> y
- 
-DBHandler: Login user: 
-	account: Arisa
+## Login Local DB system
 
-DBHandler: Register user's information: 
-	user name : Arisa_Kubota
-	institution : Tokyo_Institute_of_Technology
-	user identity : default
+You need to login Local DB system before the readout test to upload test data associated with the user information. <br>
+`YARR/src/dbLogin.sh` can register the user data and create the user config file, and upload test data associated with the user information by loading the user config file. <br>
+It also can register the cite data (where you are testing) and create the cite config file, and upload test data associated with the cite information by loading the cite config file.
 
-Create User Config file: /home/kubota/.yarr/Arisa_user.json
- 
-DBHandler: Register this MAC address XX:XX:XX:XX:XX:XX ... 
-	Input institution's name > Tokyo Institute of Technology
-	Input machine's name > lazulite
-
-DBHandler: Register site 
-	Address: XX:XX:XX:XX:XX:XX
-	Institution: Tokyo_Institute_of_Technology
-	Name: lazulite
+usage)
+```
+cd YARR/src
+source dbLogin.sh [user account name]
 ```
 
-<details><summary>(second login) (click)</summary><div>
+### Login Database system / Create user config / Register user data
 
-```
-User Config file is exist: /home/kubota/.yarr/Arisa_user.json
- 
-Logged in User Information
-  Account: Arisa
-  Name: Arisa_Kubota
-  Institution: Tokyo_Institute_of_Technology
-  Identity: default
- 
-Are you sure that's correct? [y/n]
-> y
- 
-DBHandler: Login user: 
-	account: Arisa
+`dbLogin.sh` set the environment variable `DBUSER` (`DBUSER` is set to be [user account name]), so you need to login Local DB once when you log in this machine. <br>
+If there is not your user data in Local DB,
+`dbLogin.sh` can register your user data and create the user config file `${HOME}/.yarr/${DBUSER}_user.json`. <br>
 
-DBHandler: Register user's information: 
-	user name : Arisa_Kubota
-	institution : Tokyo_Institute_of_Technology
-	user identity : default
+<details><summary>flow in the first registration) (click)</summary><div>
 
-DBHandler: Already exist, exit.
-Create User Config file: /home/kubota/.yarr/Arisa_user.json
-```
+![dbLogin flow user 1](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/dbLogin_1.png)
 
----
+</div></details>
+
+<details><summary>flow from the second time) (click)</summary><div>
+
+![dbLogin flow user 2](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/dbLogin_2.png)
+
+</div></details>
+
+### Create cite config and Register cite data
+
+If there is not this cite data in Local DB,
+`dbLogin.sh` can register the cite data and create the cite config file `${HOME}/.yarr/address`. <br>
+
+<details><summary>flow) (click)</summary><div>
+
+![dbLogin flow cite](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/dbLogin_3.png)
+
 </div></details>
