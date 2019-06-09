@@ -71,9 +71,9 @@ e.g.)
 ```
 > config files are created in YARR/src/configs/[rd53a/fei4b]/[serial number]/
 >* chip config files    copied from YARR/src/configs/defaults/default_[rd53a/fei4b].json
->* connectivity.json    
->* controller.json      copied from [path/to/controller]
->* info.json            copied from [path/to/DCSconfig]
+>* `connectivity.json`   
+>* `controller.json`      copied from [path/to/controller]
+>* `info.json`            copied from [path/to/DCSconfig]
 
 <details><summary>flow) (click)</summary><div>
 
