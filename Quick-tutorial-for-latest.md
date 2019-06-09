@@ -42,6 +42,12 @@ e.g.) source dbLogin.sh Arisa
 >
 > user config file `[account name]_user.json` is created in ${HOME}/.yarr/
 
+<details><summary>flow) (click)</summary><div>
+
+![dbLogin flow user 1](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/dbLogin_1.png)
+
+</div></details>
+
 ---
 </div></details>
 
