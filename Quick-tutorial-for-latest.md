@@ -186,4 +186,5 @@ You can check the results in '127.0.0.1:5000/localdb/' in browser if the viewer 
 
 [More detail](https://github.com/jlab-hep/Yarr/wiki/detailScan).
 
+------
 </div></details>
