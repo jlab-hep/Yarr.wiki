@@ -28,7 +28,9 @@ Login DB system by the script `YARR/src/dbLogin.sh` before the scan.
 usage)
 ```shell-session
 cd YARR/src
+# set [account name] anything as you like.
 source dbLogin.sh [account name] 
+e.g.) source dbLogin.sh Arisa
 ```
 > Required information
 >* Account name (anything as you like)
