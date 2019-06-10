@@ -16,7 +16,7 @@ Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
 ## assembly
 * stage 
 
-  The assembly stage of this module.
+  The assembly stage of this module. <br>
   Put the keyword from the list: 
 
   <details><summary>${HOME}/.yarr/database.json</summary><div>
@@ -43,7 +43,7 @@ Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
 ## environments 
 * key
 
-  The key of the environment the user wants to upload the data while scanning into DB.
+  The environmental key the user wants to upload the data in scanning into DB. <br>
   Put the keyword from the list:
 
   <details><summary>${HOME}/.yarr/database.json</summary><div>
@@ -67,10 +67,10 @@ Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
 
 * path or value
 
-  It is possible to upload the environmental data written in [the fixed format](https://github.com/jlab-hep/Yarr/wiki/DCS-information) automatically by setting { "path": path/to/data }. <br>
-  It is also possible to upload only the data immediately before the test start by setting { "value": ### }.
+  It is possible to upload the environmental data written in [the fixed format](https://github.com/jlab-hep/Yarr/wiki/DCS-information) by setting { "path": path/to/data }. <br>
+  It is also possible to upload only the data by setting { "value": ### }.
   
-* description
+* description and num
 
   The description including the unit. <br>
-  If there are same key but different data, separate them with different description.
+  If there are same key but different data, separate them with different description/num.
