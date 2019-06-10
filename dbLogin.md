@@ -18,7 +18,7 @@ cd YARR/src
 source dbLogin.sh [user account name]
 ```
 
-### Login Database system / Create user config / Register user data
+### 1. Login Database system / Create user config / Register user data
 
 `dbLogin.sh` set the environment variable `DBUSER` to be [user account name]. <br>
 You need to login Local DB once when you log in this machine. <br>
@@ -46,7 +46,7 @@ If there is not your user data in Local DB,
 
 </div></details>
 
-### Create site config and Register site data
+### 2. Create site config and Register site data
 
 If there is not this site data in Local DB,
 `dbLogin.sh` can 
@@ -59,7 +59,21 @@ If there is not this site data in Local DB,
 
 </div></details>
 
-### Create database config
+### 3. Create database config
+
+`dbLogin.sh` can 
+* create database config file `${HOME}/.yarr/database.json` (overwrite if the file already exists.)
+
+There are parameter lists in `database.json`
+* stage list
+  You can upload test data with the production stage name from this list. 
+* environmental key list
+  You can upload test data with DCS data from this list
+* component list
+  You can register component from this list
+
+You can add items into the lists to register the items into Local DB,
+but the items will be disabled in Viewer Application.
 
 <details><summary>database config file (click)</summary><div>
 
