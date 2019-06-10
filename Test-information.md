@@ -65,6 +65,10 @@ Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
   ---
   </div></details>
 
+* status
+  
+  Set "enabled" to upload the environmental data.
+
 * path or value
 
   It is possible to upload the environmental data written in [the fixed format](https://github.com/jlab-hep/Yarr/wiki/DCS-information) by setting { "path": path/to/data }. <br>
