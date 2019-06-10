@@ -8,7 +8,6 @@
   * [Login DB system](https://github.com/jlab-hep/Yarr/wiki/dbLogin)
   * [Config creation](https://github.com/jlab-hep/Yarr/wiki/config-files)
   * [DCS registration](https://github.com/jlab-hep/Yarr/wiki/DCS-information)
-  * [Register Component (in edit)](https://github.com/jlab-hep/Yarr/wiki/Register-Component)
 
 * [LocalDB tools](https://github.com/jlab-hep/Yarr/wiki/LocalDB-tools)
   * [Viewer(web interface)](https://github.com/jlab-hep/Yarr/wiki/Viewer)
