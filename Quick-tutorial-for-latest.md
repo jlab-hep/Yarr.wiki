@@ -191,6 +191,6 @@ There are `"status": "done"` in `data/last_scan/dcs_cache.json` if the registrat
 
 * [About login Database system](https://github.com/jlab-hep/Yarr/wiki/dbLogin)
 
-* [About config creation](https://github.com/jlab-hep/Yarr/wiki/createConfig)
+* [About config creation](https://github.com/jlab-hep/Yarr/wiki/config-files)
 
 * [About scan with Local DB system](https://github.com/jlab-hep/Yarr/wiki/detailScan)
