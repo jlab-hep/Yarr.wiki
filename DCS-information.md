@@ -4,6 +4,9 @@ Prepare the environmental dat file or json file to upload DCS data in scan into 
 
 ## A. Environmental Dat File
 Prepare the environmental dat file written in this format.
+
+![DCS data](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/dcs_file.png)
+
 ```
 %Y-%m-%dT%H:%M:%S DCS_value
 ```
