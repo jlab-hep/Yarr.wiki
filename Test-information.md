@@ -2,6 +2,9 @@
 
 Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
 
+![DCS config](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/dcs_config.png)
+>* key: keyword of the environmental item
+
 ```
 {
     "assembly": {
