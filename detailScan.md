@@ -2,9 +2,20 @@
 <details><summary>Scan procedure (click)</summary><div>
 
 ```shell-session
-$ ./bin/scanConsole -r <controller> -c <connectivity> -s <scan> -p -W -I <environment info> 
+./bin/scanConsole \
+-r [controller config] \
+-c [connectivity config] \
+-s [scan config] \
+-p -W \
+-I [environment info]
+
 e.g.) 
-$ ./bin/scanConsole -r configs/rd53a/ABC-001/controller.json -c configs/rd53a/ABC-001/connectivity.json -s configs/scans/rd53a/std_digitalscan.json -p -W -I configs/rd53a/ABC-001/info.json
+./bin/scanConsole \
+-r configs/rd53a/ABC-001/controller.json \
+-c configs/rd53a/ABC-001/connectivity.json \
+-s configs/scans/rd53a/std_digitalscan.json \
+-p -W \
+-I configs/rd53a/ABC-001/info.json
 ``` 
 ---
 </div></details>
