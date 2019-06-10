@@ -1,11 +1,8 @@
 # Check points
 
-<details><summary>connectivity.json (click)</summary><div>
+connectivity.json) <br>
 
 ![Connectivity config](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/connectivity_config.png)
-
-</div></details>
-
 
 ### 1. Module information
   **requirements**
