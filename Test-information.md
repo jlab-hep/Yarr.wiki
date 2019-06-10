@@ -6,11 +6,12 @@ Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
 >* assembly
 >   * stage: production stage of the test 
 >* environments
->   * key*: keyword of the environmental item
->   * num*: the order of environmental keyword
->   * description*: description + unit of the environmental keyword
+>   * key: keyword of the environmental item
+>   * num: the order of environmental keyword
+>   * description: description + unit of the environmental keyword
 >   * path/value: path to the environmental dat file, or the environmental data by setting manually
->   * status*: enabled/disabled to register DCS data
+>   * status: enabled/disabled to register DCS data
+>   * margin(option): time margin[s] 
 
 ## assembly
 * stage 
