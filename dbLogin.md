@@ -83,6 +83,6 @@ but the items will be disabled in Viewer Application.
 <br>
 
 `${HOME}/.yarr/database.json`) <br>
-![dbLogin flow user 2](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/database_config.png)
+![database config](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/database_config.png)
 
 </div></details>
