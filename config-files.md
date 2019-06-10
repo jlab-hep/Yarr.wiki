@@ -27,24 +27,24 @@ e.g.)
 * YARR/src/configs
   * rd53a or fei4b
     * serial number
-      * <serial number>_chip#.json : config file for chip
+      * [serial number]_chip#.json : config file for chip
       * connectivity.json          : connectivity config file
       * controller.json            : controller config file (default is copied from specCfg.json)
       * info.json                  : test information config file
-      * <backup>                   : backup directory
+      * [backup]                   : backup directory
 
 ## config files
 
 * [connectivity.json](https://github.com/jlab-hep/Yarr/wiki/Connectivity)
 * controller.json : copied from `YARR/src/configs/controller/*.json`
-* [serial number]\_chip#.json : copied from `configs/defaults/default_<asic>.json` and changed chipId and name
+* [serial number]\_chip#.json : copied from `configs/defaults/default_[asic].json` and changed chipId and name
 
   ```
   {
       "ASIC": {
           "Parameter": {
               "ChipId": #,
-              "Name": "<serial number>_chip1"
+              "Name": "[serial number]_chip1"
           }
       }
   }
