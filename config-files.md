@@ -59,7 +59,9 @@ e.g.)
 
 ## Tools
 
-* `YARR/src/config/createConfig.sh`
+### createConfig.sh
+
+`YARR/src/config/createConfig.sh`
 
 <details><summary>basic usage (click)</summary><div>
 
