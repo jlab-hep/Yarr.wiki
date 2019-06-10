@@ -1,3 +1,5 @@
+
+***
 This page describes how to upload data into database by scanConsole in YARR.
 
 ![Scan and Upload](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/scan_upload.png)
@@ -17,7 +19,8 @@ cd src
 git checkout devel-localdb
 make -j4
 ```
----
+
+***
 </div></details>
 
 <details><summary> 1. Login DB system (click to expand) </summary><div>
@@ -48,7 +51,7 @@ e.g.) source dbLogin.sh Arisa
 
 </div></details>
 
----
+***
 </div></details>
 
 <details><summary> 2. Create config files (click to expand) </summary><div>
@@ -91,7 +94,7 @@ e.g.)
 
 </div></details>
 
----
+***
 </div></details>
 
 <details><summary> 3-0. Confirmation (click to expand) </summary><div>
@@ -108,7 +111,7 @@ e.g.)
     DO NOT CHANGE SERIAL NUMBER.
     * Chip Id, config, tx/rx channel
 
-------
+***
 </div></details>
 
 <details><summary> 3-1. Scan (click to expand) </summary><div>
@@ -158,13 +161,14 @@ e.g.)
 -p -W \
 -I configs/rd53a/ABC-001/info.json
 ``` 
-------
+
+***
 </div></details>
 
 You can check the results in '127.0.0.1:5000/localdb/' in browser if the viewer is running. <br>
 (Ref. [About Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Viewer))
 
-------
+***
 </div></details>
 
 ------
