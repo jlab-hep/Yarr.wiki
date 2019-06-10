@@ -50,14 +50,17 @@ Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
   ```
   {
       "environment": [
-          "lv",
-          "hv",
-          "lv_current",
+          "vddd_voltage",
+          "vddd_current",
+          "vdda_voltage",
+          "vdda_current",
+          "hv_voltage",
           "hv_current",
-          "temperture"
+          "temperature"
       ],
   } 
   ```
+
   ---
   </div></details>
 
