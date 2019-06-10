@@ -22,6 +22,12 @@ e.g.)
 -d
 ```
 
+<details><summary>flow (click)</summary><div>
+
+![Config Creation](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/config_creation.png)
+
+</div></details>
+
 ## structure
 
 * YARR/src/configs
@@ -53,19 +59,12 @@ e.g.)
 
 ## Tools
 
-**usage of createConfig.sh**
+* `YARR/src/config/createConfig.sh`
 
-(basic use procedure)
-
-<details><summary>flow (click)</summary><div>
-
-![Config Creation](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/config_creation.png)
-
----
-</div></details>
+<details><summary>basic usage (click)</summary><div>
 
 ```shell-session
-cd Yarr/src/configs
+cd YARR/src/configs
 ./createConfig.sh \
 -a [rd53a-or-fei4b] \
 -m [module-serial-number] \
@@ -106,12 +105,14 @@ Created ABC-001_chip1.json
 ```
 ---
 
+</div></details>
+
 <details><summary>component registration (click)</summary><div>
 
 `./createConfig.sh` with option `-d` can register component data after config creation
 
 ```
-cd Yarr/src/configs
+cd YARR/src/configs
 ./createConfig.sh \
 -a [rd53a-or-fei4b] \
 -m [module-serial-number] \
@@ -168,7 +169,7 @@ DBHandler: MAC Address: XX:XX:XX:XX:XX:XX
 `./createConfig.sh` can reset chip config files based on existing connectivity.json and chip config files
 
 ```
-cd Yarr/src/configs
+cd YARR/src/configs
 ./createConfig.sh \
 -a [rd53a/fei4b] \
 -m [module-serial-number]
@@ -190,7 +191,7 @@ Reset ABC-001_chip1.json                  <--- chipId and name refers to existin
 `./createConfig.sh -R` can recreate config files (reset all config files and settings)
 
 ```
-cd Yarr/src/configs
+cd YARR/src/configs
 ./create_config.sh \
 -a [rd53a/fei4b] \
 -m [module-serial-number] \
