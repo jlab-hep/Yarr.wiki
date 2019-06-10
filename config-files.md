@@ -1,6 +1,6 @@
 `YARR/src/configs/createConfig.sh` can create config files and write component data into database.
 
-basic usage)
+usage)
 ```
 cd YARR/src/configs
 
