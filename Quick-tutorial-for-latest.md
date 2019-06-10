@@ -183,7 +183,6 @@ usage)
 
 There are `"status": "done"` in `data/last_scan/dcs_cache.json` if the registration is succeeded.
 
-***
 </div></details>
 
 ------
