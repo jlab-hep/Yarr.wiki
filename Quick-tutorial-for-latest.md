@@ -171,6 +171,21 @@ You can check the results in '127.0.0.1:5000/localdb/' in browser if the viewer 
 ***
 </div></details>
 
+<details><summary> 3-2. Register DCS (click to expand) </summary><div>
+<br>
+
+`YARR/src/bin/dbAccessor` can register DCS after scan.
+
+usage)
+```
+./bin/dbAccessor -E data/last_scan/dcs_cache.json
+```
+
+There are `"status": "done"` in `data/last_scan/dcs_cache.json` if the registration is succeeded.
+
+***
+</div></details>
+
 ------
 
 ### More detail
