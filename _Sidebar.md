@@ -5,7 +5,8 @@
 * [Installation](https://github.com/jlabhep/Yarr/wiki/Installation)
 
 * [Local DB SW in YARR](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
-  * [Config files](https://github.com/jlab-hep/Yarr/wiki/config-files)
+  * [Login DB system](https://github.com/jlab-hep/Yarr/wiki/dbLogin)
+  * [Config creation](https://github.com/jlab-hep/Yarr/wiki/config-files)
   * [DCS registration](https://github.com/jlab-hep/Yarr/wiki/DCS-information)
   * [Register Component (in edit)](https://github.com/jlab-hep/Yarr/wiki/Register-Component)
 
