@@ -1,9 +1,7 @@
-# (in edit)
-
 Prepare the environmental dat file or json file to upload DCS data in scan into DB.
 
-## A. Environmental Dat File
-Prepare the environmental dat file written in this format.
+## 1. Environmental Data File
+Prepare the environmental dat/csv file written in this format.
 
 ![DCS data](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/dcs_file.png)
 >* lines
@@ -19,7 +17,9 @@ Prepare the environmental dat file written in this format.
 >   * set# and val# are float number <br>
 >   * values are separated by commas in csv file, and by en space in dat file 
 
-And set path to dat file for the DCS key in json file.
+## 2. Environmental Config File
+
+Set path to dat file for the DCS key in json file.
 
 <details><summary>info.json (click)</summary><div>
 
@@ -32,4 +32,13 @@ And set path to dat file for the DCS key in json file.
 
 </div></details>
 
-DCS data while scanning (from one minute before the start of the scan to the finish of the scan) will be uploaded into DB by scanConsole with option `-I path/to/info.json` if the key of DCS has been registered in DB.
+## 2. Register DCS 
+
+```
+cd Yarr/src
+./doScan_[fei4b/rd53a].sh -m [serial number] -s [scan config] -d
+~~~ scan ~~~
+./bin/dbAccessor -E data/last_scan/dcs_cache.json
+```
+
+DCS data while scanning will be uploaded into Local DB.
