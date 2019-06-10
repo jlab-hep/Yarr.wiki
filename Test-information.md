@@ -3,27 +3,14 @@
 Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
 
 ![DCS config](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/dcs_config.png)
->* key: keyword of the environmental item
-
-```
-{
-    "assembly": {
-        "stage": "Testing",                    # assembly stage of this module
-    },
-    "environments": [
-        {
-            "key": "lv",                        # key word of the environment item
-            "path": "/tmp/lv.dat",              # path to the environment dat file
-            "description": "Low voltage [V]"    # description + unit
-        },
-        {
-            "key": "lv_current",                      # key word of the environment item
-            "value": "1.0",                           # value of the environment item
-            "description": "Low voltage current [A]"  # description + unit
-        }
-    ]
-}
-```
+>* assembly
+>   * stage: production stage of the test 
+>* environments
+>   * key*: keyword of the environmental item
+>   * num*: the order of environmental keyword
+>   * description*: description + unit of the environmental keyword
+>   * path/value: path to the environmental dat file, or the environmental data by setting manually
+>   * status*: enabled/disabled to register DCS data
 
 ## assembly
 * stage 
