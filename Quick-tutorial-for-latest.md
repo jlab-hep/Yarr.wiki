@@ -1,5 +1,4 @@
 
-***
 This page describes how to upload data into database by scanConsole in YARR.
 
 ![Scan and Upload](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/scan_upload.png)
