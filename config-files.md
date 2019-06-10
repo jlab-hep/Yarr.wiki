@@ -35,95 +35,21 @@ e.g.)
 
 ## config files
 
-<details><summary>connectivity.json (click)</summary><div>
+* [connectivity.json](https://github.com/jlab-hep/Yarr/wiki/Connectivity)
+* controller.json : copied from `YARR/src/configs/controller/*.json`
+* [serial number]_chip#.json : copied from default_<asic>.json and changed chipId and name
 
-```
-{
-    "module": {
-        "serialNumber": "'module-serial-number'",
-        "componentType": "Module"
-    },
-    "chipType": "RD53A",
-    "chips": [
-        {
-            "serialNumber": "'module-serial-number'_chip1",
-            "componentType": "Front-end Chip",
-            "chipId": 1,
-            "config": "configs/rd53a/'module-serial-number'/'module-serial-number'_chip1.json",
-            "tx": 'tx_fix',
-            "rx": 'rx_start'
-        },
-        {
-            "serialNumber": "'module-serial-number'_chip2",
-            "componentType": "Front-end Chip",
-            "chipId": 2,
-            "config": "configs/rd53a/'module-serial-number'/'module-serial-number'_chip2.json",
-            "tx": 'tx_fix',
-            "rx": 'rx_start'+1
-        },
-        {
-            "serialNumber": "'module-serial-number'_chip3",
-            "componentType": "Front-end Chip",
-            "chipId": 3,
-            "config": "configs/rd53a/'module-serial-number'/'module-serial-number'_chip3.json",
-            "tx": 'tx_fix',
-            "rx": 'rx_start'+2
-        },
-        {
-            "serialNumber": "'module-serial-number'_chip4",
-            "componentType": "Front-end Chip",
-            "chipId": 4,
-            "config": "configs/rd53a/'module-serial-number'/'module-serial-number'_chip4.json",
-            "tx": 'tx_fix',
-            "rx": 'rx_start'+3
-        }
-    ]
-}
-```
----
-</div></details>
-
-<details><summary>controller.json (click)</summary><div>
-
-Make it by copying specCfg.json in default.
-
-```
-{
-    "ctrlCfg" : {
-        "type": "spec",
-        "cfg" : {
-            "specNum" : 0,
-            "spiConfig" : 541200,
-            "autoZero" : {
-                "word" : 1549575846,
-                "interval" : 500
-            },
-            "cmdPeriod" : 6.25e-9
-        }
-    }
-}
-```
----
-</div></details>
-
-<details><summary> [serial number]_chip#.json (click) </summary><div>
-
-Chip config is copied from default_<asic>.json and changed chipId and name:
-
-```
-{
-    "ASIC": {
-        "Parameter": {
-            "ChipId": #,
-            "Name": "<serial number>_chip1"
-        }
-    }
-}
-```
----
-</div></details>
-
-<details><summary>info.json (click)</summary><div>
+  ```
+  {
+      "ASIC": {
+          "Parameter": {
+              "ChipId": #,
+              "Name": "<serial number>_chip1"
+          }
+      }
+  }
+  ```
+* info.json 
 Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
 
 ```
@@ -145,5 +71,3 @@ Make it to suit test environment. (ref. `Yarr/src/configs/testRunInfo.json`)
     ]
 }
 ```
----
-</div></details>
