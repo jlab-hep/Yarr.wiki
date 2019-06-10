@@ -19,7 +19,7 @@ Prepare the environmental dat/csv file written in this format.
 
 ## 2. Environmental Config File
 
-Set path to dat file for the DCS key in json file.
+Set path to dat file for the DCS key in json file `YARR/src/configs/[fei4b/rd53a]/[serial number]/info.json`.
 
 <details><summary>info.json (click)</summary><div>
 
@@ -35,7 +35,7 @@ Set path to dat file for the DCS key in json file.
 ## 2. Register DCS 
 
 ```
-cd Yarr/src
+cd YARR/src
 ./doScan_[fei4b/rd53a].sh -m [serial number] -s [scan config] -d
 ~~~ scan ~~~
 ./bin/dbAccessor -E data/last_scan/dcs_cache.json
