@@ -1,6 +1,8 @@
 # Welcome to wiki for Database for YARR!
 
-**We have Sent merge request to YARR/devel!**
+**We have another official 'LocalDB for YARR' branch!**
+https://gitlab.cern.ch/YARR/YARR/tree/devel-localdb
+
 
 ## Production tags
 |Tag|Version|Date|Describe|
