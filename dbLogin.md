@@ -3,19 +3,14 @@
 You need to login Local DB system before the readout test to upload test data associated with the user information. <br>
 
 `YARR/src/dbLogin.sh` can
-* allow the user to login
-* register the user data 
 * create the user config file: `${HOME}/.yarr/${DBUSER}_user.json`
-* register the site data (where you are testing) 
-* create the site config file: `${HOME}/.yarr/address`
-* create the database config file: `${HOME}/.yarr/database.json`
 
 In readout test, user/site data can be upload associated with test data by loading the user/site config file.
 
 usage)
 ```
 cd YARR/src
-source dbLogin.sh [user account name]
+./dbLogin.sh [user account name]
 ```
 
 ## a) Login Database system / Create user config / Register user data
