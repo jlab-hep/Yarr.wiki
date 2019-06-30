@@ -3,16 +3,22 @@ This page describes how to install libraries for using Local DB system in scan b
 # Pre Requirements
   * centOS7
   * user account who is authorized for sudo in computer
-
-# Requirements
   * git         
-  ```
+  ```bash
   sudo yum install git
   ```
-  * YARR SW    
+  * net-tools
+  ```bash
+  sudo yum install net-tools
   ```
+  * YARR SW    
+  ```bash
   git clone https://gitlab.cern.ch/YARR/YARR.git
   git checkout devel-localdb
+  ```
+  * Local DB Tools
+  ```bash
+  
   ```
 # Libraries
   * Required libraries for Local Database system: [check](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
