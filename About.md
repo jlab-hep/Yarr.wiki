@@ -10,30 +10,30 @@ These requirements will be not set by the setting scripts so user have to prepar
 ### Requirements
 These requirements will be set by the setting scripts.
 * YARR+Local DB
-  ** epel-release.noarch
-  ** centos-release-scl.noarch
-  ** bc.x86_64
-  ** rh-mongodb36-mongo-cxx-driver-devel.x86_64 (v3.2.0)
-  ** rh-mongodb36-boost-devel.x86_64
-  ** mongodb-org.x86_64
-  ** devtoolset-7.x86_64
-  ** gnuplot.x86_64
-  ** openssl-devel
+  * epel-release.noarch
+  * centos-release-scl.noarch
+  * bc.x86_64
+  * rh-mongodb36-mongo-cxx-driver-devel.x86_64 (v3.2.0)
+  * rh-mongodb36-boost-devel.x86_64
+  * mongodb-org.x86_64
+  * devtoolset-7.x86_64
+  * gnuplot.x86_64
+  * openssl-devel
 * Viewer Application
-  ** wget.x86_64
-  ** epel-release.noarch
-  ** centos-release-scl.noarch
-  ** bc.x86_64
-  ** mongodb-org.x86_64 (v3.6.3)
-  ** devtoolset-7.x86_64
-  ** gnuplot.x86_64
-  ** python.x86_64
-  ** httpd.x86_64
-  ** python36
-  ** python36-devel
-  ** python36-pip
-  ** python36-tkinter
-  ** PyROOT for making plots by the Viewer
+  * wget.x86_64
+  * epel-release.noarch
+  * centos-release-scl.noarch
+  * bc.x86_64
+  * mongodb-org.x86_64 (v3.6.3)
+  * devtoolset-7.x86_64
+  * gnuplot.x86_64
+  * python.x86_64
+  * httpd.x86_64
+  * python36
+  * python36-devel
+  * python36-pip
+  * python36-tkinter
+  * PyROOT for making plots by the Viewer
 
 ### About mongo DB server 3.6.3
 * [The MongoDB 3.6 Manual](https://docs.mongodb.com/v3.6/)
