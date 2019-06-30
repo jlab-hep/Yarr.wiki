@@ -24,9 +24,27 @@ This page describes how to install libraries for using Local DB system in scan b
   * Required libraries for Local Database system: [check](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
   * Required libraries for Viewer Application: [check](https://github.com/jlabhep/Yarr/wiki/Web-interface)
 
-  ## (a) Automatic installation by the installer
+  ## (a) Automatic setting
 
-  Libraries can be installed by the installer: `db_install.sh`
+  Some setting scripts can install libraries and set environments on the server.
+
+  * For DB Server
+  setup_db_server.sh<br>
+  ... install libraries, open firewall port, initialize Local DB by default data set, and start MongoDB service
+  required user account who is authorized for sudo in computer
+  ```bash
+  $ git clone https://github.com/jlab-hep/localDB-tools.git
+  $ cd localDB-tools/setting
+  $ sudo ./setup_db_server.sh
+  Local DB Server IP address: XXX.XXX.XXX.XXX
+  
+  Are you sure that's correct? [y/n]
+  y                                   # Answer here
+
+  [sudo] password for ${USER}: XXXXXX # Enter password
+  ---> process will be proceed
+  ```
+
 
   usage) required user account who is authorized for sudo in computer
   ```
