@@ -1,4 +1,4 @@
-### Supported OS by the Wiki
+### OS supported by the Wiki
 * centOS7
 
 ### Pre Requirements
