@@ -13,16 +13,14 @@ This page describes how to install libraries for using Local DB system in scan b
   ```
 
 # Libraries
-  * Required libraries for Local Database system: [check](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
-  * Required libraries for Viewer Application: [check](https://github.com/jlabhep/Yarr/wiki/Web-interface)
 
   ## (a) Automatic setting
 
   Some setting scripts can install libraries and set environments on the server.
 
   * For DB Server
-
-    * `localDB-tools/setting/setup_db_server.sh` 
+    * [Detail Required Libraries](https://github.com/jlabhep/Yarr/wiki/Web-interface)
+    * Installer: `localDB-tools/setting/setup_db_server.sh` 
 
       install libraries, open firewall port, initialize Local DB by default data set, and start MongoDB service <br>
       <span style="color:red">required user account who is authorized for sudo in computer</span>
@@ -61,8 +59,8 @@ This page describes how to install libraries for using Local DB system in scan b
       ```
 
   * For DAQ Server
-
-    * YARR/localdb/setup_db_yarr.sh`
+    * [Detail Required Libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
+    * Installer: `YARR/localdb/setup_db_yarr.sh`
 
       install libraries, make cache directory, and make database config files
       ```bash
