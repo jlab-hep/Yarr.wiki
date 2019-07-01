@@ -11,15 +11,7 @@ This page describes how to install libraries for using Local DB system in scan b
   ```bash
   sudo yum install net-tools
   ```
-  * YARR SW    
-  ```bash
-  git clone https://gitlab.cern.ch/YARR/YARR.git
-  git checkout devel-localdb
-  ```
-  * Local DB Tools
-  ```bash
-  
-  ```
+
 # Libraries
   * Required libraries for Local Database system: [check](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
   * Required libraries for Viewer Application: [check](https://github.com/jlabhep/Yarr/wiki/Web-interface)
@@ -29,21 +21,51 @@ This page describes how to install libraries for using Local DB system in scan b
   Some setting scripts can install libraries and set environments on the server.
 
   * For DB Server
-  setup_db_server.sh<br>
-  ... install libraries, open firewall port, initialize Local DB by default data set, and start MongoDB service
-  required user account who is authorized for sudo in computer
-  ```bash
-  $ git clone https://github.com/jlab-hep/localDB-tools.git
-  $ cd localDB-tools/setting
-  $ sudo ./setup_db_server.sh
-  Local DB Server IP address: XXX.XXX.XXX.XXX
-  
-  Are you sure that's correct? [y/n]
-  y                                   # Answer here
 
-  [sudo] password for ${USER}: XXXXXX # Enter password
-  ---> process will be proceed
-  ```
+    * setup_db_server.sh 
+
+      install libraries, open firewall port, initialize Local DB by default data set, and start MongoDB service <br>
+      <span style="color:red">required user account who is authorized for sudo in computer</span>
+      ```bash
+      $ git clone https://github.com/jlab-hep/localDB-tools.git
+      $ cd localDB-tools/setting
+      $ sudo ./setup_db_server.sh
+      Local DB Server IP address: XXX.XXX.XXX.XXX
+      
+      Are you sure that's correct? [y/n]
+      y
+      # Answer here  
+    
+      [sudo] password for ${USER}: XXXXXX
+      # Enter password
+      # ---> process will be proceed
+      ```
+    * start_viewer.sh 
+
+      create the config file and start Viewer Application
+      ```bash
+      $ cd localDB-tools/setting
+      $ ./start_viewer.sh [-i ip address] [-p port]
+      # set ip address and port where MongoDB is running
+      # if you run the Viewer Application in the server
+      # different from the one MongoDB is running
+      Local DB Server IP address: XXX.XXX.XXX.XXX
+      Local DB Server port: XXXXX
+
+      Are you sure that's correct? [y/n]
+      y
+      # Answer here
+      # ---> start the Viewer Application
+      # ---> you can check the page in the local web browser
+      #      by accessing http://localhost:5000/localdb/
+      ```
+
+  * For DAQ Server
+
+    * setup_db_server.sh 
+
+      install libraries, open
+
 
 
   usage) required user account who is authorized for sudo in computer
