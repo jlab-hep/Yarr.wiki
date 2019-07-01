@@ -82,7 +82,7 @@ Server has startup warnings:
 ```
 
 ### 4) Advance
-PyROOT is required for displaying plots in browser:
+- PyROOT is required for displaying plots in browser:
 ```bash
 # 1. Check if PyROOT is available
 $ for ii in 1 2 3 4; \
@@ -121,9 +121,28 @@ done
 PyROOT is available
 ```
 
+- apache is required for accessing Viewer from another machine
+```bash
+# 1. Install libraries
+$ sudo yum install -y httpd.x86_64
 
+# 2. Setup http protocol
+$ sudo /usr/sbin/setsebool -P httpd_can_network_connect 1
+$ cp ${db_tools_dir}/scripts/apache/config.conf /etc/httpd/conf.d/localDB-tools.conf
 
+# 3. Open port
+$ sudo firewall-cmd --add-service=http --permanent
+$ sudo firewall-cmd --reload
+$ sudo firewall-cmd --zone=public --add-port=5000/tcp --permanent
+$ sudo firewall-cmd --reload
 
+# 4. Start service
+$ sudo systemctl start httpd
+$ sudo systemctl enable httpd
+
+# 5. Confirm if the setting was successful
+---> Access "http://<ip address>:5000/" and Local DB Viewer page should be displayed on browser from another machine.
+```
 
 ## For DAQ Server
 
