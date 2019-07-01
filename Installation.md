@@ -22,7 +22,7 @@ This page describes how to install libraries for using Local DB system in scan b
 
   * For DB Server
 
-    * setup_db_server.sh 
+    * `localDB-tools/setting/setup_db_server.sh` 
 
       install libraries, open firewall port, initialize Local DB by default data set, and start MongoDB service <br>
       <span style="color:red">required user account who is authorized for sudo in computer</span>
@@ -40,7 +40,7 @@ This page describes how to install libraries for using Local DB system in scan b
       # Enter password
       # ---> process will be proceed
       ```
-    * start_viewer.sh 
+    * `localDB-tools/setting/start_viewer.sh`
 
       create the config file and start Viewer Application
       ```bash
@@ -62,10 +62,18 @@ This page describes how to install libraries for using Local DB system in scan b
 
   * For DAQ Server
 
-    * setup_db_server.sh 
+    * YARR/localdb/setup_db_yarr.sh`
 
-      install libraries, open
+      install libraries, make cache directory, and make database config files
+      ```bash
+      $ git clone https://gitlab.cern.ch/YARR/YARR.git
+      $ cd YARR
+      $ git checkout devel-localdb    
+      $ cd localdb
+      $ sudo ./setting_db_yarr.sh
+     ```
 
+TODO
 
 
   usage) required user account who is authorized for sudo in computer
