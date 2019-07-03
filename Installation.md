@@ -9,7 +9,7 @@ Contents
 * Installer: [link](https://github.com/jlab-hep/Yarr/wiki/Automatic-Installetion) 
   * for DB Server
   * for DAQ Server
-* Manual Instllation: [link](#Manual-Installation)
+* Manual Instllation: [link](https://github.com/jlab-hep/Yarr/wiki/Manual-Installation)
 ---
 ### OS supported by the Wiki
 * centOS7
@@ -86,3 +86,8 @@ These requirements will be set by the setting scripts.
 
 Requirements can be installed by the installer automatically.
 ([link](https://github.com/jlab-hep/Yarr/wiki/Automatic-Installetion))
+
+### Manual Installation
+
+Requirements 
+* Manual Instllation: [link](https://github.com/jlab-hep/Yarr/wiki/Manual-Installation)
