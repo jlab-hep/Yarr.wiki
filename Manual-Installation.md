@@ -85,7 +85,8 @@ Create `/etc/yum.repos.d/mongodb-org-3.6.repo` as below:
   ...
   # network interfaces
   net:
-    bindIp: 127.0.0.1, "host IP address"  # Listen to local interface only, comment to listen on all interfaces.
+    bindIp: 127.0.0.1, "host IP address"  
+    # Listen to local interface only, comment to listen on all interfaces.
     port: 27000
   ```
 
