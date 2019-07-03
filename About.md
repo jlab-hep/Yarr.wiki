@@ -4,7 +4,7 @@
 ### Pre Requirements
 These requirements will be not set by the setting scripts so user have to prepare before the installation.
 * sudo user for the installation
-* git, net-tools
+* git
 * GUI for the Viewer Application
 
 ### Requirements
