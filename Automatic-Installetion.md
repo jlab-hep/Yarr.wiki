@@ -1,24 +1,4 @@
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Pre Requirements
   * centOS7
   * user account who is authorized for sudo in computer
