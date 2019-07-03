@@ -4,8 +4,8 @@ Contents
 ---
 
 * Supported OS
-* [Pre Requirements](#Pre-Requirements)
-* [Requirements](#Requirements)
+* Pre Requirements
+* Requirements
 * [Installer](https://github.com/jlab-hep/Yarr/wiki/Automatic-Installetion) 
   * for DB Server
   * for DAQ Server
@@ -18,6 +18,7 @@ Contents
 These requirements will be not set by the setting scripts so user have to prepare before the installation.
 * sudo user for the installation
 * git
+* net-tools
 * GUI for the Viewer Application
 
 ### Requirements
@@ -80,3 +81,8 @@ These requirements will be set by the setting scripts.
     </div></details>
 
   * PyROOT for making plots by the Viewer
+
+### Automatic Installation
+
+Requirements can be installed by the installer automatically.
+([Instruction](https://github.com/jlab-hep/Yarr/wiki/Automatic-Installetion))
