@@ -10,7 +10,7 @@ Contents
 
 # Pre Requirements
   * centOS7
-  * user account who is authorized for sudo in computer
+  * sudo user account (for installation)
   * git         
 
     ```bash
