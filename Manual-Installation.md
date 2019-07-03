@@ -22,7 +22,7 @@ Contents
     $ sudo yum install net-tools
     ```
 
-# Libraries Installatio
+# Libraries Installation
 
 ## For DB Server
 
