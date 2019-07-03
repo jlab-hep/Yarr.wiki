@@ -1,14 +1,15 @@
 This page describes how to install libraries for using Local DB system in scan by YARR SW.
+
+Contents
 ---
 
 * Supported OS
 * [Pre Requirements](#Pre-Requirements)
 * [Requirements](#Requirements)
-* Installer 
-  * [for DB Server](#For-DB-Server)
-  * [for DAQ Server](#For-DAQ-Server)
+* [Installer]() 
+  * for DB Server
+  * for DAQ Server
 * [Manual Instllation](#Manual-Installation)
-
 ---
 ### OS supported by the Wiki
 * centOS7
