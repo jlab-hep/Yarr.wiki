@@ -1,5 +1,11 @@
 This page describes how to install libraries for using Local DB system in scan by YARR SW.
 
+* [Pre Requirements](#Pre_Requirements)
+* Installer 
+  * [for DB Server](#For_DB_Server)
+  * [for DAQ Server](#For_DAQ_Server)
+* [Manual Instllation](#Manual_Installation)
+
 # Pre Requirements
   * centOS7
   * user account who is authorized for sudo in computer
@@ -14,11 +20,11 @@ This page describes how to install libraries for using Local DB system in scan b
 
 # Libraries
 
-  ## (a) Automatic setting
+  ## Installer
 
   Some setting scripts can install libraries and set environments on the server.
 
-  * For DB Server
+  ### For DB Server
     * [Detail Required Libraries](https://github.com/jlabhep/Yarr/wiki/Web-interface)
     * [Detail Required Libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
     * Installer: `localDB-tools/setting/setup_db_server.sh` 
@@ -59,7 +65,7 @@ This page describes how to install libraries for using Local DB system in scan b
       #      by accessing http://localhost:5000/localdb/
       ```
 
-  * For DAQ Server
+  ### For DAQ Server
     * [Detail Required Libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
     * Installer: `YARR/localdb/setup_db_yarr.sh`
 
@@ -93,7 +99,7 @@ TODO
   * [usage of Yarr SW with Local DB](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
   * [usage of Viewer Application]()
 
-  ## (b) Manual Installation
+  ## Manual Installation
   * [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
   * [Install and start server](https://github.com/jlab-hep/Yarr/wiki/Install-and-start-server)
   * [Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW)
