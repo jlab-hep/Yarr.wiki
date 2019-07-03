@@ -6,7 +6,7 @@ Contents
 * Supported OS
 * Pre Requirements
 * Requirements
-  * [Installer](https://github.com/jlab-hep/Yarr/wiki/Automatic-Installetion) 
+  * [Automatic Installation](https://github.com/jlab-hep/Yarr/wiki/Automatic-Installetion) 
     * for DB Server
     * for DAQ Server
   * [Manual Instllation](https://github.com/jlab-hep/Yarr/wiki/Manual-Installation)
