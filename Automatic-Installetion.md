@@ -3,13 +3,13 @@
   * centOS7
   * user account who is authorized for sudo in computer
   * git         
-  ```bash
-  sudo yum install git
-  ```
+    ```bash
+    $ sudo yum install git
+    ```
   * net-tools
-  ```bash
-  sudo yum install net-tools
-  ```
+    ```bash
+    $ sudo yum install net-tools
+    ```
 
 # Libraries
 
@@ -33,20 +33,20 @@ Some setting scripts can install libraries and set environments on the server.
   * Start MongoDB service
   * <span style="color:red">required user account who is authorized for sudo in computer</span>
 
-  ```bash
-  $ git clone https://github.com/jlab-hep/localDB-tools.git
-  $ cd localDB-tools/setting
-  $ sudo ./setup_db_server.sh
-  Local DB Server IP address: XXX.XXX.XXX.XXX
+    ```bash
+    $ git clone https://github.com/jlab-hep/localDB-tools.git
+    $ cd localDB-tools/setting
+    $ sudo ./setup_db_server.sh
+    Local DB Server IP address: XXX.XXX.XXX.XXX
       
-  Are you sure that's correct? [y/n]
-  y
-  # Answer here  
+    Are you sure that's correct? [y/n]
+    y
+    # Answer here  
     
-  [sudo] password for ${USER}: XXXXXX
-  # Enter password
-  # ---> process will be proceed
-  ```
+    [sudo] password for ${USER}: XXXXXX
+    # Enter password
+    # ---> process will be proceed
+    ```
   
 * Setup tool: `localDB-tools/setting/start_viewer.sh`
 
@@ -56,22 +56,22 @@ Some setting scripts can install libraries and set environments on the server.
 
   * create the config file
 
-  ```bash
-  $ cd localDB-tools/setting
-  $ ./start_viewer.sh [-i ip address (option)] [-p port (option)]
-  # Set ip address and port where MongoDB is running
-  # if you run the Viewer Application in the server
-  # different from the one MongoDB is running
-  Local DB Server IP address: XXX.XXX.XXX.XXX
-  Local DB Server port: XXXXX
+    ```bash
+    $ cd localDB-tools/setting
+    $ ./start_viewer.sh [-i ip address (option)] [-p port (option)]
+    # Set ip address and port where MongoDB is running
+    # if you run the Viewer Application in the server
+    # different from the one MongoDB is running
+    Local DB Server IP address: XXX.XXX.XXX.XXX
+    Local DB Server port: XXXXX
 
-  Are you sure that's correct? [y/n]
-  y
-  # Answer here
-  # ---> start the Viewer Application
-  # ---> you can check the page in the local web browser
-  #      by accessing http://localhost:5000/localdb/
-  ```
+    Are you sure that's correct? [y/n]
+    y
+    # Answer here
+    # ---> start the Viewer Application
+    # ---> you can check the page in the local web browser
+    #      by accessing http://localhost:5000/localdb/
+    ```
 
 ### For DAQ Server
 * [Detail Required Libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
@@ -82,13 +82,13 @@ Some setting scripts can install libraries and set environments on the server.
   <span style="color:red">__After the second run, the missing one is installed with avoiding duplicate installation.__</span>
 
   * install libraries
-  ```bash
-  $ git clone https://gitlab.cern.ch/YARR/YARR.git
-  $ cd YARR
-  $ git checkout devel-localdb    
-  $ cd localdb
-  $ sudo ./setting_db_yarr.sh
-  ```
+    ```bash
+    $ git clone https://gitlab.cern.ch/YARR/YARR.git
+    $ cd YARR
+    $ git checkout devel-localdb    
+    $ cd localdb
+    $ sudo ./setting_db_yarr.sh
+    ```
 
 * Setup tool: `YARR/localdb/setup_db.sh`
 
@@ -98,10 +98,10 @@ Some setting scripts can install libraries and set environments on the server.
 
   * make cache directory
   * make database config files
-  ```bash   
-  $ cd YARR/localdb
-  $ ./setup_db.sh
-  ```
+    ```bash   
+    $ cd YARR/localdb
+    $ ./setup_db.sh
+    ```
 
   After installation, you can upload data into database with Yarr SW and check them with Viewer Application following tutorials:
   * [usage of Yarr SW with Local DB](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
