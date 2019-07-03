@@ -1,5 +1,8 @@
 This page describes about libraries required for Local DB
 
+### OS supported by the Wiki
+* centOS7
+
 ## For DAQ Server
   * [YARR](https://gitlab.cern.ch/YARR/YARR)
     currently "devel-localdb" branch is development branch of Localdb
@@ -9,6 +12,8 @@ This page describes about libraries required for Local DB
     
     yum install ...
     ---
+    * git
+    * net-tools
     * epel-release.noarch
     * centos-release-scl.noarch
     * bc.x86_64
