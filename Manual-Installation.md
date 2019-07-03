@@ -135,7 +135,10 @@ Create `/etc/yum.repos.d/mongodb-org-3.6.repo` as below:
      $ mv root-6.16.00 6.16.00
      $ mkdir 6.16.00-build
      $ cd 6.16.00-build
-     $ cmake -DCMAKE_INSTALL_PREFIX=${root_install_dir}/6.16.00-install -DPYTHON_EXECUTABLE=/usr/bin/python36 ../6.16.00
+     $ cmake \
+     -DCMAKE_INSTALL_PREFIX=${root_install_dir}/6.16.00-install \
+     -DPYTHON_EXECUTABLE=/usr/bin/python36 \
+     ../6.16.00
      $ cmake --build . -- -j4
      $ make install
      ```
