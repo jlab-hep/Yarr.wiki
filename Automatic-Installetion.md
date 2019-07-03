@@ -1,4 +1,4 @@
-This page describes how to install [requirements](https://github.com/jlab-hep/Yarr/wiki/Install-libraries) automatically using the installation.
+This page describes how to install [libraries](https://github.com/jlab-hep/Yarr/wiki/libraries) and setup machine automatically using the installation.
 
 Contents
 ---
