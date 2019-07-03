@@ -1,4 +1,4 @@
-This page describes how to install libraries for using Local DB system in scan by YARR SW.
+This page describes how to install [libraries](https://github.com/jlab-hep/Yarr/wiki/Libraries) for using Local DB system in scan by YARR SW.
 
 Contents
 ---
