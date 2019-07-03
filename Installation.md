@@ -1,121 +1,81 @@
 This page describes how to install libraries for using Local DB system in scan by YARR SW.
+---
 
+* Supported OS
 * [Pre Requirements](#Pre-Requirements)
+* [Requirements](#Requirements)
 * Installer 
   * [for DB Server](#For-DB-Server)
   * [for DAQ Server](#For-DAQ-Server)
 * [Manual Instllation](#Manual-Installation)
 
-# Pre Requirements
-  * centOS7
-  * user account who is authorized for sudo in computer
-  * git         
-  ```bash
-  sudo yum install git
-  ```
-  * net-tools
-  ```bash
-  sudo yum install net-tools
-  ```
+---
+### OS supported by the Wiki
+* centOS7
 
-# Libraries
+### Pre Requirements
+These requirements will be not set by the setting scripts so user have to prepare before the installation.
+* sudo user for the installation
+* git
+* GUI for the Viewer Application
 
-## Installer
+### Requirements
+These requirements will be set by the setting scripts.
 
-Some setting scripts can install libraries and set environments on the server.
+* DAQ Server: YARR+Local DB
 
-### For DB Server
-
-* [Detail Required Libraries](https://github.com/jlabhep/Yarr/wiki/Web-interface)
-* [Detail Required Libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
-* Installer: `localDB-tools/setting/setup_db_server.sh` 
-
-  <span style="color:red">__This installer should be run once for setting the machine.__</span>
-  
-  <span style="color:red">__After the second run, the missing one is installed with avoiding duplicate installation.__</span>
-
-  * Install libraries
-  * Open firewall port
-  * Initialize Local DB
-  * Start MongoDB service
-  * <span style="color:red">required user account who is authorized for sudo in computer</span>
-
-  ```bash
-  $ git clone https://github.com/jlab-hep/localDB-tools.git
-  $ cd localDB-tools/setting
-  $ sudo ./setup_db_server.sh
-  Local DB Server IP address: XXX.XXX.XXX.XXX
-      
-  Are you sure that's correct? [y/n]
-  y
-  # Answer here  
+  * Libraries (MongoDB (v3.6.3), mongocxx (v3.2.0), OpenSSL)
+    <details><summary>yum packages</summary><div>
     
-  [sudo] password for ${USER}: XXXXXX
-  # Enter password
-  # ---> process will be proceed
-  ```
-  
-* Setup tool: `localDB-tools/setting/start_viewer.sh`
+    yum install ...
+    ---
+    * epel-release.noarch
+    * centos-release-scl.noarch
+    * bc.x86_64
+    * rh-mongodb36-mongo-cxx-driver-devel.x86_64 (v3.2.0)
+    * rh-mongodb36-boost-devel.x86_64
+    * mongodb-org.x86_64
+    * devtoolset-7.x86_64
+    * gnuplot.x86_64
+    * openssl-devel
+    ---
+    </div></details>
 
-  <span style="color:red">__This script should be run once for starting Viewer Application.__</span>
+* DB Server: MongoDB + Viewer Application
+  * Libraries (MongoDB (v3.6.3), Python3)
+    <details><summary>yum packages</summary><div>
+    
+    yum install ...
+    ---
+    * epel-release.noarch
+    * centos-release-scl.noarch
+    * bc.x86_64
+    * mongodb-org.x86_64
+    * devtoolset-7.x86_64
+    * gnuplot.x86_64
+    * python.x86_64
+    * httpd.x86_64
+    * python36
+    * python36-devel
+    * python36-pip
+    * python36-tkinter
+    ---
+    </div></details>
 
-  <span style="color:red">__After the second run, the existing config could be overwritten.__</span>
+    <details><summary>pip modules</summary><div>
 
-  * create the config file
+    pip install ...
+    ---
+    * arguments
+    * Flask
+    * Flask-PyMongo 
+    * pdf2image 
+    * Pillow 
+    * prettytable
+    * pymongo
+    * python-dateutil
+    * PyYAML
+    ---
+    </div></details>
 
-  ```bash
-  $ cd localDB-tools/setting
-  $ ./start_viewer.sh [-i ip address (option)] [-p port (option)]
-  # Set ip address and port where MongoDB is running
-  # if you run the Viewer Application in the server
-  # different from the one MongoDB is running
-  Local DB Server IP address: XXX.XXX.XXX.XXX
-  Local DB Server port: XXXXX
-
-  Are you sure that's correct? [y/n]
-  y
-  # Answer here
-  # ---> start the Viewer Application
-  # ---> you can check the page in the local web browser
-  #      by accessing http://localhost:5000/localdb/
-  ```
-
-### For DAQ Server
-* [Detail Required Libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
-* Installer: `YARR/localdb/setup_db_yarr.sh`
-
-  <span style="color:red">__This installer should be run once for setting the machine.__</span>
-
-  <span style="color:red">__After the second run, the missing one is installed with avoiding duplicate installation.__</span>
-
-  * install libraries
-  ```bash
-  $ git clone https://gitlab.cern.ch/YARR/YARR.git
-  $ cd YARR
-  $ git checkout devel-localdb    
-  $ cd localdb
-  $ sudo ./setting_db_yarr.sh
-  ```
-
-* Setup tool: `YARR/localdb/setup_db.sh`
-
-  <span style="color:red">__This script should be run once for starting Viewer Application.__</span>
-
-  <span style="color:red">__After the second run, the existing config could be overwritten.__</span>
-
-  * make cache directory
-  * make database config files
-  ```bash   
-  $ cd YARR/localdb
-  $ ./setup_db.sh
-  ```
-
-  After installation, you can upload data into database with Yarr SW and check them with Viewer Application following tutorials:
-  * [usage of Yarr SW with Local DB](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
-  * [usage of Viewer Application]()
-
-  ## Manual Installation
-  * [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
-  * [Install and start server](https://github.com/jlab-hep/Yarr/wiki/Install-and-start-server)
-  * [Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW)
-  * [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface)
+  * PyROOT for making plots by the Viewer
