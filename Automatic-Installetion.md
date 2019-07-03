@@ -121,6 +121,10 @@ Contents
 
 # FAQ
 
+-------
+
+Back to the page: [Installation](https://github.com/jlab-hep/Yarr/wiki/Installation)
+
   ## Manual Installation
   * [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
   * [Install and start server](https://github.com/jlab-hep/Yarr/wiki/Install-and-start-server)
