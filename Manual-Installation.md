@@ -225,7 +225,9 @@ Create `/etc/yum.repos.d/mongodb-org-3.6.repo` as below:
 
   ```
   $ echo $(pkg-config --cflags --libs libmongocxx)
-  -I/opt/rh/rh-mongodb36/root/usr/include/mongocxx/v_noabi -I/opt/rh/rh-mongodb36/root/usr/include/bsoncxx/v_noabi -L/opt/rh/rh-mongodb36/root/usr/lib64 -lmongocxx -lbsoncxx  
+  -I/opt/rh/rh-mongodb36/root/usr/include/mongocxx/v_noabi 
+  -I/opt/rh/rh-mongodb36/root/usr/include/bsoncxx/v_noabi 
+  -L/opt/rh/rh-mongodb36/root/usr/lib64 -lmongocxx -lbsoncxx  
   ```
 
   - The header files will be at
