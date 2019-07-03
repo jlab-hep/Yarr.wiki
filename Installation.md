@@ -84,10 +84,10 @@ These requirements will be set by the setting scripts.
 
 ### Automatic Installation
 
-Requirements can be installed by the installer automatically.
-([link](https://github.com/jlab-hep/Yarr/wiki/Automatic-Installetion))
+Requirements can be installed by the installer automatically.<br>
+-> [How to prepare requirements using the installer](https://github.com/jlab-hep/Yarr/wiki/Automatic-Installetion)
 
 ### Manual Installation
 
-Requirements 
-* Manual Instllation: [link](https://github.com/jlab-hep/Yarr/wiki/Manual-Installation)
+Requirements can be installed manually one by one.<br>
+-> [How to prepare requirements manually](https://github.com/jlab-hep/Yarr/wiki/Manual-Installation)
