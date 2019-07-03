@@ -1,39 +1,32 @@
-This page is the instruction to install MongoDB libraries.
-> requirements
->* centOS7
-
-# Installation
+This page describes about libraries required for Local DB
 
 ## For DB Server
 
-### 1) yum install
-- Add yum repository for MongoDB <span style="color:red">(Support: MongoDB v3.6.3)</span>
-Create `/etc/yum.repos.d/mongodb-org-3.6.repo` as below:
-```bash
-[mongodb-org-3.6]
-name=MongoDB Repository
-baseurl=https://repo.mongodb.org/yum/redhat/7Server/mongodb-org/3.6/x86_64/
-gpgcheck=1
-enabled=1
-gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
-```
-
-- Install by yum
-```bash
-$ sudo yum install -y　\
-epel-release.noarch \
-centos-release-scl.noarch \
-bc.x86_64 \
-wget.x86_64 \
-mongodb-org.x86_64 \
-gnuplot.x86_64 \
-python.x86_64 \
-httpd.x86_64 \
-python36 \
-python36-devel \
-python36-pip \
-python36-tkinter \
-```
+### 1) yum packages
+- yum repository for MongoDB <span style="color:red">(Support: MongoDB v3.6.3)</span>
+  Create `/etc/yum.repos.d/mongodb-org-3.6.repo` as below:
+  ```bash
+  [mongodb-org-3.6]
+  name=MongoDB Repository
+  baseurl=https://repo.mongodb.org/yum/redhat/7Server/mongodb-org/3.6/x86_64/
+  gpgcheck=1
+  enabled=1
+  gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
+  ```
+- Other Packages
+  - epel-release.noarch 
+  - centos-release-scl.noarch 
+  - bc.x86_64 
+  - wget.x86_64 
+  - mongodb-org.x86_64 
+  - gnuplot.x86_64 
+  - python.x86_64 
+  - httpd.x86_64 
+  - python36 
+  - python36-devel 
+  - python36-pip 
+  - python36-tkinter 
+  ```
 
 - Load path
 ```bash
