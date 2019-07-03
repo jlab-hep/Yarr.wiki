@@ -80,7 +80,7 @@ Create `/etc/yum.repos.d/mongodb-org-3.6.repo` as below:
 - Set MongoDB config file
 
   __Change host IP address (default: '127.0.0.1') in MongoDB config file `/etc/mongod.conf` if you will access Local DB Server from another DAQ machine__:
-  ```bash
+  ```yaml
   # mongod.conf
   ...
   # network interfaces
