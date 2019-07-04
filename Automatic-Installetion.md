@@ -55,6 +55,8 @@ Contents
     # ---> process will be proceed
     ```
 
+Next step: [Setup Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setup-Viewer-Application)
+
 ## For DAQ Server
 
 * Installer: `YARR/localdb/db_yarr_install.sh`
