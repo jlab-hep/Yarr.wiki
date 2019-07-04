@@ -97,7 +97,7 @@ Contents
     $ cd YARR
     $ git checkout devel-localdb    
     $ cd localdb
-    $ sudo ./setting_db_yarr.sh
+    $ sudo ./db_yarr_install.sh
     ```
 
   After installation, you can upload data into database with Yarr SW and check them with Viewer Application following tutorials:
