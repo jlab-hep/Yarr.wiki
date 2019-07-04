@@ -26,7 +26,7 @@ Contents
 
 ## For DB Server
 
-* Installer: `localDB-tools/setting/setup_db_server.sh` 
+* Installer: `localDB-tools/setting/db_server_install.sh` 
 
   <span style="color:red">__requirement: sudo user account__</span>
 
@@ -43,7 +43,7 @@ Contents
     ```bash
     $ git clone https://github.com/jlab-hep/localDB-tools.git
     $ cd localDB-tools/setting
-    $ sudo ./setup_db_server.sh
+    $ sudo ./db_server_install.sh
     Local DB Server IP address: XXX.XXX.XXX.XXX
       
     Are you sure that's correct? [y/n]
@@ -83,7 +83,7 @@ Contents
 
 ## For DAQ Server
 
-* Installer: `YARR/localdb/setup_db_yarr.sh`
+* Installer: `YARR/localdb/db_yarr_install.sh`
 
   <span style="color:red">__requirement: sudo user account__</span>
 
