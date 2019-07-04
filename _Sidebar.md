@@ -6,6 +6,8 @@
   * [Automatic Installation](https://github.com/jlab-hep/Yarr/wiki/Automatic-Installetion)
   * [Manual Installation](https://github.com/jlab-hep/Yarr/wiki/Manual-Installation)
 
+* [Setup](https://github.com/jlab-hep/Yarr/wiki/Setup-Server)
+
 * [Local DB SW in YARR](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
   * [Login DB system](https://github.com/jlab-hep/Yarr/wiki/dbLogin)
   * [Config creation](https://github.com/jlab-hep/Yarr/wiki/config-files)
