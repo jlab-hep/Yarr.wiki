@@ -26,41 +26,90 @@ Contents
 
 ## For DB Server
 
-### 1) yum install
+### 1) MongoDB
 
-- Add yum repository for MongoDB <span style="color:red">(Support: MongoDB v3.6.3)</span>
-Create `/etc/yum.repos.d/mongodb-org-3.6.repo` as below:
-  ```bash
-  [mongodb-org-3.6]
-  name=MongoDB Repository
-  baseurl=https://repo.mongodb.org/yum/redhat/7Server/mongodb-org/3.6/x86_64/
-  gpgcheck=1
-  enabled=1
-  gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
+Please look at @Install MongoDB Community Edition on Linux](https://docs.mongodb.com/v3.6/administration/install-on-linux/) to install mongoDB server and client.
+
+- version : v3.6
+
+- yum installation for centOS7
+
+  - Add yum repository
+
+    Create `/etc/yum.repos.d/mongodb-org-3.6.repo` as below:
+    ```bash
+    [mongodb-org-3.6]
+    name=MongoDB Repository
+    baseurl=https://repo.mongodb.org/yum/redhat/7Server/mongodb-org/3.6/x86_64/
+    gpgcheck=1
+    enabled=1
+    gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
+    ```
+
+  - Install by yum
+
+    ```bash
+    $ sudo yum install -y mongodb-org.x86_64
+    ```
+
+- Start and Confirmation
+
+  Change host IP address (default: '127.0.0.1') in MongoDB config file `/etc/mongod.conf` if you will access Local DB Server from another DAQ machine__:
+  ```yaml
+  # mongod.conf
+  .
+  .
+  .
+  # network interfaces
+  net:
+    bindIp: 127.0.0.1, "HOST IP ADDRESS"  
+    # Listen to local interface only, comment to listen on all interfaces.
+    port: 27000
   ```
 
-- Install by yum
+  And start MongoDB service and confirm it works.
+
+  ```bash
+  $ sudo systemctl start mongod.service
+  $ sudo systemctl enable mongod.service
+  $ mongo
+  MongoDB shell version v3.6.8
+  connecting to: mongodb://localhost:27017
+  MongoDB server version: 3.6.8
+  Server has startup warnings: 
+  ```
+
+### 2) Python
+
+- version : v3.6
+
+  Prepared Local DB tools are based on Python3.
+
+- yum installation for centOS7
+
   ```bash
   $ sudo yum install -y　\
   epel-release.noarch \
   centos-release-scl.noarch \
+  devtoolset-7.x86_64 \
   bc.x86_64 \
-  mongodb-org.x86_64 \
-  gnuplot.x86_64 \
   python.x86_64 \
-  httpd.x86_64 \
   python36 \
   python36-devel \
   python36-pip \
   python36-tkinter \
   ```
 
-- Load path
+- Confirmation
+
   ```bash
-  $ source /opt/rh/devtoolset-7/enable
+  $ python36 --version
+  Python 3.6.8
   ```
 
-### 2) pip install
+- Module Installation
+
+Local DB tools need some python modules.
 
   ```bash
   $ sudo pip3 install \
@@ -72,42 +121,11 @@ Create `/etc/yum.repos.d/mongodb-org-3.6.repo` as below:
   prettytable \
   pymongo \
   python-dateutil \
-  PyYAML
+  PyYAML \
+  pytz
   ```
 
-### 3) service start
-
-- Set MongoDB config file
-
-  __Change host IP address (default: '127.0.0.1') in MongoDB config file `/etc/mongod.conf` if you will access Local DB Server from another DAQ machine__:
-  ```yaml
-  # mongod.conf
-  ...
-  # network interfaces
-  net:
-    bindIp: 127.0.0.1, "host IP address"  
-    # Listen to local interface only, comment to listen on all interfaces.
-    port: 27000
-  ```
-
-- Start MongoDB Server
-
-  ```bash
-  $ sudo systemctl start mongod httpd
-  $ sudo systemctl enable mongod httpd
-  ```
-
-- Confirmation
-
-  ```bash
-  $ mongo --host localhost --port 27017
-  MongoDB shell version v3.6.8
-  connecting to: mongodb://localhost:27017
-  MongoDB server version: 3.6.8
-  Server has startup warnings: 
-  ```
-
-### 4) Advance
+### 3) Advance
 
 - PyROOT is required for displaying plots in browser:
 
