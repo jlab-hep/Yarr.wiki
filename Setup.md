@@ -2,7 +2,7 @@ This page describes how to setup Local DB system for YARR SW with Local DB syste
 
 ## Pre Requirements
 
-- DAQ Server with required libraries installed
+- DAQ Server with [required libraries installed](https://github.com/jlab-hep/Yarr/wiki/Installation)
 
 ## Setup
 
