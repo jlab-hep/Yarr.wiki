@@ -100,7 +100,7 @@ Contents
     $ sudo ./db_yarr_install.sh
     ```
 
-  Next step: [Setup DAQ Server](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Server)
+Next step: [Setup DAQ Server](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Server)
 
 # FAQ
 
