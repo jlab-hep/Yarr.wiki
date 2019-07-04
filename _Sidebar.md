@@ -5,6 +5,7 @@
 * [Installation](https://github.com/jlabhep/Yarr/wiki/Installation)
   * [Automatic Installation](https://github.com/jlab-hep/Yarr/wiki/Automatic-Installetion)
   * [Manual Installation](https://github.com/jlab-hep/Yarr/wiki/Manual-Installation)
+  * [Libraries](https://github.com/jlab-hep/Yarr/wiki/libraries)
 
 * [Setup DAQ Server](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Server)
 
