@@ -100,21 +100,6 @@ Contents
     $ sudo ./setting_db_yarr.sh
     ```
 
-* Setup tool: `YARR/localdb/setup_db.sh`
-
-  <span style="color:red">__recommendation: non-sudo execution__</span>
-
-  <span style="color:red">__This script should be run once for starting Viewer Application.__</span><br>
-  <span style="color:red">__After the second run, the existing config could be overwritten.__</span>
-
-  * make cache directory
-  * make database config files
-
-    ```bash   
-    $ cd YARR/localdb
-    $ ./setup_db.sh
-    ```
-
   After installation, you can upload data into database with Yarr SW and check them with Viewer Application following tutorials:
   * [usage of Yarr SW with Local DB](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
   * [usage of Viewer Application]()
