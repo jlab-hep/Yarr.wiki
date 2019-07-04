@@ -1,4 +1,4 @@
-This page describes how to setup Local DB system for YARR SW with Local DB system in DAQ Server
+This page describes how to setup Local DB system for YARR SW in DAQ Server
 
 ## Pre Requirements
 
