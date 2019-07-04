@@ -83,9 +83,3 @@ Next step: [Setup DAQ Server](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Se
 -------
 
 Back to the page: [Installation](https://github.com/jlab-hep/Yarr/wiki/Installation)
-
-  ## Manual Installation
-  * [Install libraries](https://github.com/jlab-hep/Yarr/wiki/Install-libraries)
-  * [Install and start server](https://github.com/jlab-hep/Yarr/wiki/Install-and-start-server)
-  * [Compile YARR SW](https://github.com/jlabhep/Yarr/wiki/Conmpile-YARR-SW)
-  * [Web interface](https://github.com/jlabhep/Yarr/wiki/Web-interface)
