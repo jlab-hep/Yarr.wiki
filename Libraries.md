@@ -60,6 +60,7 @@ This page describes about libraries required for Local DB
     * pymongo
     * python-dateutil
     * PyYAML
+    * pytz
     ---
     </div></details>
 
