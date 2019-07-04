@@ -100,9 +100,7 @@ Contents
     $ sudo ./db_yarr_install.sh
     ```
 
-  After installation, you can upload data into database with Yarr SW and check them with Viewer Application following tutorials:
-  * [usage of Yarr SW with Local DB](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
-  * [usage of Viewer Application]()
+  Next step: [Setup DAQ Server](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Server)
 
 # FAQ
 
