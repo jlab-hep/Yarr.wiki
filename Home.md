@@ -4,11 +4,6 @@
 
 https://gitlab.cern.ch/YARR/YARR/tree/devel-localdb
 
-* [Production tags](#Production-tags)
-* [Developing branch](#Developing-branch)
-* [Outline of the wiki](#Outline-of-the-wiki)
-* [Contact to](#Contact-to)
-
 ## Production tags
 |Tag|Version|Date|Describe|
 |:--|:--|:--|:--|
