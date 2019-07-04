@@ -6,7 +6,7 @@
   * [Automatic Installation](https://github.com/jlab-hep/Yarr/wiki/Automatic-Installetion)
   * [Manual Installation](https://github.com/jlab-hep/Yarr/wiki/Manual-Installation)
 
-* [Setup](https://github.com/jlab-hep/Yarr/wiki/Setup-Server)
+* [Setup DAQ Server](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Server)
 
 * [Local DB SW in YARR](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
   * [Login DB system](https://github.com/jlab-hep/Yarr/wiki/dbLogin)
