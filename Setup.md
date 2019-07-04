@@ -19,4 +19,102 @@ This page describes how to setup Local DB system for YARR SW with Local DB syste
     ```bash   
     $ cd YARR/localdb
     $ ./setup_db.sh
+    Enter the institution name where this machine (MAC address: ${macaddress}) is or 'exit' ...
+    # Answer here and write this information to site config (address.json)
+    ABC Laboratyry
+  
+    MongoDB Server Information
+      IP address: 127.0.0.1
+      port: 27017
+
+    Test Site Information
+      MAC address: XX.XX.XX.XX.XX.XX
+      Machine Name: ${HOSTNAME}
+      Institution: ABC Laboratyry
+    
+    Are you sure that's correct? [y/n]
+    # Answer here and move on following process
+    y
+    ```
+
+  Cache Directory `localdb` will be created in `${HOME}/.yarr`
+  ```
+  ${HOME}
+  |-- .yarr
+         |-- localdb
+                |-- etc
+                |    |-- database.json
+                |    |-- address.json
+                |    |-- ${USER}_user.json
+                |-- lib
+                |-- tmp
+                |    |-- _db
+                |    |-- _failed
+                |    |-- _log
+                |-- var
+                     |-- cache
+                           |-- _scan
+  ```
+  
+  Default config files for Local DB will be created in `${HOME}/.yarr/localdb/etc`
+  
+  - database.json
+
+    ```json
+    {
+        "hostIp": "127.0.0.1",
+        "hostPort": "27017",
+        "dbName": "localdb",
+        "cachePath": "${HOME}/.yarr/localdb",
+        "stage": [
+            "Bare Module",
+            "Wire Bonded",
+            "Potted",
+            "Final Electrical",
+            "Complete",
+            "Loaded",
+            "Parylene",
+            "Initial Electrical",
+            "Thermal Cycling",
+            "Flex + Bare Module Attachment",
+            "Testing"
+        ],
+        "environment": [
+            "vddd_voltage",
+            "vddd_current",
+            "vdda_voltage",
+            "vdda_current",
+            "hv_voltage",
+            "hv_current",
+            "temperature"
+        ],
+        "component": [
+            "Front-end Chip",
+            "Front-end Chips Wafer",
+            "Hybrid",
+            "Module",
+            "Sensor Tile",
+            "Sensor Wafer"
+        ]
+    }
+    ```
+
+  - address.json
+
+    ```json
+    {
+        "macAddress": "XX.XX.XX.XX.XX.XX",
+        "hostname": "HOSTNAME",
+        "institution": "ABC_Laboratory"
+    }
+    ```
+
+  - ${USER}_user.json
+
+    ```json
+    {
+        "userName": "${USER}",
+        "institution": "${HOSTNAME}",
+        "userIdentity": "default"
+    }
     ```
