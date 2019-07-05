@@ -122,7 +122,10 @@ Local DB tools need some python modules.
   pymongo \
   python-dateutil \
   PyYAML \
-  pytz
+  pytz \
+  madplotlib \
+  numpy \
+  plotly
   ```
 
 ### 3) Advance
