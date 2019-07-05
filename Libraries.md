@@ -61,6 +61,9 @@ This page describes about libraries required for Local DB
     * python-dateutil
     * PyYAML
     * pytz
+    * matplotlib
+    * numpy
+    * plotly
     ---
     </div></details>
 
