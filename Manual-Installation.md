@@ -26,6 +26,8 @@ Contents
 
 ## For DB Server
 
+<details><div>
+
 ### 1) MongoDB
 
 Please look at @Install MongoDB Community Edition on Linux](https://docs.mongodb.com/v3.6/administration/install-on-linux/) to install mongoDB server and client.
@@ -128,94 +130,11 @@ Local DB tools need some python modules.
   plotly
   ```
 
-### 3) Advance
-
-- PyROOT is required for displaying plots in browser:
-
-  1. Check if PyROOT is available
-
-     ```bash
-     $ for ii in 1 2 3 4; \
-     do  if pydoc3 modules | \
-     cut -d " " -f${ii} | \
-     grep -x ROOT > /dev/null; \
-     then echo "PyROOT is available"; \
-     fi; \
-     done
-
-     PyROOT is available # Abailable
-     "No message"        # Not available
-     ``` 
-
-  2. Install ROOT software which can use PyROOT by Python3 
-
-     ```bash
-     $ root_install_dir=`pwd`
-     $ wget https://root.cern.ch/download/root_v6.16.00.source.tar.gz
-     $ tar zxf https://root.cern.ch/download/root_v6.16.00.source.tar.gz
-     $ rm -f https://root.cern.ch/download/root_v6.16.00.source.tar.gz
-     $ mv root-6.16.00 6.16.00
-     $ mkdir 6.16.00-build
-     $ cd 6.16.00-build
-     $ cmake \
-     -DCMAKE_INSTALL_PREFIX=${root_install_dir}/6.16.00-install \
-     -DPYTHON_EXECUTABLE=/usr/bin/python36 \
-     ../6.16.00
-     $ cmake --build . -- -j4
-     $ make install
-     ```
-
-  3. Confirm if the installation was successful
-
-     ```bash
-     $ source ${root_install_dir}/6.16.00-build/bin/thisroot.sh
-     $ for ii in 1 2 3 4; \
-     do  if pydoc3 modules | \
-     cut -d " " -f${ii} | \
-     grep -x ROOT > /dev/null; \
-     then echo "PyROOT is available"; \
-     fi;  \
-     done 
-
-     PyROOT is available
-     ```
-
-- apache is required for accessing Viewer from another machine
-
-  1. Install libraries
-
-     ```bash
-     $ sudo yum install -y httpd.x86_64
-     ```
-
-  2. Setup http protocol
-
-     ```bash
-     $ sudo /usr/sbin/setsebool -P httpd_can_network_connect 1
-     $ cp ${db_tools_dir}/scripts/apache/config.conf /etc/httpd/conf.d/localDB-tools.conf
-     ```
-
-  3. Open port
-
-     ```bash
-     $ sudo firewall-cmd --add-service=http --permanent
-     $ sudo firewall-cmd --reload
-     $ sudo firewall-cmd --zone=public --add-port=5000/tcp --permanent
-     $ sudo firewall-cmd --reload
-     ```
-
-  4. Start service
-
-     ```bash
-     $ sudo systemctl start httpd
-     $ sudo systemctl enable httpd
-     ```
-
-  5. Confirm if the setting was successful
-
-     Access "http://<ip address>:5000/" and Local DB Viewer page should be displayed on browser from another machine.
+</div></details>
 
 ## For DAQ Server
+
+<details><div>
 
 ### 1) yum install
 
@@ -262,6 +181,103 @@ Local DB tools need some python modules.
   - The libraries will be at
     
     `/opt/rh/rh-mongodb36/root/usr/lib64`
+
+</div></details>
+
+# FAQ
+
+## Q. "No ROOT Software" is displayed in the browser by Viewer Application.
+
+<details><summary>A. PyROOT is required for displaying plots in browser</summary><div>
+
+1. Check if PyROOT is available
+
+   ```bash
+   $ for ii in 1 2 3 4; \
+   do  if pydoc3 modules | \
+   cut -d " " -f${ii} | \
+   grep -x ROOT > /dev/null; \
+   then echo "PyROOT is available"; \
+   fi; \
+   done
+
+   PyROOT is available # Abailable
+   "No message"        # Not available
+   ``` 
+
+2. Install ROOT software which can use PyROOT by Python3 
+
+   ```bash
+   $ root_install_dir=`pwd`
+   $ wget https://root.cern.ch/download/root_v6.16.00.source.tar.gz
+   $ tar zxf https://root.cern.ch/download/root_v6.16.00.source.tar.gz
+   $ rm -f https://root.cern.ch/download/root_v6.16.00.source.tar.gz
+   $ mv root-6.16.00 6.16.00
+   $ mkdir 6.16.00-build
+   $ cd 6.16.00-build
+   $ cmake \
+   -DCMAKE_INSTALL_PREFIX=${root_install_dir}/6.16.00-install \
+   -DPYTHON_EXECUTABLE=/usr/bin/python36 \
+   ../6.16.00
+   $ cmake --build . -- -j4
+   $ make install
+   ```
+
+3. Confirm if the installation was successful
+
+   ```bash
+   $ source ${root_install_dir}/6.16.00-build/bin/thisroot.sh
+   $ for ii in 1 2 3 4; \
+   do  if pydoc3 modules | \
+   cut -d " " -f${ii} | \
+   grep -x ROOT > /dev/null; \
+   then echo "PyROOT is available"; \
+   fi;  \
+   done 
+
+   PyROOT is available
+   ```
+
+</div></details>
+
+## Q. How to access the Viewer Application from another machine (not localhost)
+
+<details><summary>A. Apache is required for accessing Viewer from another machine</summary><div>
+
+1. Install libraries
+
+   ```bash
+   $ sudo yum install -y httpd.x86_64
+   ```
+
+2. Setup http protocol
+
+   ```bash
+   $ sudo /usr/sbin/setsebool -P httpd_can_network_connect 1
+   $ cp ${db_tools_dir}/scripts/apache/config.conf /etc/httpd/conf.d/localDB-tools.conf
+   ```
+
+3. Open port
+
+   ```bash
+   $ sudo firewall-cmd --add-service=http --permanent
+   $ sudo firewall-cmd --reload
+   $ sudo firewall-cmd --zone=public --add-port=5000/tcp --permanent
+   $ sudo firewall-cmd --reload
+   ```
+
+4. Start service
+
+   ```bash
+   $ sudo systemctl start httpd
+   $ sudo systemctl enable httpd
+   ```
+
+5. Confirm if the setting was successful
+
+   Access "http://<ip address>:5000/" and Local DB Viewer page should be displayed on browser from another machine.
+
+</div></details>
 
 -------
 
