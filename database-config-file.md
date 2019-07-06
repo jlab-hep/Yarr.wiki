@@ -40,6 +40,13 @@
       ]
   }
   ```
+  - hostIp : ip address of DB server (default: 127.0.0.1)
+  - port : port number where Local DB is running (default: 27017)
+  - dbName : database name (default: "localdb")
+  - cachePath : path to local db directory (default: ${HOME}/.yarr/localdb)
+  - stage : the list of the stages for Module Production
+  - environment : the list of the DCS keywords for DCS data
+  - component : the list of the components for registration of the Module
   
   </div></details> 
 
@@ -52,6 +59,9 @@
       "institution": "ABC_Laboratory"
   }
   ```
+  - macAddress : MAC address of the DAQ machine 
+  - hostname : host name of the DAQ machine
+  - institution : where the DAQ machine is
 
   </div></details>
 
@@ -64,4 +74,8 @@
       "userIdentity": "default"
   }
   ```
+  - userName : user's name (default: $USER)
+  - institution : user's institution (default: $HOSTNAME)
+  - userIdentity : user's keyword (default: "default")
+
   </div></details>
