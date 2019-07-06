@@ -64,6 +64,7 @@ This page describes about libraries required for Local DB
     * matplotlib
     * numpy
     * plotly
+    * requests
     ---
     </div></details>
 
