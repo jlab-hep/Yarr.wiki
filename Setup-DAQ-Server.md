@@ -38,6 +38,9 @@ This page describes how to setup Local DB system for YARR SW in DAQ Server
     ```
 
   Cache Directory `localdb` will be created in `${HOME}/.yarr`
+
+  <details><summary>directory structure</summary><div>
+
   ```
   ${HOME}
   |-- .yarr
@@ -56,3 +59,6 @@ This page describes how to setup Local DB system for YARR SW in DAQ Server
                            |-- _scan
   ```
   
+  </div></details>
+
+  Check default database config files [here](https://github.com/jlab-hep/Yarr/wiki/database-config-file).
