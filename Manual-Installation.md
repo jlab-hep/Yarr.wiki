@@ -132,6 +132,8 @@ Local DB tools need some python modules.
 
 </div></details>
 
+Next step: [Setup Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setup-Viewer-Application)
+
 ## For DAQ Server
 
 <details><div>
