@@ -78,8 +78,6 @@ Next step: [Setup Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setu
 
 Next step: [Setup DAQ Server](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Server)
 
-# FAQ
-
 -------
 
 Back to the page: [Installation](https://github.com/jlab-hep/Yarr/wiki/Installation)
