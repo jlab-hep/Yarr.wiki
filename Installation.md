@@ -11,17 +11,17 @@ Contents
     * for DAQ Server
   * [Manual Instllation](https://github.com/jlab-hep/Yarr/wiki/Manual-Installation)
 ---
-### OS supported by the Wiki
+## OS supported by the Wiki
 * centOS7
 
-### Pre Requirements
+## Pre Requirements
 These requirements will be not set by the setting scripts so user have to prepare before the installation.
 * sudo user for the installation
 * git
 * net-tools
 * GUI for the Viewer Application
 
-### Requirements
+## Requirements
 
 [Some libraries](https://github.com/jlab-hep/Yarr/wiki/Libraries) are required for DB Server and DAQ Server.
 
