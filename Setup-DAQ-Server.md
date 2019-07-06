@@ -58,7 +58,7 @@ This page describes how to setup Local DB system for YARR SW in DAQ Server
   
   Default config files for Local DB will be created in `${HOME}/.yarr/localdb/etc`
   
-  - database.json
+  <details><summary>database.json</summary><div>
 
     ```json
     {
@@ -98,8 +98,10 @@ This page describes how to setup Local DB system for YARR SW in DAQ Server
         ]
     }
     ```
+  
+  </div></details> 
 
-  - address.json
+  <details><summary>address.json</summary><div>
 
     ```json
     {
@@ -109,7 +111,9 @@ This page describes how to setup Local DB system for YARR SW in DAQ Server
     }
     ```
 
-  - ${USER}_user.json
+  </div></details>
+
+  <details><summary>${USER}_user.json</summary><div>
 
     ```json
     {
@@ -118,3 +122,4 @@ This page describes how to setup Local DB system for YARR SW in DAQ Server
         "userIdentity": "default"
     }
     ```
+  </div></details>
