@@ -10,7 +10,9 @@ Contents
     * for DB Server
     * for DAQ Server
   * [Manual Instllation](https://github.com/jlab-hep/Yarr/wiki/Manual-Installation)
----
+    * for DB Server
+    * for DAQ Server
+
 ## OS supported by the Wiki
 * centOS7
 
