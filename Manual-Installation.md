@@ -184,6 +184,8 @@ Local DB tools need some python modules.
 
 </div></details>
 
+Next step: [Setup DAQ Server](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Server)
+
 # FAQ
 
 ## Q. "No ROOT Software" is displayed in the browser by Viewer Application.
