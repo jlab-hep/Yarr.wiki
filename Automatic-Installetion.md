@@ -26,6 +26,8 @@ Contents
 
 ## For DB Server
 
+<detail><div>
+
 * Installer: `localDB-tools/setting/db_server_install.sh` 
 
   <span style="color:red">__requirement: sudo user account__</span>
@@ -55,9 +57,13 @@ Contents
     # ---> process will be proceed
     ```
 
+</div></detail>
+
 Next step: [Setup Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setup-Viewer-Application)
 
 ## For DAQ Server
+
+<detail><div>
 
 * Installer: `YARR/localdb/db_yarr_install.sh`
 
@@ -75,6 +81,8 @@ Next step: [Setup Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setu
     $ cd localdb
     $ sudo ./db_yarr_install.sh
     ```
+
+</div></detail>
 
 Next step: [Setup DAQ Server](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Server)
 
