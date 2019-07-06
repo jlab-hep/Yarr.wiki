@@ -9,6 +9,8 @@ The _sync-tool_ is to synchronize multiple localDB servers for ITk. Before using
 ```
 git clone https://github.com/jlab-hep/localDB-tools.git
 cd localDB-tools/sync-tool
+export EDITOR=emacs
+# Set editor you usually use, e.g.) emacs, vim, vi
 source setup_sync_tool.sh
 ```
 
