@@ -11,9 +11,10 @@
   * [DAQ Server](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Server)
   * [Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setup-Viewer-Application)
 
-* Quick Tutorial
-  * [scanConsole -W]
-  * [dbAccessor]
+* Usage
+  * [mechanism of scan+Local DB]
+    * [scanConsole -W]
+    * [dbAccessor]
   * [Viewer Application]
 
 * [Local DB SW in YARR](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
