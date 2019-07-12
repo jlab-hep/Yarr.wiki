@@ -27,6 +27,7 @@ This page describes about libraries required for Local DB
     </div></details>
 
 ## For DB Server
+  * [Local DB Tools](https://github.com/jlab-hep/localDB-tools.git)
   * Libraries (MongoDB (v3.6.3), Python3)
     <details><summary>yum packages</summary><div>
     
