@@ -37,6 +37,8 @@
   * [user](https://github.com/jlabhep/Yarr/wiki/user)
   * [GridFS](https://github.com/jlabhep/Yarr/wiki/GridFS)
 
+* [Advance](https://github.com/jlab-hep/Yarr/wiki/Advance)
+  * [Build a Master Server](https://github.com/jlab-hep/Yarr/wiki/Build-a-Master-Server)
 --------
 
 * [Page for old-DB-SW](https://github.com/jlab-hep/Yarr/wiki/Page-for-oldDB)
