@@ -16,7 +16,7 @@ db.createRole(
    }
 )
 ```
-[ref] (https://docs.mongodb.com/manual/tutorial/change-own-password-and-custom-data/)
+[ref](https://docs.mongodb.com/manual/tutorial/change-own-password-and-custom-data/)
 
 
 ## Create an administrator user
@@ -66,6 +66,6 @@ db.updateUser(
    }
 )
 ```
-[ref] (https://docs.mongodb.com/manual/tutorial/change-own-password-and-custom-data/)
+[ref](https://docs.mongodb.com/manual/tutorial/change-own-password-and-custom-data/)
 
 
