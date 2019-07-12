@@ -16,6 +16,7 @@ This page describes how to setup Viewer Application in DB Server
   * create the config file
 
     ```bash
+    $ git clone https://github.com/jlab-hep/localDB-tools.git
     $ cd localDB-tools/setting
     $ ./start_viewer.sh [-i ip address (option)] [-p port (option)]
     # Set ip address and port where MongoDB is running
