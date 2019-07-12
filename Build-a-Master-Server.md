@@ -1,7 +1,9 @@
 # Manage Users
 
-## Create a role
+## Ready
+As a administrator, 
 
+### Create a new role
 ```
 use admin
 db.createRole(
@@ -18,8 +20,7 @@ db.createRole(
 ```
 [ref](https://docs.mongodb.com/manual/tutorial/change-own-password-and-custom-data/)
 
-
-## Create an administrator user
+### Create an administrator user
 ```
 use admin
 db.createUser(
@@ -31,8 +32,8 @@ db.createUser(
 )
 ```
 
-## Create a normal user
-### Read and Write
+### Create a normal user
+* Read and Write privilege
 ```
 use localdb
 db.createUser(
@@ -44,7 +45,7 @@ db.createUser(
 )
 ```
 
-### Read only
+* Read only privilege
 ```
 use localdb
 db.createUser(
@@ -56,7 +57,23 @@ db.createUser(
 )
 ```
 
-## Change password
+## Start a mongo server with authentication
+Add below in the configuration file, then restart the mongo server.
+```
+security:
+    authorization: enabled
+```
+
+or add `--auth` when you type `mongodb`
+
+
+## As a mongo user
+### Connect
+`mongo --host "your master server ip" --port 27017 -u "your user name" --authenticationDatabase 'localdb' -p`
+
+then, input password
+
+### Change password
 ```
 use localdb
 db.updateUser(
