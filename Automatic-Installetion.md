@@ -11,22 +11,15 @@ Contents
 # Pre Requirements
   * centOS7
   * sudo user account (for installation)
-  * git         
+  * git, net-tools      
 
     ```bash
-    $ sudo yum install git
-    ```
-  * net-tools
-
-    ```bash
-    $ sudo yum install net-tools
+    $ sudo yum install git net-tools
     ```
 
 # Libraries Installation
 
 ## For DB Server
-
-<details><div>
 
 * Installer: `localDB-tools/setting/db_server_install.sh` 
 
@@ -40,7 +33,6 @@ Contents
   * Open firewall port
   * Initialize Local DB
   * Start MongoDB service
-  * <span style="color:red">required user account who is authorized for sudo in computer</span>
 
     ```bash
     $ git clone https://github.com/jlab-hep/localDB-tools.git
@@ -57,13 +49,9 @@ Contents
     # ---> process will be proceed
     ```
 
-</div></details>
-
 Next step: [Setup Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setup-Viewer-Application)
 
 ## For DAQ Server
-
-<details><div>
 
 * Installer: `YARR/localdb/db_yarr_install.sh`
 
@@ -81,8 +69,6 @@ Next step: [Setup Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setu
     $ cd localdb
     $ sudo ./db_yarr_install.sh
     ```
-
-</div></details>
 
 Next step: [Setup DAQ Server](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Server)
 
