@@ -17,8 +17,6 @@ This page describes about libraries required for Local DB
     * epel-release.noarch
     * centos-release-scl.noarch
     * bc.x86_64
-    * rh-mongodb36-mongo-cxx-driver-devel.x86_64 (v3.2.0)
-    * rh-mongodb36-boost-devel.x86_64
     * mongodb-org.x86_64
     * devtoolset-7.x86_64
     * gnuplot.x86_64
