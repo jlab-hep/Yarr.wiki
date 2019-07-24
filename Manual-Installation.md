@@ -116,8 +116,10 @@ Local DB tools need some python modules.
   ```bash
   $ sudo pip3 install \
   arguments \
+  coloredlogs \
   Flask \
   Flask-PyMongo \
+  Flask-HTTPAuth \
   pdf2image \
   Pillow \
   prettytable \
@@ -127,16 +129,14 @@ Local DB tools need some python modules.
   pytz \
   madplotlib \
   numpy \
-  plotly
+  plotly \
+  requests \
+  tzlocal
   ```
-
-</div></details>
 
 Next step: [Setup Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setup-Viewer-Application)
 
 ## For DAQ Server
-
-<details><div>
 
 ### 1) yum install
 
@@ -146,8 +146,6 @@ Next step: [Setup Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setu
   $ sudo yum install -y　\
   epel-release.noarch \
   centos-release-scl.noarch \
-  rh-mongodb36-mongo-cxx-driver-devel.x86_64 \
-  rh-mongodb36-boost-devel.x86_64 \
   openssl-devel
   bc.x86_64 \
   wget.x86_64 \
@@ -161,30 +159,30 @@ Next step: [Setup Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setu
   python36-tkinter \
   ```
 
-- Load path
+### 2) Python Module install
+
+Local DB tools need some python modules.
+
   ```bash
-  $ source /opt/rh/devtoolset-7/enable
-  $ source /opt/rh/rh-mongodb36/enable
+  $ sudo pip3 install \
+  arguments \
+  coloredlogs \
+  Flask \
+  Flask-PyMongo \
+  Flask-HTTPAuth \
+  pdf2image \
+  Pillow \
+  prettytable \
+  pymongo \
+  python-dateutil \
+  PyYAML \
+  pytz \
+  madplotlib \
+  numpy \
+  plotly \
+  requests \
+  tzlocal
   ```
-
-- Confirmation
-
-  ```
-  $ echo $(pkg-config --cflags --libs libmongocxx)
-  -I/opt/rh/rh-mongodb36/root/usr/include/mongocxx/v_noabi 
-  -I/opt/rh/rh-mongodb36/root/usr/include/bsoncxx/v_noabi 
-  -L/opt/rh/rh-mongodb36/root/usr/lib64 -lmongocxx -lbsoncxx  
-  ```
-
-  - The header files will be at
-
-    `/opt/rh/rh-mongodb36/root/usr/include`
-
-  - The libraries will be at
-    
-    `/opt/rh/rh-mongodb36/root/usr/lib64`
-
-</div></details>
 
 Next step: [Setup DAQ Server](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Server)
 
