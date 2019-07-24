@@ -26,8 +26,6 @@ Contents
 
 ## For DB Server
 
-<details><div>
-
 ### 1) MongoDB
 
 Please look at @Install MongoDB Community Edition on Linux](https://docs.mongodb.com/v3.6/administration/install-on-linux/) to install mongoDB server and client.
