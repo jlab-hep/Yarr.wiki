@@ -26,6 +26,30 @@ This page describes about libraries required for Local DB
     ---
     </div></details>
 
+    <details><summary>pip modules</summary><div>
+
+    pip install ...
+    ---
+    * arguments
+    * coloredlogs
+    * Flask
+    * Flask-PyMongo
+    * Flask-HTTPAuth 
+    * pdf2image 
+    * Pillow 
+    * prettytable
+    * pymongo
+    * python-dateutil
+    * PyYAML
+    * pytz
+    * matplotlib
+    * numpy
+    * plotly
+    * requests
+    * tzlocal
+    ---
+    </div></details>
+
 ## For DB Server
   * [Local DB Tools](https://github.com/jlab-hep/localDB-tools.git)
   * Libraries (MongoDB (v3.6.3), Python3)
@@ -53,8 +77,10 @@ This page describes about libraries required for Local DB
     pip install ...
     ---
     * arguments
+    * coloredlogs
     * Flask
-    * Flask-PyMongo 
+    * Flask-PyMongo
+    * Flask-HTTPAuth 
     * pdf2image 
     * Pillow 
     * prettytable
@@ -66,6 +92,7 @@ This page describes about libraries required for Local DB
     * numpy
     * plotly
     * requests
+    * tzlocal
     ---
     </div></details>
 
