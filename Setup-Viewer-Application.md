@@ -27,7 +27,7 @@ This page describes how to setup Viewer Application in DB Server
   > y
   # Answer here
   Done.
-  $ python3 app.py --config /home/kubota/lazulite/work/db/localDB-tools/viewer/conf.yml &
+  $ python3 app.py --config path/to/localDB-tools/viewer/conf.yml &
   # -> Try accessing the DB viewer in your web browser
   #    From the DAQ machine: http://localhost:5000/localdb/
   #    From other machines : http://"HOST IP ADDRESS"/localdb/
