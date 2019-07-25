@@ -38,38 +38,36 @@ Contents
     $ git clone https://github.com/jlab-hep/localDB-tools.git
     $ cd localDB-tools/setting
     $ ./db_server_install.sh
-    This script performs ...
+    [LDB] This script performs ...
 
-     - Install yum packages: '/work/lazulite/localDB-tools/setting/requirements-yum.txt'
-            $ sudo yum install $(cat /work/lazulite/localDB-tools/setting/requirements-yum.txt)
-     - Install pip modules: '/work/lazulite/localDB-tools/setting/requirements-pip.txt'
-            $ sudo pip3 install $(cat /work/lazulite/localDB-tools/setting/requirements-pip.txt)
-     - Start Apache Service:
-            $ sudo /usr/sbin/setsebool -P httpd_can_network_connect 1
-            $ sudo firewall-cmd --add-service=http --permanent
-            $ sudo firewall-cmd --reload
-            $ sudo systemctl start httpd
-     - Initialize Local DB Server:
-            IP address: 192.168.1.43
-            port      : 27017
-            Backup data in Local DB ('/var/lib/mongo') into '/var/lib/mongo-190726.tar.gz'
-            Reset data in Local DB
-     - Start MongoDB Service:
-            $ sudo firewall-cmd --zone=public --add-port=27017/tcp --permanent
-            $ sudo firewall-cmd --reload
-            $ sudo systemctl start mongod
-            $ sudo systemctl enable mongod
+    [LDB]  - Install yum packages: '~/localDB-tools/setting/requirements-yum.txt'
+    [LDB]         $ sudo yum install $(cat ~/localDB-tools/setting/requirements-yum.txt)
+    [LDB]  - Install pip modules: '~/localDB-tools/setting/requirements-pip.txt'
+    [LDB]         $ sudo pip3 install $(cat ~/localDB-tools/setting/requirements-pip.txt)
+    [LDB]  - Start Apache Service:
+    [LDB]         $ sudo /usr/sbin/setsebool -P httpd_can_network_connect 1
+    [LDB]         $ sudo firewall-cmd --add-service=http --permanent
+    [LDB]         $ sudo firewall-cmd --reload
+    [LDB]         $ sudo systemctl start httpd
+    [LDB]  - Initialize Local DB Server:
+    [LDB]         IP address: XXX.XXX.XX.XX
+    [LDB]         port      : 27017
+    [LDB]         Backup data in Local DB ('/var/lib/mongo') into '/var/lib/mongo-190726.tar.gz'
+    [LDB]         Reset data in Local DB
+    [LDB]  - Start MongoDB Service:
+    [LDB]         $ sudo firewall-cmd --zone=public --add-port=27017/tcp --permanent
+    [LDB]         $ sudo firewall-cmd --reload 
+    [LDB]         $ sudo systemctl start mongod
+    [LDB]         $ sudo systemctl enable mongod
 
-    Continue? [y/n]
+    [LDB] Continue? [y/n]
     > y
-    # Answer here  
+    # answer here after confirmation
 
-    [sudo] password for ${USER}: XXXXXX
-    # Enter password
-    # ---> process will be proceed
+    [sudo] password:
+    [LDB] OK!
     <lots of texts>
-
-    Finished installation!!
+    [2019-07-26 07:05:37]  [LDB] Done.
     ```
 
 Next step: [Setup Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setup-Viewer-Application)
@@ -90,7 +88,18 @@ Next step: [Setup Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setu
     $ cd YARR
     $ git checkout devel-localdb    
     $ cd localdb
-    $ sudo ./db_yarr_install.sh
+    $ ./db_yarr_install.sh
+    [LDB] This script performs ...
+
+    [LDB]  - Install yum packages: '~/YARR/localdb/setting/requirements-yum.txt'
+    [LDB]         $ sudo yum install $(cat ~/YARR/localdb/setting/requirements-yum.txt)
+    [LDB]  - Install pip modules: '~/YARR/localdb/setting/requirements-pip.txt'
+    [LDB]         $ sudo pip3 install $(cat ~/YARR/localdb/setting/requirements-pip.txt)
+    [LDB] Continue? [y/n]
+    > y
+
+    [sudo] password:
+    [LDB] OK!
     ```
 
 Next step: [Setup DAQ Server](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Server)
