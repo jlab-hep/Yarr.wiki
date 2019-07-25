@@ -7,7 +7,6 @@
       "hostIp": "127.0.0.1",
       "hostPort": "27017",
       "dbName": "localdb",
-      "cachePath": "${HOME}/.yarr/localdb",
       "stage": [
           "Bare Module",
           "Wire Bonded",
@@ -43,14 +42,13 @@
   - hostIp : ip address of DB server (default: 127.0.0.1)
   - port : port number where Local DB is running (default: 27017)
   - dbName : database name (default: "localdb")
-  - cachePath : path to local db directory (default: ${HOME}/.yarr/localdb)
   - stage : the list of the stages for Module Production
   - environment : the list of the DCS keywords for DCS data
   - component : the list of the components for registration of the Module
   
   </div></details> 
 
-  <details><summary>address.json</summary><div>
+  <details><summary>site.json</summary><div>
 
   ```json
   {
@@ -71,11 +69,11 @@
   {
       "userName": "${USER}",
       "institution": "${HOSTNAME}",
-      "userIdentity": "default"
+      "description": "default"
   }
   ```
   - userName : user's name (default: $USER)
   - institution : user's institution (default: $HOSTNAME)
-  - userIdentity : user's keyword (default: "default")
+  - description : user's description (default: "default")
 
   </div></details>
