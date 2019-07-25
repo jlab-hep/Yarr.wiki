@@ -63,7 +63,7 @@
 
   </div></details>
 
-  <details><summary>${USER}_user.json</summary><div>
+  <details><summary>user.json</summary><div>
 
   ```json
   {
