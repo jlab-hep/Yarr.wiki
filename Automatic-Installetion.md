@@ -37,16 +37,39 @@ Contents
     ```bash
     $ git clone https://github.com/jlab-hep/localDB-tools.git
     $ cd localDB-tools/setting
-    $ sudo ./db_server_install.sh
-    Local DB Server IP address: XXX.XXX.XXX.XXX
-      
-    Are you sure that's correct? [y/n]
-    y
+    $ ./db_server_install.sh
+    This script performs ...
+
+     - Install yum packages: '/work/lazulite/localDB-tools/setting/requirements-yum.txt'
+            $ sudo yum install $(cat /work/lazulite/localDB-tools/setting/requirements-yum.txt)
+     - Install pip modules: '/work/lazulite/localDB-tools/setting/requirements-pip.txt'
+            $ sudo pip3 install $(cat /work/lazulite/localDB-tools/setting/requirements-pip.txt)
+     - Start Apache Service:
+            $ sudo /usr/sbin/setsebool -P httpd_can_network_connect 1
+            $ sudo firewall-cmd --add-service=http --permanent
+            $ sudo firewall-cmd --reload
+            $ sudo systemctl start httpd
+     - Initialize Local DB Server:
+            IP address: 192.168.1.43
+            port      : 27017
+            Backup data in Local DB ('/var/lib/mongo') into '/var/lib/mongo-190726.tar.gz'
+            Reset data in Local DB
+     - Start MongoDB Service:
+            $ sudo firewall-cmd --zone=public --add-port=27017/tcp --permanent
+            $ sudo firewall-cmd --reload
+            $ sudo systemctl start mongod
+            $ sudo systemctl enable mongod
+
+    Continue? [y/n]
+    > y
     # Answer here  
-    
+
     [sudo] password for ${USER}: XXXXXX
     # Enter password
     # ---> process will be proceed
+    <lots of texts>
+
+    Finished installation!!
     ```
 
 Next step: [Setup Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setup-Viewer-Application)
