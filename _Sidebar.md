@@ -17,12 +17,6 @@
     * [dbAccessor]
   * [Viewer Application]
 
-* [Local DB SW in YARR](https://github.com/jlab-hep/Yarr/wiki/Quick-tutorial-for-latest)
-  * [Login DB system](https://github.com/jlab-hep/Yarr/wiki/dbLogin)
-  * [Config creation](https://github.com/jlab-hep/Yarr/wiki/config-files)
-  * [DCS registration](https://github.com/jlab-hep/Yarr/wiki/DCS-information)
-  * [scanConsole (in edit)](https://github.com/jlab-hep/Yarr/wiki/detailScan)
-
 * [LocalDB tools](https://github.com/jlab-hep/Yarr/wiki/LocalDB-tools)
   * [Viewer(web interface)](https://github.com/jlab-hep/Yarr/wiki/Viewer)
   * [Sync](https://github.com/jlab-hep/Yarr/wiki/sync-tool)
