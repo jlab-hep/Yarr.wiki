@@ -6,7 +6,6 @@ Contents
 * [Libraries Installation](#Libraries-Installation)
   * [For DB Server](#For-DB-Server)
   * [For DAQ Server](#For-DAQ-Server)
-* [FAQ](#FAQ)
 
 # Pre Requirements
   * centOS7
