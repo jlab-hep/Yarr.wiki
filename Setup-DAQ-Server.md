@@ -15,7 +15,7 @@ This page describes how to setup Local DB system for YARR SW in DAQ Server
      * Site Config: ${HOME}/.yarr/localdb/site.json
      * User Config: ${HOME}/.yarr/localdb/user.json
   * Check Python Modules and Install the missing ones (`~/.local/lib`)
-  * Setup Local DB Tools (`~/.local/bin`)
+  * Setup Local DB Tools for DAQ Server (`~/.local/bin`)
      * localdbtool-upload
      * localdbtool-retrieve
   
