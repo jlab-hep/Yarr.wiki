@@ -11,10 +11,10 @@ Contents
 # Pre Requirements
   * centOS7
   * sudo user account (for installation)
-  * git, net-tools      
+  * git 
 
     ```bash
-    $ sudo yum install git net-tools
+    $ sudo yum install git
     ```
 
 # Libraries Installation
@@ -69,6 +69,8 @@ Contents
     <lots of texts>
     [2019-07-26 07:05:37]  [LDB] Done.
     ```
+
+
 
 Next step: [Setup Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setup-Viewer-Application)
 
