@@ -4,8 +4,8 @@ Contents
 ---
 
 * Supported OS
-* [Pre Requirements](#Pre-Requirements)
-* [Requirements](#Requirements)
+* Pre Requirements
+* Requirements
   * [Automatic Installation](https://github.com/jlab-hep/Yarr/wiki/Automatic-Installetion) 
   * [Manual Instllation](https://github.com/jlab-hep/Yarr/wiki/Manual-Installation)
 
@@ -16,7 +16,6 @@ Contents
 These requirements will be not set by the setting scripts so user have to prepare before the installation.
 * sudo user for the installation
 * git
-* net-tools
 * GUI for the Viewer Application
 
 ## Requirements

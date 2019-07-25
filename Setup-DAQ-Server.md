@@ -10,57 +10,44 @@ This page describes how to setup Local DB system for YARR SW in DAQ Server
 
   <span style="color:red">__recommendation: non-sudo execution__</span>
 
-  <span style="color:red">__This script should be run once for starting Viewer Application.__</span><br>
-  <span style="color:red">__After the second run, the existing config could be overwritten.__</span>
-
-  * make cache directory
-  * make database config files
-
-    ```bash   
-    $ git clone https://gitlab.cern.ch/YARR/YARR.git
-    $ checkout devel-localdb
-    $ cd YARR/localdb
-    $ ./setup_db.sh
-    Enter the institution name where this machine (MAC address: ${macaddress}) is or 'exit' ...
-    # Answer here and write this information to site config (address.json)
-    ABC Laboratyry
+  * Create config files
+     * DB Config: ${HOME}/.yarr/localdb/database.json
+     * Site Config: ${HOME}/.yarr/localdb/site.json
+     * User Config: ${HOME}/.yarr/localdb/user.json
+  * Check Python Modules and Install the missing ones (`~/.local/lib`)
+  * Setup Local DB Tools (`~/.local/bin`)
+     * localdbtool-upload
+     * localdbtool-retrieve
   
-    MongoDB Server Information
-      IP address: 127.0.0.1
-      port: 27017
-
-    Test Site Information
+  ```bash   
+  $ git clone https://gitlab.cern.ch/YARR/YARR.git
+  $ checkout devel-localdb
+  $ cd YARR/localdb
+  $ ./setup_db.sh
+  [LDB] Check the exist site config...NG!
+  
+  [LDB] Enter the institution name where this machine is, or 'exit' ... 
+  # Answer here
+  > Tokyo Institute of Technology
+  
+  [LDB] Confirmation
+  	-----------------------
+  	--  Mongo DB Server  --
+  	-----------------------
+  	IP address: 127.0.0.1
+  	port: 27017
+  	-----------------
+  	--  Test Site  --
+  	-----------------
       MAC address: XX.XX.XX.XX.XX.XX
       Machine Name: ${HOSTNAME}
-      Institution: ABC Laboratyry
-    
-    Are you sure that's correct? [y/n]
-    # Answer here and move on following process
-    y
-    ```
-
-  Cache Directory `localdb` will be created in `${HOME}/.yarr`
-
-  <details><summary>directory structure</summary><div>
-
-  ```
-  ${HOME}
-  |-- .yarr
-         |-- localdb
-                |-- etc
-                |    |-- database.json
-                |    |-- address.json
-                |    |-- ${USER}_user.json
-                |-- lib
-                |-- tmp
-                |    |-- _db
-                |    |-- _failed
-                |    |-- _log
-                |-- var
-                     |-- cache
-                           |-- _scan
-  ```
+  	Institution: Tokyo_Institute_of_Technology
   
-  </div></details>
+  [LDB] Are you sure that is correct? [y/n]
+  # Answer here and move on following process
+  > y
+  <lots of texts>
+  This description is saved as path/to/YARR/localdb/README
+  ```
 
   Check default database config files [here](https://github.com/jlab-hep/Yarr/wiki/database-config-file).

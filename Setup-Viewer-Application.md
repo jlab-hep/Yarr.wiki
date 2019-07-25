@@ -15,20 +15,26 @@ This page describes how to setup Viewer Application in DB Server
 
   * create the config file
 
-    ```bash
-    $ git clone https://github.com/jlab-hep/localDB-tools.git
-    $ cd localDB-tools/setting
-    $ ./start_viewer.sh [-i ip address (option)] [-p port (option)]
-    # Set ip address and port where MongoDB is running
-    # if you run the Viewer Application in the server
-    # different from the one MongoDB is running
-    Local DB Server IP address: XXX.XXX.XXX.XXX
-    Local DB Server port: XXXXX
+  ```bash
+  $ git clone https://github.com/jlab-hep/localDB-tools.git
+  $ cd localDB-tools/setting
+  $ ./start_viewer.sh
+  Local DB Server IP address: 127.0.0.1
+  Local DB Server port: 27017
+  Viewer Application Config: path/to/localDB-tools/viewer/conf.yml
+ 
+  Are you sure that is correct? [y/n]
+  > y
+  # Answer here
+  Done.
+  $ python3 app.py --config /home/kubota/lazulite/work/db/localDB-tools/viewer/conf.yml &
+  # -> Try accessing the DB viewer in your web browser
+  #    From the DAQ machine: http://localhost:5000/localdb/
+  #    From other machines : http://"HOST IP ADDRESS"/localdb/
+  ```
+  Additional options:<br>
+  Set IP address of the Local DB Server
+  - **-i ``<IP address>``** : Local DB server IP address, default: 127.0.0.1
+  - **-p ``<port>``** : Local DB server port, default: 27017
+  - **-c ``<config>``** : Viewer Application config file name, default: conf.yml
 
-    Are you sure that's correct? [y/n]
-    y
-    # Answer here
-    # ---> start the Viewer Application
-    # ---> you can check the page in the local web browser
-    #      by accessing http://localhost:5000/localdb/
-    ```

@@ -5,47 +5,52 @@ This page describes about libraries required for Local DB
 
 ## For DAQ Server
   * [YARR](https://gitlab.cern.ch/YARR/YARR)
-    (currently "devel-localdb" branch is development branch of Localdb)
+    (currently ["devel-localdb" branch](https://gitlab.cern.ch/YARR/YARR/tree/devel-localdb) is development branch of Localdb)
   
-  * Libraries (MongoDB (v3.6.3), mongocxx (v3.2.0), OpenSSL)
+  * Libraries (MongoDB (v3.6.3), OpenSSL)
     <details><summary>yum packages</summary><div>
     
-    yum install ...
-    ---
-    * git
-    * net-tools
-    * epel-release.noarch
-    * centos-release-scl.noarch
-    * bc.x86_64
-    * mongodb-org.x86_64
-    * devtoolset-7.x86_64
-    * gnuplot.x86_64
-    * openssl-devel
-    ---
+    ```
+    $ sudo yum install \
+    epel-release.noarch \
+    centos-release-scl.noarch \
+    bc.x86_64 \
+    mongodb-org.x86_64 \
+    devtoolset-7.x86_64 \
+    gnuplot.x86_64 \
+    openssl-devel \
+    python.x86_64 \
+    python36 \
+    python36-devel \
+    python36-pip \
+    python36-tkinter 
+    ```
+
     </div></details>
 
     <details><summary>pip modules</summary><div>
 
-    pip install ...
-    ---
-    * arguments
-    * coloredlogs
-    * Flask
-    * Flask-PyMongo
-    * Flask-HTTPAuth 
-    * pdf2image 
-    * Pillow 
-    * prettytable
-    * pymongo
-    * python-dateutil
-    * PyYAML
-    * pytz
-    * matplotlib
-    * numpy
-    * plotly
-    * requests
-    * tzlocal
-    ---
+    ```
+    $ sudo pip3 install \
+    arguments \
+    coloredlogs \
+    Flask \
+    Flask-PyMongo \
+    Flask-HTTPAuth \
+    pdf2image \
+    Pillow \
+    prettytable \
+    pymongo \
+    python-dateutil \
+    PyYAML \
+    pytz \
+    matplotlib \
+    numpy \
+    plotly \
+    requests \
+    tzlocal 
+    ```
+
     </div></details>
 
 ## For DB Server
@@ -53,45 +58,47 @@ This page describes about libraries required for Local DB
   * Libraries (MongoDB (v3.6.3), Python3)
     <details><summary>yum packages</summary><div>
     
-    yum install ...
-    ---
-    * epel-release.noarch
-    * centos-release-scl.noarch
-    * bc.x86_64
-    * mongodb-org.x86_64
-    * devtoolset-7.x86_64
-    * gnuplot.x86_64
-    * python.x86_64
-    * httpd.x86_64
-    * python36
-    * python36-devel
-    * python36-pip
-    * python36-tkinter
-    ---
+    ```
+    $ sudo yum install \
+    epel-release.noarch \
+    centos-release-scl.noarch \
+    bc.x86_64 \
+    mongodb-org.x86_64 \
+    devtoolset-7.x86_64 \
+    gnuplot.x86_64 \
+    python.x86_64 \
+    httpd.x86_64 \
+    python36 \
+    python36-devel \
+    python36-pip \
+    python36-tkinter 
+    ```
+
     </div></details>
 
     <details><summary>pip modules</summary><div>
 
-    pip install ...
-    ---
-    * arguments
-    * coloredlogs
-    * Flask
-    * Flask-PyMongo
-    * Flask-HTTPAuth 
-    * pdf2image 
-    * Pillow 
-    * prettytable
-    * pymongo
-    * python-dateutil
-    * PyYAML
-    * pytz
-    * matplotlib
-    * numpy
-    * plotly
-    * requests
-    * tzlocal
-    ---
+    ```
+    $ sudo pip3 install \
+    arguments \
+    coloredlogs \
+    Flask \
+    Flask-PyMongo \
+    Flask-HTTPAuth \
+    pdf2image \
+    Pillow \
+    prettytable \
+    pymongo \
+    python-dateutil \
+    PyYAML \
+    pytz \
+    plotly \
+    matplotlib \
+    numpy \
+    requests \
+    tzlocal
+    ```
+
     </div></details>
 
   * PyROOT for making plots by the Viewer

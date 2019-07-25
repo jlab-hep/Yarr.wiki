@@ -13,14 +13,9 @@ Contents
   * sudo user account (for installation)
   * git         
 
-    ```bash
-    $ sudo yum install git
-    ```
-  * net-tools
-
-    ```bash
-    $ sudo yum install net-tools
-    ```
+  ```bash
+  $ sudo yum install git
+  ```
 
 # Libraries Installation
 
@@ -37,6 +32,7 @@ Please look at @Install MongoDB Community Edition on Linux](https://docs.mongodb
   - Add yum repository
 
     Create `/etc/yum.repos.d/mongodb-org-3.6.repo` as below:
+
     ```bash
     [mongodb-org-3.6]
     name=MongoDB Repository
@@ -54,7 +50,8 @@ Please look at @Install MongoDB Community Edition on Linux](https://docs.mongodb
 
 - Start and Confirmation
 
-  Change host IP address (default: '127.0.0.1') in MongoDB config file `/etc/mongod.conf` if you will access Local DB Server from another DAQ machine__:
+  Add bindIp (default: '127.0.0.1') in MongoDB config file `/etc/mongod.conf`:
+
   ```yaml
   # mongod.conf
   .
@@ -62,9 +59,9 @@ Please look at @Install MongoDB Community Edition on Linux](https://docs.mongodb
   .
   # network interfaces
   net:
-    bindIp: 127.0.0.1, "HOST IP ADDRESS"  
+    bindIp: 127.0.0.1,"HOST IP ADDRESS"  
     # Listen to local interface only, comment to listen on all interfaces.
-    port: 27000
+    port: 27017
   ```
 
   And start MongoDB service and confirm it works.
@@ -109,7 +106,7 @@ Please look at @Install MongoDB Community Edition on Linux](https://docs.mongodb
 
 - Module Installation
 
-Local DB tools need some python modules.
+  Local DB tools need some python modules.
 
   ```bash
   $ sudo pip3 install \
@@ -150,7 +147,6 @@ Next step: [Setup Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setu
   mongodb-org.x86_64 \
   gnuplot.x86_64 \
   python.x86_64 \
-  httpd.x86_64 \
   python36 \
   python36-devel \
   python36-pip \
@@ -240,6 +236,53 @@ Next step: [Setup DAQ Server](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Se
 
 </div></details>
 
+## Q. How to access the Local DB from another machine (not localhost)
+
+<details><summary>A. Opening firewall port is required for accessing Local DB from another machine</summary><div>
+
+1. Confirm config file
+
+   Add bindIp (default: '127.0.0.1') in MongoDB config file `/etc/mongod.conf`:
+ 
+   ```yaml
+   # mongod.conf
+   .
+   .
+   .
+   # network interfaces
+   net:
+     bindIp: 127.0.0.1,"<HOST IP ADDRESS> or <HOSTNAME>"  
+     # Listen to local interface only, comment to listen on all interfaces.
+     port: 27017
+   ```
+ 
+   And start MongoDB service and confirm it works.
+ 
+   ```bash
+   $ sudo systemctl restart mongod.service
+   ```
+
+2. Open port
+
+   ```bash
+   $ sudo firewall-cmd --zone=public --add-port=27017/tcp --permanent
+   $ sudo firewall-cmd --reload
+   ```
+
+3. Confirm if the setting was successful
+
+   Access `$ mongo --host "HOST IP ADDRESS"` from another machine.
+
+   ```bash
+   $ mongo -host "HOST IP ADDRESS"
+   MongoDB shell version v3.6.8
+   connecting to: mongodb://"HOST IP ADDRESS":27017
+   MongoDB server version: 3.6.8
+   Server has startup warnings: 
+   ```
+
+</div></details>
+
 ## Q. How to access the Viewer Application from another machine (not localhost)
 
 <details><summary>A. Apache is required for accessing Viewer from another machine</summary><div>
@@ -261,8 +304,6 @@ Next step: [Setup DAQ Server](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Se
 
    ```bash
    $ sudo firewall-cmd --add-service=http --permanent
-   $ sudo firewall-cmd --reload
-   $ sudo firewall-cmd --zone=public --add-port=5000/tcp --permanent
    $ sudo firewall-cmd --reload
    ```
 
