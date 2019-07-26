@@ -14,6 +14,7 @@ e.g.)
 	"startTime" : ISODate("2019-04-17T08:05:33.240Z"),
 	"passed" : true,
 	"problems" : true,
+        "qaTest" : false,
         "summary" : false,
         "dummy" : "false",
 	"state" : "ready",
