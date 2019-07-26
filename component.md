@@ -9,11 +9,12 @@ e.g.) chip component
 	},
 	"serialNumber" : "RD53A-002_chip1",
 	"componentType" : "Front-end Chip",
+        "children" : -1,
 	"chipType" : "RD53A",
 	"chipId" : 0,
-	"address" : "XX:XX:XX:XX:XX:XX",
+	"address" : "5d3a3d8dcf401b22f5d9b6c6",
 	"user_id" : "5cb6dace8b6de042ef053b72",
-	"dbVersion" : 1.0
+	"dbVersion" : 1
 }
 ```
 
@@ -30,9 +31,10 @@ e.g.) module component
 	"chipType" : "RD53A",
 	"componentType" : "Module",
 	"children" : 1,
-	"address" : "XX:XX:XX:XX:XX:XX",
+        "chipId" : -1,
+	"address" : "5d3a3d8dcf401b22f5d9b6c6",
 	"user_id" : "5cb6dace8b6de042ef053b72",
-	"dbVersion" : 1.0
+	"dbVersion" : 1
 }
 ```
 
@@ -46,8 +48,8 @@ e.g.) module component
 * `serialNumber` : the serial number of this component
 * `chipType` : the asic type of the chip
 * `componentType` : the type of component (e.g. "Module", "Front-end Chip")
-* `chipId` : chip ID (only written in the document of the component "Front-end Chip")
-* `children` : the number of children which this component has (only written in the document of parent component)
-* `address` : MAC address of the machine where you register this component
+* `chipId` : chip ID
+* `children` : the number of children which this component has
+* `address` : document id of the site where you register this component
 * `user_id` : document id of the user who registered this component
 * `dbVersion` : the version of Database
