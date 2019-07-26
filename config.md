@@ -12,7 +12,7 @@ e.g.)
 		"cts" : ISODate("2019-04-17T08:07:55.710Z"),
 		"mts" : ISODate("2019-04-17T08:07:55.710Z")
 	},
-	"dbVersion" : 0.9
+	"dbVersion" : 1
 }
 ```
 
