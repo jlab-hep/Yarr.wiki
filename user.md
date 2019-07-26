@@ -10,8 +10,9 @@ e.g.)
 	"userName" : "Arisa_Kubota",
 	"userIdentity" : "default",
 	"institution" : "Tokyo_Institute_Of_Technology",
+        "hostname" : "lazulite",
 	"userType" : "readWrite",
-	"dbVersion" : 1.0
+        "dbVersion" : 1.0
 }
 ```
 
@@ -24,6 +25,7 @@ e.g.)
   * `mts` : modified date
 * `userName` : user's name (<first name>_<last name>)
 * `userIdentity` : user's identity keyword
+* `hostname` : hostname of the machine
 * `institution` : the name of institution where user belongs
 * `userType` : the authority of this user
 * `dbVersion` :  the version of Database
