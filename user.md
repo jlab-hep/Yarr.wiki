@@ -10,8 +10,9 @@ e.g.)
 	"userName" : "Arisa_Kubota",
 	"userIdentity" : "default",
 	"institution" : "Tokyo_Institute_Of_Technology",
-        "hostname" : "lazulite",
-	"userType" : "readWrite",
+        "machine" : "5cb6dace8b6de042ef053abc",
+        "machineUser" : "kubota",
+        "userType" : "readWrite",
         "dbVersion" : 1.0
 }
 ```
@@ -25,7 +26,8 @@ e.g.)
   * `mts` : modified date
 * `userName` : user's name (<first name>_<last name>)
 * `userIdentity` : user's identity keyword
-* `hostname` : hostname of the machine
+* `machine` : document id of the site collection
+* `machineUser` : the environmental variable 'USER' of the machine
 * `institution` : the name of institution where user belongs
 * `userType` : the authority of this user
 * `dbVersion` :  the version of Database
