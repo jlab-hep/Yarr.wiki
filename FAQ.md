@@ -138,3 +138,82 @@
 
 </div></details>
 
+## Q. '#DB ERROR# The connection of Local DB mongodb://127.0.0.1:27017 is BAD.' is displayed.
+
+<details><summary>A. Connection check by `localdbtool-upload init` is failed by some reasons.</summary><div>
+
+1. Uncompleted the setup of Local DB Server
+
+   You can check is as following:
+   ```bash
+   $ mongo
+   # i. MongoDB not installed
+   bash: mongo: command not found
+   
+   # ii. MongoDB not started
+   <some texts>
+   exception: connect failed
+   ```
+
+   1. MongoDB not installed
+
+      You can setup Local DB Server automatically by the script:
+      ```bash
+      $ git clone https://github.com/jlab-hep/localDB-tools.git
+      $ cd localDB-tools/setting
+      $ sudo ./db_server_install.sh
+      ```
+      Check [Setup Local DB Server](#Setup-Local-DB-Server) for more detail.
+
+   2. MongoDB not started
+
+      You can start/restart/enable Mongo DB by systemctl (centOS7):
+      ```bash
+      $ systemctl restart mongod.service
+      $ systemctl enable mongod.service
+      ```
+
+2. Mistake Local DB Server Information
+
+   Confirm the database config file and set it properly.
+   ```json
+   {
+       "hostIp": "127.0.0.1",
+       "hostPort": "27000",
+       "dbName": "localdb",
+       "stage": [
+           "Bare Module",
+           "Wire Bonded",
+           "Potted",
+           "Final Electrical",
+           "Complete",
+           "Loaded",
+           "Parylene",
+           "Initial Electrical",
+           "Thermal Cycling",
+           "Flex + Bare Module Attachment",
+           "Testing"
+       ],
+       "environment": [
+           "vddd_voltage",
+           "vddd_current",
+           "vdda_voltage",
+           "vdda_current",
+           "hv_voltage",
+           "hv_current",
+           "temperature"
+       ],
+       "component": [
+           "Front-end Chip",
+           "Front-end Chips Wafer",
+           "Hybrid",
+           "Module",
+           "Sensor Tile",
+           "Sensor Wafer"
+       ]
+   }
+   ```
+   You might have to change 'hostIp' and 'hostPort' following your Local DB settings.
+
+</div></details>
+
