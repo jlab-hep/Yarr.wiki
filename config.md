@@ -1,5 +1,5 @@
 e.g.) 
-```
+```json
 {
 	"_id" : ObjectId("5cb6dedb8b6de0667e48d5ae"),
 	"filename" : "afterCfg.json",

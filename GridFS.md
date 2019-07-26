@@ -1,6 +1,6 @@
 ### fs.files
 e.g,)
-```
+```json
 {
 	"_id" : ObjectId("5cb6db928b6de04a4a3217a5"),
 	"length" : NumberLong(287),
@@ -22,7 +22,7 @@ e.g,)
 
 ### fs.chunks
 e.g.)
-```
+```json
 {
         "_id" : ObjectId("5c13532f8591295c0062b80b"),
         "files_id" : ObjectId("5cb6db928b6de04a4a3217a5"),

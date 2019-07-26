@@ -30,6 +30,8 @@
   * [componentTestRun](https://github.com/jlabhep/Yarr/wiki/componentTestRun)
   * [config](https://github.com/jlabhep/Yarr/wiki/config)
   * [user](https://github.com/jlabhep/Yarr/wiki/user)
+  * [institution](https://github.com/jlabhep/Yarr/wiki/institution)
+  * [environment](https://github.com/jlabhep/Yarr/wiki/environment)
   * [GridFS](https://github.com/jlabhep/Yarr/wiki/GridFS)
 
 * [FAQ](https://github.com/jlab-hep/Yarr/wiki/FAQ)

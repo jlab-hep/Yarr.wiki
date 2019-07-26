@@ -1,7 +1,7 @@
 schema
 
 e.g.)
-```
+```json
 {
 	"_id" : ObjectId("5cb6de4d8b6de062447c4c92"),
 	"sys" : {

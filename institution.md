@@ -1,6 +1,8 @@
+e.g.) 
+```json
 {
 	"_id" : ObjectId("5d3a3d8dcf401b22f5d9b6c6"),
-	"address" : "30:9c:23:ab:70:cf",
+	"address" : "XX:XX:XX:XX:XX:XX",
 	"institution" : "Tokyo_Institute_of_Technology",
 	"sys" : {
 		"cts" : ISODate("2019-07-25T23:38:53.612Z"),
@@ -10,3 +12,16 @@
 	"name" : "lazulite",
 	"dbVersion" : 1
 }
+```
+
+---
+
+* `_id` : document id
+* `sys` : system information of this document
+  * `rev` : the number of revision
+  * `cts` : created date
+  * `mts` : modified date
+* `address` : MAC address of the machine
+* `institution` : the name of institution
+* `name` : hostname/name of the machine
+* `dbVersion` :  the version of Database

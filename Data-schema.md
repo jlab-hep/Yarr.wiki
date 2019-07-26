@@ -25,6 +25,12 @@ Config file information
 * [**user**](https://github.com/jlabhep/Yarr/wiki/user) <br>
 User information
 
+* [**institution**](https://github.com/jlabhep/Yarr/wiki/institution) <br>
+Site information
+
+* [**environment**](https://github.com/jlabhep/Yarr/wiki/environment) <br>
+DCS information
+
 * [**fs.files**](https://github.com/jlabhep/Yarr/wiki/GridFS) (GridFS) <br>
 Binary (text) File information
 

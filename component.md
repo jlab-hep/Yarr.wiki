@@ -1,5 +1,5 @@
 e.g.) chip component
-```
+```json
 {
 	"_id" : ObjectId("5cb6db418b6de04719047503"),
 	"sys" : {
@@ -19,7 +19,7 @@ e.g.) chip component
 ```
 
 e.g.) module component
-```
+```json
 {
 	"_id" : ObjectId("5cb6db408b6de04719047502"),
 	"sys" : {

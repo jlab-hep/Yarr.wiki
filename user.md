@@ -1,5 +1,5 @@
 e.g.) 
-```
+```json
 {
 	"_id" : ObjectId("5cb6dace8b6de042ef053b72"),
 	"sys" : {
