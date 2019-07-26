@@ -1,0 +1,12 @@
+{
+	"_id" : ObjectId("5d3a3d8dcf401b22f5d9b6c6"),
+	"address" : "30:9c:23:ab:70:cf",
+	"institution" : "Tokyo_Institute_of_Technology",
+	"sys" : {
+		"cts" : ISODate("2019-07-25T23:38:53.612Z"),
+		"mts" : ISODate("2019-07-25T23:38:53.612Z"),
+		"rev" : 0
+	},
+	"name" : "lazulite",
+	"dbVersion" : 1
+}
