@@ -12,7 +12,7 @@ We can:
 ```
 git clone https://github.com/jlab-hep/localDB-tools.git
 cd localDB-tools/viewer
-source setup_viewer.sh
+./setup_viewer.sh
 ```
 
 ## b) configure
