@@ -17,7 +17,9 @@ e.g.)
 	"problems" : true,
 	"tx" : 0,
 	"rx" : 0,
-	"dbVersion" : 1.0,
+        "chipId" : 0,
+        "geomId" : 0,
+	"dbVersion" : 1,
 	"beforeCfg" : "5cb6db958b6de04a4a3217af",
 	"afterCfg" : "5cb6dba78b6de04a4a3217b0",
 	"attachments" : [
@@ -59,6 +61,8 @@ e.g.)
 * `problems` : 
 * `tx` : tx channel of this component in this test
 * `rx` : rx channel of this component in this test
+* `chipId` : chip ID
+* `geomId` : geometrical ID
 * `dbVersion` :  the version of Database
 * `beforeCfg` : chip config (before the test) id (document id in 'config' collection)
 * `afterCfg` : chip config (after the test) id (document id in 'config' collection)
