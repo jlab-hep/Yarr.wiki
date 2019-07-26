@@ -16,7 +16,7 @@ cd localDB-tools/viewer
 ```
 
 ## b) configure
-Edit `localDB-tools/viewer/my_web_configure.yml` as your setup.
+Edit `localDB-tools/viewer/conf.yml` as your setup.
 
 (You can copy it from `localDB-tools/scripts/yaml/web-conf.yml`)
 
@@ -26,7 +26,7 @@ Edit `localDB-tools/viewer/my_web_configure.yml` as your setup.
 # 3. Usage
 ```
 $ cd localDB-tools/viewer
-$ python app.py --config my_web_configure.yml
+$ python app.py --config conf.yml
 ```
 
 ![viewer_app](https://github.com/jlab-hep/localDB-tools/blob/devel/docs/images/viewer_app.png)
