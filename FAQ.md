@@ -1,5 +1,3 @@
-# FAQ
-
 ## Q. "No ROOT Software" is displayed in the browser by Viewer Application.
 
 <details><summary>A. PyROOT is required for displaying plots in browser</summary><div>
