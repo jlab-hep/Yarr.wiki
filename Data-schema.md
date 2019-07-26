@@ -2,7 +2,7 @@
 * **localdb** <br>
 Main database for YARR DB
 
-* **ldbtool** <br>
+* **localdbtool** <br>
 Database for using _synchronization DB_ function
 
 # Collections (= tables in SQL) name list
