@@ -11,7 +11,6 @@ e.g.)
 	"state" : "...",
 	"testType" : "std_digitalscan",
 	"testRun" : "5cb6db918b6de04a4a3217a2",
-	"qaTest" : false,
 	"runNumber" : 3119,
 	"passed" : true,
 	"problems" : true,
