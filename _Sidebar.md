@@ -14,12 +14,14 @@
 * [Quick Tutorial](https://github.com/jlab-hep/Yarr/wiki/Quick-Tutorial)
   * [Module Registration](https://github.com/jlab-hep/Yarr/wiki/Module-Registration)
   * [scanConsole -W](https://github.com/jlab-hep/Yarr/wiki/scanConsole)
-  * [dbAccessor]
+  * [DCS Registration](https://github.com/jlab-hep/Yarr/wiki/DCS-Registration)
 
 * [LocalDB tools](https://github.com/jlab-hep/Yarr/wiki/LocalDB-tools)
   * [Viewer(web interface)](https://github.com/jlab-hep/Yarr/wiki/Viewer)
   * [Sync](https://github.com/jlab-hep/Yarr/wiki/sync-tool)
   * [Archive data](https://github.com/jlab-hep/Yarr/wiki/archive-data)
+  * [Retrieve](https://github.com/jlab-hep/Yarr/wiki/Retrieve)
+  * [Upload](https://github.com/jlab-hep/Yarr/wiki/Upload)
 
 * [Data schema](https://github.com/jlab-hep/Yarr/wiki/Data-schema)
   * [component](https://github.com/jlabhep/Yarr/wiki/component)

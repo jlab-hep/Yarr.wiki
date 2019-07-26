@@ -1,6 +1,23 @@
 This page describes how to register the module data into Local DB.
 (<span style="color:red">PLAN: to be deleted and will prepare the script to download the component data from ITk PD.</span>) <br>
 
+### Requirements
+
+- DAQ Server with [required libraries installed](https://github.com/jlab-hep/Yarr/wiki/Installation)
+- DB Server with [required libraries installed](https://github.com/jlab-hep/Yarr/wiki/Installation)
+- Setup DAQ system: [setup_db.sh](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Server)
+- Compile scanConsole 
+
+```bash
+$ cd YARR
+$ git checkout devel-localdb
+$ mkdir build-localdb
+$ cd build-localdb
+$ cmake3 ../
+$ make -j4
+$ make install
+```
+
 ### Config files
 
 Prepare the component information file and user information file.<br>

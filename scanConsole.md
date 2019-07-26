@@ -19,7 +19,7 @@ $ make -j4
 $ make install
 ```
 
-### Command
+### Scan 
 
 ```bash
 $ bin/scanConsole \
@@ -122,7 +122,7 @@ Connecivity config file should be prepared properly.
  
    </div></details>
 
-### Command
+### Scan
 
 ```bash
 $ ./bin/scanConsole \
