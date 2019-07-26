@@ -14,14 +14,17 @@ e.g.)
 	"startTime" : ISODate("2019-04-17T08:05:33.240Z"),
 	"passed" : true,
 	"problems" : true,
+        "summary" : false,
+        "dummy" : "false",
 	"state" : "ready",
 	"stage" : "Wire Bonded",
 	"targetCharge" : 1000,
 	"targetTot" : 9,
+        "command" : "-c configs/connectivity/rd53a.json -r configs/controller/specCfg.json -s configs/scans/rd53a/std_digitalscan.json -W ",
 	"comments" : [ ],
 	"defects" : [ ],
 	"dbVersion" : 1.0,
-	"address" : "XX:XX:XX:XX:XX:XX",
+	"address" : "5d3a3d8dcf401b22f5d9b6c6",
 	"user_id" : "5cb6dace8b6de042ef053b72",
 	"ctrlCfg" : "5cb6de4d8b6de062447cvim4c95",
 	"scanCfg" : "5cb6de4d8b6de062447c4c96",
@@ -30,7 +33,9 @@ e.g.)
 		"EnMask",
 		"L1Dist",
 		"OccupancyMap"
-	]
+	],
+        "chipType" : "RD53A",
+        "environment" : "...",
 }
 ```
 
@@ -46,10 +51,13 @@ e.g.)
 * `startTime` : start time of the test
 * `passed`
 * `problems`
+* `summary` : boolean about representing ( true : this test is represented )
+* `dummy`
 * `state`
 * `stage` : the process stage
 * `targetCharge` : the target of the charge in tuning
 * `targetTot` : the target of the ToT in tuning
+* `command`
 * `comments` : comments about this test
 * `defects`
 * `dbVersion` : the version of Database
@@ -59,6 +67,5 @@ e.g.)
 * `scanCfg`: scan config id (document id in 'config' collection)
 * `finishTime` : finish time of the test
 * `plots` : names of output plots after scan
-
 * `environment` : document id of the environment data
-* `display` : boolean about representing ( true : this test is represented )
+* `chipType`
