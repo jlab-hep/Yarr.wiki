@@ -7,7 +7,7 @@
    ```bash
    $ for ii in 1 2 3 4; \
    do  if pydoc3 modules | \
-   cut -d " " -f${ii} | \
+   cut -d " " -f ${ii} | \
    grep -x ROOT > /dev/null; \
    then echo "PyROOT is available"; \
    fi; \
@@ -22,8 +22,8 @@
    ```bash
    $ root_install_dir=`pwd`
    $ wget https://root.cern.ch/download/root_v6.16.00.source.tar.gz
-   $ tar zxf https://root.cern.ch/download/root_v6.16.00.source.tar.gz
-   $ rm -f https://root.cern.ch/download/root_v6.16.00.source.tar.gz
+   $ tar zxf root_v6.16.00.source.tar.gz
+   $ rm -f root_v6.16.00.source.tar.gz
    $ mv root-6.16.00 6.16.00
    $ mkdir 6.16.00-build
    $ cd 6.16.00-build
