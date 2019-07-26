@@ -6,7 +6,7 @@ Main database for YARR DB
 Database for using _synchronization DB_ function
 
 # Collections (= tables in SQL) name list
-## in **yarrdb**
+## in **localdb**
 * [**component**](https://github.com/jlabhep/Yarr/wiki/component) <br>
 Component information of chips and modules 
 
