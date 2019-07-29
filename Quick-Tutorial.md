@@ -69,6 +69,7 @@ $ ~/.local/bin/localdbtool-upload init --database ~/.yarr/localdb/database.json
 You can scan with default config files and upload result data into Local DB by `scanConsole -W`
 
 ```bash
+$ cd YARR
 $ bin/scanConsole \
 -r configs/controller/emuCfg.json \
 -c configs/connectivity/example_fei4b_setup.json \
