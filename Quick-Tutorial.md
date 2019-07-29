@@ -26,8 +26,8 @@ Set Local DB default config files and tools by `setup_db.sh`.
 Check the detail of `setup_db.sh` [here](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Server)
 
 ```bash
-$ cd YARR
-$ localdb/setup_db.sh
+$ cd YARR/localdb
+$ ./setup_db.sh
 [LDB] Check the exist site config...NG!
 
 [LDB] Enter the institution name where this machine is, or 'exit' ... 
