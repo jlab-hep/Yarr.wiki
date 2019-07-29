@@ -15,7 +15,7 @@ $ cd YARR
 $ git checkout devel-localdb
 $ mkdir build-localdb
 $ cd build-localdb
-$ cmake3 ../
+$ cmake3 ..
 $ make -j4
 $ make install
 ```
@@ -69,11 +69,11 @@ $ ~/.local/bin/localdbtool-upload init --database ~/.yarr/localdb/database.json
 You can scan with default config files and upload result data into Local DB by `scanConsole -W`
 
 ```bash
-$ cd YARR
+$ cd YARR/build
 $ bin/scanConsole \
--r configs/controller/emuCfg.json \
--c configs/connectivity/example_fei4b_setup.json \
--s configs/scans/fei4/std_digitalscan.json \
+-r ../configs/controller/emuCfg.json \
+-c ../configs/connectivity/example_fei4b_setup.json \
+-s ../configs/scans/fei4/std_digitalscan.json \
 -W
 <lots of text>
 #DB INFO# Local DB Server: mongodb://127.0.0.1:27017
