@@ -58,8 +58,9 @@ This description is saved as ${HOME}/YARR/localdb/README
 #### Confirmation
 
 ```bash
+$ exec bash
 $ source ~/.local/lib/localdb-tools/enable    # to enable tab-completion
-$ ~/.local/bin/localdbtool-upload init --database ~/.yarr/localdb/database.json 
+$ localdbtool-upload init --database ~/.yarr/localdb/database.json 
 #INFO# Local DB Server: mongodb://127.0.0.1:27017
 #INFO# ---> connection is good.
 ```
