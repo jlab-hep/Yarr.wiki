@@ -18,6 +18,7 @@ $ cd build-localdb
 $ cmake3 ..
 $ make -j4
 $ make install
+$ cd ..
 ```
 
 ### Setup Local DB Tools
@@ -26,7 +27,7 @@ Set Local DB default config files and tools by `setup_db.sh`.
 Check the detail of `setup_db.sh` [here](https://github.com/jlab-hep/Yarr/wiki/Setup-DAQ-Server)
 
 ```bash
-$ ../localdb/setup_db.sh
+$ localdb/setup_db.sh
 [LDB] Check the exist site config...NG!
 
 [LDB] Enter the institution name where this machine is, or 'exit' ... 
@@ -68,11 +69,11 @@ $ ~/.local/bin/localdbtool-upload init --database ~/.yarr/localdb/database.json
 You can scan with default config files and upload result data into Local DB by `scanConsole -W`
 
 ```bash
-$ cd YARR/build
-$ bin/scanConsole \
--r ../configs/controller/emuCfg.json \
--c ../configs/connectivity/example_fei4b_setup.json \
--s ../configs/scans/fei4/std_digitalscan.json \
+$ cd YARR
+$ build/bin/scanConsole \
+-r configs/controller/emuCfg.json \
+-c configs/connectivity/example_fei4b_setup.json \
+-s configs/scans/fei4/std_digitalscan.json \
 -W
 <lots of text>
 #DB INFO# Local DB Server: mongodb://127.0.0.1:27017
