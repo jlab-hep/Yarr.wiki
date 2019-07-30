@@ -13,8 +13,8 @@ Currently there are [another official repository for Local DB](https://gitlab.ce
 ```bash
 $ cd YARR
 $ git checkout devel-localdb
-$ mkdir build-localdb
-$ cd build-localdb
+$ mkdir build
+$ cd build
 $ cmake3 ..
 $ make -j4
 $ make install
