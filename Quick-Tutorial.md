@@ -72,7 +72,7 @@ You can scan with default config files and upload result data into Local DB by `
 
 ```bash
 $ cd YARR
-$ build/bin/scanConsole \
+$ ./bin/scanConsole \
 -r configs/controller/emuCfg.json \
 -c configs/connectivity/example_fei4b_setup.json \
 -s configs/scans/fei4/std_digitalscan.json \
