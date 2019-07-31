@@ -108,13 +108,17 @@ sudo openssl genrsa -out mongodb.key 2048
 sudo openssl req -new -key mongodb.key -out mongodb.csr
 ```
 
-common-name should be bound IP address. e.g. 127.0.0.1
+common-name should be bound IP address. e.g. 192.168.1.32
 
-## Merge
+### x509
 ```
 sudo openssl x509 -req -in mongodb.csr -CA rootCA.pem -CAkey rootCA.key -CAcreateserial -out mongodb.crt -days 500 -sha256
 sudo cat mongodb.key mongodb.crt > mongodb.pem
-sudo cp mongodb.pem /etc/ssl/.
+```
+
+## Copy files
+```
+sudo cp mongodb.pem /etc/ssl/mongodb.pem
 sudo cp rootCA.pem /etc/ssl/ca.pem
 ```
 
@@ -127,16 +131,33 @@ net:
   ssl:
     mode: requireSSL
     PEMKeyFile: /etc/ssl/mongodb.pem
-    CAFile: ca.pem
+    CAFile: /etc/ssl/ca.pem
 ```
 
+Restart server
 ```
 sudo systemctl restart mongod.service
 ```
 
+## Create client certification
+```
+sudo openssl genrsa -out testuser.key 2048
+sudo openssl req -new -key testuser.key -out testuser.csr
+```
+common-name should be bound IP address. e.g. 192.168.1.32
+
+### x509
+```
+sudo openssl x509 -req -in testuser.csr -CA rootCA.pem -CAkey rootCA.key -CAcreateserial -out testuser.crt -days 500 -sha256
+sudo cat testuser.key testuser.crt > testuser.pem
+```
+
+Then, give your client, rootCA.pem as as ca.pem, and testuser.pem
+
+
 ## Log in
 ```
-mongo --ssl --sslCAFile /etc/ssl/ca.pem --sslPEMKeyFile mongodb.pem
+mongo --ssl --sslCAFile ca.pem --sslPEMKeyFile testuser.pem
 ```
 
 [ref](https://www.codeproject.com/Articles/1227164/Using-Encryption-and-Authentication-to-Secure-Mong)
