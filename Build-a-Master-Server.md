@@ -1,3 +1,11 @@
+# What is it?
+A master server is a public server to communication between your lab and outside. Be careful everything and think again WHAT YOU ARE DOING when you follow this article.
+
+## READ BEFORE CREATE A MASTER SERVER
+https://www.mongodb.com/blog/post/mongodb-security-part-ii-10-mistakes-that-can
+
+
+
 # Manage Users
 
 ## Ready
