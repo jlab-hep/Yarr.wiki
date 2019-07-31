@@ -160,4 +160,5 @@ Then, give your client, rootCA.pem as as ca.pem, and testuser.pem
 mongo --ssl --sslCAFile ca.pem --sslPEMKeyFile testuser.pem
 ```
 
+[ref](https://medium.com/@rajanmaharjan/secure-your-mongodb-connections-ssl-tls-92e2addb3c89)
 [ref](https://www.codeproject.com/Articles/1227164/Using-Encryption-and-Authentication-to-Secure-Mong)
