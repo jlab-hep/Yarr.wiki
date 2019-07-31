@@ -157,7 +157,13 @@ Then, give your client, rootCA.pem as as ca.pem, and testuser.pem
 
 ## Log in
 ```
-mongo --ssl --sslCAFile ca.pem --sslPEMKeyFile testuser.pem
+mongo --ssl --sslCAFile ca.pem --sslPEMKeyFile testuser.pem --host "your master server ip" --port 27017 -u "your user name" --authenticationDatabase 'localdb' -p
+```
+or
+```
+mongo --ssl --sslCAFile ca.pem --sslPEMKeyFile testuser.pem --host "your master server ip" --port 27017
+use localdb
+db.auth("your user name", "your password")
 ```
 
 [ref](https://medium.com/@rajanmaharjan/secure-your-mongodb-connections-ssl-tls-92e2addb3c89)
