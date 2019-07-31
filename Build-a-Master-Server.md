@@ -95,6 +95,48 @@ db.updateUser(
 
 
 # Certificate and TSL/SSL
+## Create certification
+### for root
+```
+sudo openssl genrsa -out rootCA.key 2048
+sudo openssl req -x509 -new -nodes -key rootCA.key -sha256 -days 1024 -out rootCA.pem
+```
 
+### for mongodb
+```
+sudo openssl genrsa -out mongodb.key 2048
+sudo openssl req -new -key mongodb.key -out mongodb.csr
+```
+
+common-name should be bound IP address. e.g. 127.0.0.1
+
+## Merge
+```
+sudo openssl x509 -req -in mongodb.csr -CA rootCA.pem -CAkey rootCA.key -CAcreateserial -out mongodb.crt -days 500 -sha256
+sudo cat mongodb.key mongodb.crt > mongodb.pem
+sudo cp mongodb.pem /etc/ssl/.
+sudo cp rootCA.pem /etc/ssl/ca.pem
+```
+
+## Enable TLS/SSL
+in /etc/mongod.conf, add ssl
+```
+net:
+  port:27017
+  bindIp: 127.0.0.1
+  ssl:
+    mode: requireSSL
+    PEMKeyFile: /etc/ssl/mongodb.pem
+    CAFile: ca.pem
+```
+
+```
+sudo systemctl restart mongod.service
+```
+
+## Log in
+```
+mongo --ssl --sslCAFile /etc/ssl/ca.pem --sslPEMKeyFile mongodb.pem
+```
 
 [ref](https://www.codeproject.com/Articles/1227164/Using-Encryption-and-Authentication-to-Secure-Mong)
