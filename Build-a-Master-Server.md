@@ -33,7 +33,7 @@ db.createRole(
 use admin
 db.createUser(
   {
-    user: "adminname",
+    user: "adminuser",
     pwd: "adminpassword",
     roles: [ { role: "userAdminAnyDatabase", db: "admin" } ]
   }
@@ -94,7 +94,8 @@ db.updateUser(
 [ref](https://docs.mongodb.com/manual/tutorial/change-own-password-and-custom-data/)
 
 
-# Certificate and TSL/SSL
+
+# Use x.509 Certificates instead of password authentication for TSL/SSL
 ## Create certification
 ### for root
 ```
