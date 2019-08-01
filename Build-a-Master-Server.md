@@ -6,7 +6,7 @@ https://www.mongodb.com/blog/post/mongodb-security-part-ii-10-mistakes-that-can
 
 
 
-# Manage Users
+# Users Authentication
 
 ## Ready
 As a administrator, 
@@ -66,16 +66,20 @@ db.createUser(
 ```
 
 ## Start a mongo server with authentication
-Add below in the configuration file, then restart the mongo server.
+Add below in the configuration file,
 ```
 security:
     authorization: enabled
+```
+then restart the mongo server.
+```
+systemctl restart mongod.service
 ```
 
 or add `--auth` when you type `mongodb`
 
 
-## As a mongo user
+## Login
 ### Connect
 `mongo --host "your master server ip" --port 27017 -u "your user name" --authenticationDatabase 'localdb' -p`
 
@@ -95,23 +99,29 @@ db.updateUser(
 
 
 
-# Use x.509 Certificates instead of password authentication for TSL/SSL
-## Create certification
+
+
+
+# TSL/SSL
+ 
+## Create certification and key
 ### for root
 ```
 sudo openssl genrsa -out rootCA.key 2048
-sudo openssl req -x509 -new -nodes -key rootCA.key -sha256 -days 1024 -out rootCA.pem
+sudo openssl req -x509 -new -nodes -key rootCA.key -sha256 -days 1024 -out rootCA.pem -subj "/C=JP/ST=Tokyo/L=Tokyo/O=root/OU=ITk/CN=192.168.1.32/emailAddress=<root-email>"
 ```
+
 
 ### for mongodb
 ```
 sudo openssl genrsa -out mongodb.key 2048
-sudo openssl req -new -key mongodb.key -out mongodb.csr
+sudo openssl req -new -key mongodb.key -out mongodb.csr -subj "/C=JP/ST=Tokyo/L=Tokyo/O=mongodb/OU=ITk/CN=192.168.1.32/emailAddress=<mongodb-email>"
 ```
 
-common-name should be bound IP address. e.g. 192.168.1.32
+CN(common-name) should be your bound IP address. e.g. 192.168.1.32
 
-### x509
+
+## x509 sign
 ```
 sudo openssl x509 -req -in mongodb.csr -CA rootCA.pem -CAkey rootCA.key -CAcreateserial -out mongodb.crt -days 500 -sha256
 sudo cat mongodb.key mongodb.crt > mongodb.pem
@@ -124,7 +134,7 @@ sudo cp rootCA.pem /etc/ssl/ca.pem
 ```
 
 ## Enable TLS/SSL
-in /etc/mongod.conf, add ssl
+in /etc/mongod.conf, add ssl setting like below:
 ```
 net:
   port:27017
@@ -140,32 +150,92 @@ Restart server
 sudo systemctl restart mongod.service
 ```
 
-## Create client certification
-```
-sudo openssl genrsa -out testuser.key 2048
-sudo openssl req -new -key testuser.key -out testuser.csr
-```
-common-name should be bound IP address. e.g. 192.168.1.32
 
-### x509
+## admin connect
+```
+mongo --ssl --sslCAFile ca.pem --sslPEMKeyFile mongodb.pem --host "your master server ip" --port 27017 -u "your user name" --authenticationDatabase 'admin' -p
+```
+
+
+
+
+
+
+
+# Use x.509 Certificates instead of password authentication
+
+## Be a root user
+Change user name for your fit. Here is a example of user 'moomin'.
+
+### Create user client certification
+```
+sudo openssl genrsa -out moomin.key 2048
+sudo openssl req -new -key moomin.key -out moomin.csr  -subj "/C=JP/ST=Tokyo/L=Tokyo/O=moomin/OU=ITk/CN=192.168.1.32/emailAddress=kim@hep.phys.titech.ac.jp"
+```
+CN(common-name) should be your bound IP address. e.g. 192.168.1.32
+
+
+### x509 sign
 ```
 sudo openssl x509 -req -in testuser.csr -CA rootCA.pem -CAkey rootCA.key -CAcreateserial -out testuser.crt -days 500 -sha256
 sudo cat testuser.key testuser.crt > testuser.pem
 ```
 
-Then, give your client, rootCA.pem as as ca.pem, and testuser.pem
+### Create mongo user
+```
+openssl x509 -in moomin.pem -inform PEM -subject -nameopt RFC2253
+```
+The output should be like below:
+```
+subject= emailAddress=kim@hep.phys.titech.ac.jp,CN=192.168.1.32,OU=ITk,O=moomin,L=Tokyo,ST=Tokyo,C=JP
+-----BEGIN CERTIFICATE-----
+# ...
+-----END CERTIFICATE-----
+```
+
+Create a mongo user as emailAddress=kim@hep.phys.titech.ac.jp,CN=192.168.1.32,OU=ITk,O=moomin,L=Tokyo,ST=Tokyo,C=JP
+```
+mongo --ssl --sslCAFile ca.pem --sslPEMKeyFile mongodb.pem --host "your master server ip" --port 27017 -u "your user name" --authenticationDatabase 'admin' -p
+
+use $external
+db.createUser(
+  {
+    user: "emailAddress=kim@hep.phys.titech.ac.jp,CN=192.168.1.32,OU=ITk,O=moomin,L=Tokyo,ST=Tokyo,C=JP",
+    roles: [
+             { role: 'readWrite', db: 'localdb' } 
+           ],
+    writeConcern: { w: "majority" , wtimeout: 5000 }
+  }
+)
+```
+
+### Change config file and restart mongoDB server
+Add below to config file /etc/mongod.conf
+```
+security:
+    clusterAuthMode: x509
+```
+
+then restart
+```
+systemctl restart mongod.service
+```
+
+### Send certificate and key to user
+2 files are needed.
+```
+ca.pem
+moomin.pem
+```
 
 
-## Log in
+## Be user
+### Log in
 ```
-mongo --ssl --sslCAFile ca.pem --sslPEMKeyFile testuser.pem --host "your master server ip" --port 27017 -u "your user name" --authenticationDatabase 'localdb' -p
+mongo --ssl --sslPEMKeyFile moomin.pfx --sslCAFile ca.pem  --authenticationDatabase '$external' --authenticationMechanism MONGODB-X509
 ```
-or
-```
-mongo --ssl --sslCAFile ca.pem --sslPEMKeyFile testuser.pem --host "your master server ip" --port 27017
-use localdb
-db.auth("your user name", "your password")
-```
+
+
 
 [ref](https://medium.com/@rajanmaharjan/secure-your-mongodb-connections-ssl-tls-92e2addb3c89)
 [ref](https://www.codeproject.com/Articles/1227164/Using-Encryption-and-Authentication-to-Secure-Mong)
