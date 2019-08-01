@@ -26,7 +26,6 @@ db.createRole(
    }
 )
 ```
-[ref](https://docs.mongodb.com/manual/tutorial/change-own-password-and-custom-data/)
 
 ### Create an administrator user
 ```
@@ -95,7 +94,9 @@ db.updateUser(
    }
 )
 ```
-[ref](https://docs.mongodb.com/manual/tutorial/change-own-password-and-custom-data/)
+
+Reference.
+[Change Your Password and Custom Data](https://docs.mongodb.com/manual/tutorial/change-own-password-and-custom-data/)
 
 
 
@@ -236,6 +237,7 @@ mongo --ssl --sslPEMKeyFile moomin.pfx --sslCAFile ca.pem  --authenticationDatab
 ```
 
 
-
-[ref](https://medium.com/@rajanmaharjan/secure-your-mongodb-connections-ssl-tls-92e2addb3c89)
-[ref](https://www.codeproject.com/Articles/1227164/Using-Encryption-and-Authentication-to-Secure-Mong)
+References.
+- [Secure your MongoDB connections - SSL/TLS](https://medium.com/@rajanmaharjan/secure-your-mongodb-connections-ssl-tls-92e2addb3c89)
+- [Using Encryption and Authentication to Secure MongoDB](https://www.codeproject.com/Articles/1227164/Using-Encryption-and-Authentication-to-Secure-Mong)
+- [Use x.509 Certificates to Authenticate Clients](https://docs.mongodb.com/manual/tutorial/configure-x509-client-authentication/)
