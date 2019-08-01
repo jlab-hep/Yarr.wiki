@@ -1,19 +1,21 @@
 e.g.) chip component
 ```json
 {
-	"_id" : ObjectId("5cb6db418b6de04719047503"),
+	"_id" : ObjectId("5d434f6d28a4fe3456f0c6bc"),
 	"sys" : {
-		"rev" : 0,
-		"cts" : ISODate("2019-04-17T07:52:33.527Z"),
-		"mts" : ISODate("2019-04-17T07:52:33.527Z")
+		"cts" : ISODate("2019-08-01T20:45:33.135Z"),
+		"mts" : ISODate("2019-08-01T20:45:33.135Z"),
+		"rev" : 0
 	},
-	"serialNumber" : "RD53A-002_chip1",
-	"componentType" : "Front-end Chip",
-        "children" : -1,
+	"serialNumber" : "RD53A-001_chip1",
+	"componentType" : "front-end_chip",
 	"chipType" : "RD53A",
+	"name" : "RD53A-001_chip1",
 	"chipId" : 0,
-	"address" : "5d3a3d8dcf401b22f5d9b6c6",
-	"user_id" : "5cb6dace8b6de042ef053b72",
+	"address" : "5d434270aeeeeffb7d96892d",
+	"user_id" : "5d434270aeeeeffb7d96892e",
+	"children" : -1,
+	"proDB" : false,
 	"dbVersion" : 1
 }
 ```
@@ -21,19 +23,21 @@ e.g.) chip component
 e.g.) module component
 ```json
 {
-	"_id" : ObjectId("5cb6db408b6de04719047502"),
+	"_id" : ObjectId("5d434f6d28a4fe3456f0c6bb"),
 	"sys" : {
-		"rev" : 0,
-		"cts" : ISODate("2019-04-17T07:52:33.509Z"),
-		"mts" : ISODate("2019-04-17T07:52:33.509Z")
+		"cts" : ISODate("2019-08-01T20:45:33.134Z"),
+		"mts" : ISODate("2019-08-01T20:45:33.134Z"),
+		"rev" : 0
 	},
-	"serialNumber" : "RD53A-002",
+	"serialNumber" : "RD53A-001",
+	"componentType" : "module",
 	"chipType" : "RD53A",
-	"componentType" : "Module",
+	"name" : "RD53A-001",
+	"chipId" : -1,
+	"address" : "5d434270aeeeeffb7d96892d",
+	"user_id" : "5d434270aeeeeffb7d96892e",
 	"children" : 1,
-        "chipId" : -1,
-	"address" : "5d3a3d8dcf401b22f5d9b6c6",
-	"user_id" : "5cb6dace8b6de042ef053b72",
+	"proDB" : false,
 	"dbVersion" : 1
 }
 ```
@@ -47,9 +51,10 @@ e.g.) module component
   * `mts` : modified date
 * `serialNumber` : the serial number of this component
 * `chipType` : the asic type of the chip
-* `componentType` : the type of component (e.g. "Module", "Front-end Chip")
+* `componentType` : the type of component (e.g. "module", "front-end_chip")
 * `chipId` : chip ID
 * `children` : the number of children which this component has
-* `address` : document id of the site where you register this component
-* `user_id` : document id of the user who registered this component
+* `address` : document id of the site where you register this component in 'institution' collection
+* `user_id` : document id of the user who registered this component in 'user' collection
+* `proDB` : boolean
 * `dbVersion` : the version of Database

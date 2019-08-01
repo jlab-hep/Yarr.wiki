@@ -7,13 +7,13 @@ e.g.)
 		"cts" : ISODate("2019-04-17T07:50:39.122Z"),
 		"mts" : ISODate("2019-04-17T07:50:39.122Z")
 	},
-	"userName" : "Arisa_Kubota",
-	"userIdentity" : "default",
-	"institution" : "Tokyo_Institute_Of_Technology",
-        "machine" : "5cb6dace8b6de042ef053abc",
-        "machineUser" : "kubota",
-        "userType" : "readWrite",
-        "dbVersion" : 1.0
+	"userName" : "arisa_kubota",
+	"institution" : "tokyo_institute_of_technology",
+        "description" : "default",
+        "machineUser" : "akubata",
+        "site_id" : "5d434270aeeeeffb7d96892d",
+	"userType" : "readWrite",
+	"dbVersion" : 1.0
 }
 ```
 
@@ -24,10 +24,10 @@ e.g.)
   * `rev` : the number of revision
   * `cts` : created date
   * `mts` : modified date
-* `userName` : user's name (<first name>_<last name>)
-* `userIdentity` : user's identity keyword
-* `machine` : document id of the site collection
-* `machineUser` : the environmental variable 'USER' of the machine
+* `userName` : the name of this user (<first name>_<last name>)
 * `institution` : the name of institution where user belongs
+* `description` : specefic description of this user
+* `machineUser` : the user account name of the machine
+* `site_id` : document id of the site in 'site' collection
 * `userType` : the authority of this user
 * `dbVersion` :  the version of Database
