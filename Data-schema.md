@@ -5,6 +5,11 @@ Main database for YARR DB
 * **localdbtools** <br>
 Database for using in localDB tools e.g.) _synchronization DB_ function
 
+# Data Structure
+
+## **localdb**
+
+![localdb_structure](images/localdb_structure.png)
 
 # Collections (= tables in SQL) name list
 ## in **localdb**
