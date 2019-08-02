@@ -26,6 +26,7 @@
 * [Data schema](https://github.com/jlab-hep/Yarr/wiki/Data-schema)
   * [component](https://github.com/jlabhep/Yarr/wiki/component)
   * [childParentRelation](https://github.com/jlabhep/Yarr/wiki/childParentRelation)
+  * [chip](https://github.com/jlabhep/Yarr/wiki/chip)
   * [testRun](https://github.com/jlabhep/Yarr/wiki/testRun)
   * [componentTestRun](https://github.com/jlabhep/Yarr/wiki/componentTestRun)
   * [config](https://github.com/jlabhep/Yarr/wiki/config)
