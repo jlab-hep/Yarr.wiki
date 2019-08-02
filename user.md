@@ -10,8 +10,8 @@ e.g.)
 	"userName" : "arisa_kubota",
 	"institution" : "tokyo_institute_of_technology",
         "description" : "default",
-        "machineUser" : "akubata",
-        "site_id" : "5d434270aeeeeffb7d96892d",
+        "USER" : "akubata",
+        "HOSTNAME" : "lazulite",
 	"userType" : "readWrite",
 	"dbVersion" : 1.0
 }
@@ -27,7 +27,7 @@ e.g.)
 * `userName` : the name of this user (<first name>_<last name>)
 * `institution` : the name of institution where user belongs
 * `description` : specefic description of this user
-* `machineUser` : the user account name of the machine
-* `site_id` : document id of the site in 'site' collection
+* `USER` : the user account name of the machine
+* `HOSTNAME` : the hostname of the machine
 * `userType` : the authority of this user
 * `dbVersion` :  the version of Database

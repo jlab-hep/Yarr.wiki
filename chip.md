@@ -9,9 +9,7 @@
 	"name" : "FEI4B-001_chip1",
 	"chipId" : 1,
 	"chipType" : "FE-I4B",
-	"component" : "...",
-	"address" : "5d434270aeeeeffb7d96892d",
-	"user_id" : "5d434270aeeeeffb7d96892e",
+	"componentType" : "front-end_chip",
 	"dbVersion" : 1
 }
 ```
@@ -26,7 +24,5 @@
 * `name` : the name of this chip (should be serial number)
 * `chipId` : chip ID
 * `chipType` : the asic type of the chip
-* `component` : document id of this chip in 'component' collection
-* `address` : document id of the site where you register this component in 'institution' collection
-* `user_id` : document id of the user who registered this component in 'user' collection
+* `componentType` : the type of component ("front-end_chip")
 * `dbVersion` : the version of Database
