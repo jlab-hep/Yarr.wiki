@@ -8,7 +8,7 @@ e.g.)
 	},
 	"component" : "...",
 	"testRun" : "5d434270aeeeeffb7d968930",
-	"chip_id" : "5d434270aeeeeffb7d96892f",
+	"chip" : "5d434270aeeeeffb7d96892f",
         "name" : "JohnDoe_1",
 	"config" : "rd53a_test.json",
 	"enable" : 1,
@@ -57,7 +57,7 @@ e.g.)
   * `mts` : modified date
 * `component` : document id of this chip in 'componentTestRun' collection
 * `testRun` : document id of this test in 'testRun' collection
-* `chip_id` : document id of this chip in 'chip' collection
+* `chip` : document id of this chip in 'chip' collection
 * `name` : the name of this chip (should be serialNumber)
 * `chipId` : chip ID
 * `geomId` : geometorical ID (If not specified, the order written in the connectivity)
