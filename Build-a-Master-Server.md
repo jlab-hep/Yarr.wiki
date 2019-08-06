@@ -178,8 +178,8 @@ CN(common-name) should be your bound IP address. e.g. 192.168.1.32
 
 ### x509 sign
 ```
-sudo openssl x509 -req -in testuser.csr -CA rootCA.pem -CAkey rootCA.key -CAcreateserial -out testuser.crt -days 500 -sha256
-sudo cat testuser.key testuser.crt > testuser.pem
+sudo openssl x509 -req -in moomin.csr -CA rootCA.pem -CAkey rootCA.key -CAcreateserial -out moomin.crt -days 500 -sha256
+sudo cat moomin.key moomin.crt > moomin.pem
 ```
 
 ### Create mongo user
@@ -233,7 +233,7 @@ moomin.pem
 ## Be user
 ### Log in
 ```
-mongo --ssl --sslPEMKeyFile moomin.pfx --sslCAFile ca.pem  --authenticationDatabase '$external' --authenticationMechanism MONGODB-X509
+mongo --ssl --sslPEMKeyFile moomin.pem --sslCAFile ca.pem  --authenticationDatabase '$external' --authenticationMechanism MONGODB-X509
 ```
 
 
