@@ -10,7 +10,7 @@ This page describes how to register the module data into Local DB.
 
 ```bash
 $ cd YARR
-$ git checkout devel-localdb
+$ git checkout devel
 $ mkdir build-localdb
 $ cd build-localdb
 $ cmake3 ../

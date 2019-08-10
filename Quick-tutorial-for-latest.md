@@ -10,12 +10,12 @@ You can run the scan and upload the results into Local DB by following the steps
 <details><summary> 0. Compile (click to expand) </summary><div>
 <br>
 
-Compile SW on `devel-localdb` branch to use YARR SW with Local DB system.
+Compile SW on `devel` branch to use YARR SW with Local DB system.
 
 ```
 cd path/to/Yarr
 cd src
-git checkout devel-localdb
+git checkout devel
 make -j4
 ```
 

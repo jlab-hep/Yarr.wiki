@@ -11,7 +11,7 @@ This page describes how to use scanConsole with Local DB.
 
 ```bash
 $ cd YARR
-$ git checkout devel-localdb
+$ git checkout devel
 $ mkdir build-localdb
 $ cd build-localdb
 $ cmake3 ../

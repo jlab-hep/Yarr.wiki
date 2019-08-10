@@ -9,7 +9,7 @@ This page describes how to upload DCS data.
 
 ```bash
 $ cd YARR
-$ git checkout devel-localdb
+$ git checkout devel
 $ mkdir build-localdb
 $ cd build-localdb
 $ cmake3 ../

@@ -7,12 +7,11 @@ You can store result data by YARR immediately following the tutorial.
 
 ### Setup Local DB with YARR
 
-Currently there are [another official repository for Local DB](https://gitlab.cern.ch/YARR/YARR/tree/devel-localdb) in [YARR](https://gitlab.cern.ch/YARR/YARR).<br>
-(<span style="color:red">PLAN: will be merged into the official repository</span>)
+Currently there are [another official repository for Local DB](https://gitlab.cern.ch/YARR/YARR/tree/devel) in [YARR](https://gitlab.cern.ch/YARR/YARR).<br>
 
 ```bash
 $ cd YARR
-$ git checkout devel-localdb
+$ git checkout devel
 $ mkdir build
 $ cd build
 $ cmake3 ..

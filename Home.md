@@ -8,7 +8,7 @@ https://gitlab.cern.ch/YARR/YARR/tree/devel-localdb
 |Tag|Version|Date|Describe|
 |:--|:--|:--|:--|
 |-|-|-|=|
-|-|1.01|2018-08---|(almost be in ready)|
+|-|1.01|2018-08-09---|Merged into YARR/devel|
 |-|1.00|2018-06---2018-08|Updating version|
 |db-v0.8|0.80|2018-03---|Unstable database version|
 |old-db-v|0.15|-|Old database version based on latest YARR software|

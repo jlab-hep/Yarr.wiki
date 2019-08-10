@@ -5,7 +5,6 @@ This page describes about libraries required for Local DB
 
 ## For DAQ Server
   * [YARR](https://gitlab.cern.ch/YARR/YARR)
-    (currently ["devel-localdb" branch](https://gitlab.cern.ch/YARR/YARR/tree/devel-localdb) is development branch of Localdb)
   
   * Libraries (MongoDB (v3.6.3), OpenSSL)
     <details><summary>yum packages</summary><div>

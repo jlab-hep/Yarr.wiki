@@ -21,7 +21,7 @@ This page describes how to setup Local DB system for YARR SW in DAQ Server
   
   ```bash   
   $ git clone https://gitlab.cern.ch/YARR/YARR.git
-  $ checkout devel-localdb
+  $ checkout devel
   $ cd YARR/localdb
   $ ./setup_db.sh
   [LDB] Check the exist site config...NG!

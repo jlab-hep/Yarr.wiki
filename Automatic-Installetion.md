@@ -89,7 +89,7 @@ Next step: [Setup Viewer Application](https://github.com/jlab-hep/Yarr/wiki/Setu
   ```bash
   $ git clone https://gitlab.cern.ch/YARR/YARR.git
   $ cd YARR
-  $ git checkout devel-localdb    
+  $ git checkout devel
   $ cd localdb
   $ ./db_yarr_install.sh
   [LDB] This script performs ...
