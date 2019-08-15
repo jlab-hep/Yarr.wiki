@@ -153,7 +153,15 @@ sudo systemctl restart mongod.service
 
 ## admin connect
 ```
-mongo --ssl --sslCAFile ca.pem --sslPEMKeyFile mongodb.pem --host "your master server ip" --port 27017 -u "your user name" --authenticationDatabase 'admin' -p
+mongo 
+    --host "your master server ip" \
+    --port 27017 \
+    --tls \
+    --tlsCertificateKeyFile ~/.ssl/your key.pem \
+    --tlsCAFile ~/.ssl/ca.pem  \
+    --authenticationDatabase 'admin' \
+    -u "your user name" \
+    -p
 ```
 
 
@@ -197,11 +205,13 @@ Create a mongo user as emailAddress=kim@hep.phys.titech.ac.jp,CN=192.168.1.32,OU
 ```
 mongo \
     --host "your master server ip" \
-    --port 27017 -u "your user name" \
+    --port 27017 \
     --tls \
     --tlsCertificateKeyFile ~/.ssl/your key.pem \
     --tlsCAFile ~/.ssl/ca.pem  \
-    --authenticationDatabase 'admin' -p
+    --authenticationDatabase 'admin' \
+     -u "your user name" \
+    -p
 
 use $external
 db.createUser(
