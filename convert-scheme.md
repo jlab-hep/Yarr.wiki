@@ -20,5 +20,5 @@ $ python3 make_covert.py
 <lot texts> 
 ```
 
-It takes about 10 minutes (1GB data size) to complete the conversion. <br>
+It takes about 10 minutes for 1GB data size to complete the conversion. <br>
 For more detail, check log files made in localDB-tools/scripts/writeDB/log
