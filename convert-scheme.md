@@ -9,14 +9,7 @@ $ sudo tar zcvf mongo-${date}.tar.gz /var/lib/mongo
 $ sudo systemctl restart mongod.service
 ```
 
-## 1. Git Clone
-
-```
-$ git clone https://github.com/jlab-hep/localDB-tools.git
-$ cd localDB-tools/scripts/writeDB
-```
-
-## 2. Conversion
+## 1. Conversion
 
 ```
 $ git clone https://github.com/jlab-hep/localDB-tools.git
