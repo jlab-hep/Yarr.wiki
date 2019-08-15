@@ -135,16 +135,15 @@ sudo cp rootCA.pem /etc/ssl/ca.pem
 ```
 
 ## Enable TLS/SSL
-in /etc/mongod.conf, add ssl setting like below:
+in /etc/mongod.conf, add tls setting like below:
 ```
 net:
-  port:27017
-  bindIp: 127.0.0.1
-  ssl:
-    mode: requireSSL
-    PEMKeyFile: /etc/ssl/mongodb.pem
+  tls:
+    mode: requireTLS
+    certificateKeyFile: /etc/ssl/mongodb.pem
     CAFile: /etc/ssl/ca.pem
 ```
+Caution: ssl is deprecated in mongodb. use tls instead. 
 
 Restart server
 ```
