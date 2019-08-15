@@ -21,3 +21,4 @@ $ python3 make_covert.py
 ```
 
 It takes about 10 minutes to complete the conversion. <br>
+For more detail, check log files made in localDB-tools/scripts/writeDB/log
