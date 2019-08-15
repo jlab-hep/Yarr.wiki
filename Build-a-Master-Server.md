@@ -195,7 +195,13 @@ subject= emailAddress=kim@hep.phys.titech.ac.jp,CN=192.168.1.32,OU=ITk,O=moomin,
 
 Create a mongo user as emailAddress=kim@hep.phys.titech.ac.jp,CN=192.168.1.32,OU=ITk,O=moomin,L=Tokyo,ST=Tokyo,C=JP
 ```
-mongo --ssl --sslCAFile ca.pem --sslPEMKeyFile mongodb.pem --host "your master server ip" --port 27017 -u "your user name" --authenticationDatabase 'admin' -p
+mongo \
+    --host "your master server ip" \
+    --port 27017 -u "your user name" \
+    --tls \
+    --tlsCertificateKeyFile ~/.ssl/your key.pem \
+    --tlsCAFile ~/.ssl/ca.pem  \
+    --authenticationDatabase 'admin' -p
 
 use $external
 db.createUser(
