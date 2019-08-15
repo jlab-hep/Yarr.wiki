@@ -232,7 +232,13 @@ moomin.pem
 ## Be user
 ### Log in
 ```
-mongo --ssl --sslPEMKeyFile moomin.pem --sslCAFile ca.pem  --authenticationDatabase '$external' --authenticationMechanism MONGODB-X509
+mongo \
+    --host your master host id \
+    --tls \
+    --tlsCertificateKeyFile ~/.ssl/your key.pem \
+    --tlsCAFile ~/.ssl/ca.pem  \
+    --authenticationDatabase '$external' \
+    --authenticationMechanism MONGODB-X509
 ```
 
 
