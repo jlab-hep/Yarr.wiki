@@ -11,6 +11,12 @@ $ sudo systemctl restart mongod.service
 
 ## 1. Conversion
 
+There are three steps:
+
+- update the structure of "localdb" Database to the latest one
+- convert the structure of "yarrdb" Database to the latest one and merge it into "localdb" Database
+- verify the structure of "localdb" Database
+
 ```
 $ git clone https://github.com/jlab-hep/localDB-tools.git
 $ cd localDB-tools/scripts/writeDB
